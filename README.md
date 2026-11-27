@@ -18,3 +18,18 @@ word for word; keep them in step when either changes. The other languages are tr
 the English version applies if they differ.
 
 To add a language, add its block to `src/content.json` (same keys as English) and rebuild.
+
+## App data (hourly)
+
+`.github/workflows/pages.yml` publishes this website with GitHub Actions. Every hour it also
+fetches NASA's NeoWs close-approach feed (`tools/neo_fetch.py`, using the `NASA_API_KEY` secret),
+and publishes it next to the pages:
+
+- `data/v1/week.json`: `detailed=true`, UTC yesterday through today+7 (the app's weekly screen)
+- `data/v1/feed60.json`: `detailed=false`, UTC yesterday through today+61 (the 60-day screen)
+- `data/v1/meta.json`: when it was made, and object counts
+
+All app users read these files, so the app's NASA key is used about 11 times an hour in total.
+The key is removed from NASA's responses, and the run stops before publishing if it still appears
+anywhere. If a run fails, the previous website and data stay online. The app ignores data older
+than 6 hours and then asks NASA directly.

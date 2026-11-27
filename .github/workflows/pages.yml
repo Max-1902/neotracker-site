@@ -1,0 +1,96 @@
+# Publishes the website AND the app's hourly asteroid data to GitHub Pages.
+#
+#   https://max-1902.github.io/neotracker-site/            website (unchanged)
+#   https://max-1902.github.io/neotracker-site/data/v1/    week.json, feed60.json, meta.json
+#
+# Every hour (and on every push to main) it fetches NASA NeoWs with the app's
+# key, so all app users share ~11 NASA requests an hour instead of one each.
+# If NASA fails or the key-leak check trips, the job stops BEFORE deploying:
+# the last good website + data stay online and GitHub emails the owner.
+#
+# Secret: NASA_API_KEY (Settings > Secrets and variables > Actions)
+name: Website and NEO data
+
+on:
+  schedule:
+    - cron: "7 * * * *"   # hourly at :07; GitHub may start it a few minutes late
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write   # only for the keep-alive commit
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Check the NASA key is set
+        env:
+          NASA_API_KEY: ${{ secrets.NASA_API_KEY }}
+        run: |
+          [ -n "${NASA_API_KEY//[[:space:]]/}" ] || { echo "::error::Secret NASA_API_KEY is missing."; exit 1; }
+
+      - name: Collect the website
+        run: |
+          mkdir -p "$RUNNER_TEMP/_site"
+          rsync -a --exclude='.git' --exclude='.github' --exclude='tools' ./ "$RUNNER_TEMP/_site/"
+
+      - name: Fetch NASA data
+        env:
+          NASA_API_KEY: ${{ secrets.NASA_API_KEY }}
+          NEO_DATA_DIR: ${{ runner.temp }}/neo
+        run: |
+          python3 -I tools/neo_fetch.py
+          mkdir -p "$RUNNER_TEMP/_site/data/v1"
+          cp "$NEO_DATA_DIR"/current/{week,feed60,meta}.json "$RUNNER_TEMP/_site/data/v1/"
+          # Independent second check on exactly what gets published
+          if grep -rqF -- "$NASA_API_KEY" "$RUNNER_TEMP/_site"; then
+            echo "::error::API key found in the site output; not publishing."
+            exit 1
+          fi
+          ls -la "$RUNNER_TEMP/_site/data/v1"
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/_site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Check the live data
+        run: |
+          for i in 1 2 3 4 5 6; do
+            if curl -fsS "${{ steps.deploy.outputs.page_url }}data/v1/meta.json"; then exit 0; fi
+            sleep 10
+          done
+          echo "::warning::Deployed, but the data URL did not answer yet."
+
+      # GitHub switches off scheduled workflows in public repos after 60 days
+      # without a commit. An empty commit every ~50 days prevents that.
+      - name: Keep the schedule alive
+        if: github.event_name == 'schedule'
+        run: |
+          last=$(git log -1 --format=%ct)
+          if [ $(( $(date +%s) - last )) -gt $(( 50 * 86400 )) ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit --allow-empty -m "Keep hourly data schedule active"
+            git push
+          fi
