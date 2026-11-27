@@ -103,7 +103,122 @@
     "Does the app collect data about me?",
     "No. There are no accounts, analytics, ads or tracking. See the <a href=\"{privacy}\">privacy policy</a>."
    ]
-  ]
+  ],
+  "nav_features": "Features",
+  "nav_week": "This week",
+  "hero_eyebrow": "Near-Earth objects, explained",
+  "hero_title": "Know what's <em>passing</em> Earth.",
+  "soon": "Coming soon to the App Store",
+  "free_iphone": "Free · iPhone",
+  "hero_cta": "See this week's flybys",
+  "hero_alt": "NEO Tracker's sky view tracking an asteroid, with the list of this week's close approaches behind it",
+  "week_kicker": "Live from NASA · refreshed hourly",
+  "week_title": "This week's flybys",
+  "week_lead": "Every asteroid NASA expects to pass Earth this week, placed by how close it comes. One lunar distance (LD) is the distance to the Moon, about 384,400 km.",
+  "week_loading": "Loading this week's data…",
+  "week_error": "The live data can't be loaded right now. Please try again later.",
+  "stat_count": "objects this week",
+  "stat_closest": "closest pass",
+  "stat_hazardous": "potentially hazardous",
+  "stat_fastest": "fastest",
+  "earth": "Earth",
+  "moon": "Moon",
+  "geo": "Geostationary satellites",
+  "axis": "Miss distance in lunar distances (log scale)",
+  "legend_hazard": "Potentially hazardous",
+  "legend_other": "Other asteroids",
+  "legend_size": "Bigger dot, bigger object",
+  "table_title": "Closest passes still to come",
+  "col_object": "Object",
+  "col_date": "Closest approach",
+  "col_distance": "Distance",
+  "col_speed": "Speed",
+  "col_size": "Size",
+  "data_updated": "NASA data copied {time}",
+  "week_note": "These are NASA's predictions, shown for learning. Nothing here is an official warning; for that, see NASA CNEOS and ESA's NEO Coordination Centre.",
+  "features_kicker": "Inside the app",
+  "features_title": "A pocket observatory",
+  "features_lead": "Five places to explore, all built on real data and explained in plain language.",
+  "features": [
+   [
+    "Sky view",
+    "Point your phone at the sky",
+    "Hold your iPhone up at night and NEO Tracker names what you're looking at: planets, bright stars, constellations and asteroids passing nearby. Positions are worked out on the phone from your location and the way it's pointing.",
+    "Sky view tracking asteroid 2018 VA2 over Chicago",
+    "Sky view with Jupiter selected, showing its distance"
+   ],
+   [
+    "Close approaches",
+    "Every flyby, sized up",
+    "This week's close approaches and the next 60 days: distance, speed, size and brightness for each object, plus a simple risk score whose formula the app explains step by step.",
+    "List of this week's close approaches with distance, speed, diameter and risk score"
+   ],
+   [
+    "Science Lab",
+    "Do the physics yourself",
+    "Reshape an asteroid's orbit in the orbit playground, or pick a size, speed and material and watch the impact calculator work out the energy line by line. Plus a quiz, a glossary and classroom activities.",
+    "Orbit playground with sliders for an asteroid's orbit",
+    "Impact energy calculator showing the maths step by step"
+   ],
+   [
+    "Tonight's sky",
+    "What's up tonight",
+    "What's above you tonight, the constellations and their stories, NASA's picture of the day and 3D views of the solar system.",
+    "Explore Space menu with news, sky, constellations and 3D models"
+   ],
+   [
+    "Space news",
+    "Stay in the loop",
+    "The latest spaceflight news with search and date filters. NASA's own articles open in full, right in the app.",
+    "Space news feed with date filters"
+   ]
+  ],
+  "data_kicker": "Open data",
+  "data_title": "Built on open science",
+  "data_lead": "Everything in the app comes from free public services. Close-approach data is copied from NASA once an hour and served from this website, so the app needs to ask NASA less often.",
+  "sources": [
+   [
+    "NASA NeoWs",
+    "Close approaches, sizes and hazard flags"
+   ],
+   [
+    "NASA/JPL Solar System Dynamics",
+    "Orbits and object details"
+   ],
+   [
+    "JPL Horizons",
+    "Precise positions for the sky view"
+   ],
+   [
+    "NASA APOD",
+    "Astronomy picture of the day"
+   ],
+   [
+    "Wikipedia",
+    "Facts and photos of planets and stars"
+   ],
+   [
+    "Spaceflight News API",
+    "Spaceflight news"
+   ]
+  ],
+  "promise_title": "Made for learning, not for selling",
+  "promises": [
+   [
+    "No account",
+    "Open the app and start. There's nothing to sign up for."
+   ],
+   [
+    "No ads, no tracking",
+    "No analytics, no advertising and no profiles, in the app or on this website."
+   ],
+   [
+    "Free",
+    "Every feature, at no cost."
+   ]
+  ],
+  "footer_issues": "Report a problem on GitHub",
+  "skip": "Skip to content"
  },
  "de": {
   "name": "Deutsch",
@@ -209,7 +324,122 @@
     "Sammelt die App Daten über mich?",
     "Nein. Es gibt keine Konten, keine Analyse, keine Werbung und kein Tracking. Siehe <a href=\"{privacy}\">Datenschutzerklärung</a>."
    ]
-  ]
+  ],
+  "nav_features": "Funktionen",
+  "nav_week": "Diese Woche",
+  "hero_eyebrow": "Erdnahe Objekte, erklärt",
+  "hero_title": "Sieh, was an der Erde <em>vorbeifliegt</em>.",
+  "soon": "Bald im App Store",
+  "free_iphone": "Kostenlos · iPhone",
+  "hero_cta": "Die Vorbeiflüge dieser Woche",
+  "hero_alt": "Die Himmelsansicht von NEO Tracker verfolgt einen Asteroiden, dahinter die Liste der Annäherungen dieser Woche",
+  "week_kicker": "Live von der NASA · stündlich aktualisiert",
+  "week_title": "Die Vorbeiflüge dieser Woche",
+  "week_lead": "Jeder Asteroid, den die NASA diese Woche an der Erde erwartet, eingeordnet nach seinem Abstand. Eine Monddistanz (LD) ist die Entfernung zum Mond, etwa 384.400 km.",
+  "week_loading": "Daten dieser Woche werden geladen…",
+  "week_error": "Die Live-Daten können gerade nicht geladen werden. Bitte versuche es später noch einmal.",
+  "stat_count": "Objekte diese Woche",
+  "stat_closest": "nächster Vorbeiflug",
+  "stat_hazardous": "potenziell gefährlich",
+  "stat_fastest": "am schnellsten",
+  "earth": "Erde",
+  "moon": "Mond",
+  "geo": "Geostationäre Satelliten",
+  "axis": "Abstand in Monddistanzen (logarithmisch)",
+  "legend_hazard": "Potenziell gefährlich",
+  "legend_other": "Andere Asteroiden",
+  "legend_size": "Größerer Punkt, größeres Objekt",
+  "table_title": "Die nächsten Vorbeiflüge, die noch kommen",
+  "col_object": "Objekt",
+  "col_date": "Größte Annäherung",
+  "col_distance": "Abstand",
+  "col_speed": "Tempo",
+  "col_size": "Größe",
+  "data_updated": "NASA-Daten kopiert {time}",
+  "week_note": "Das sind Vorhersagen der NASA, gezeigt zum Lernen. Nichts davon ist eine offizielle Warnung; dafür gibt es NASA CNEOS und das NEO Coordination Centre der ESA.",
+  "features_kicker": "In der App",
+  "features_title": "Eine Sternwarte für die Hosentasche",
+  "features_lead": "Fünf Bereiche zum Entdecken, alle mit echten Daten und verständlich erklärt.",
+  "features": [
+   [
+    "Himmelsansicht",
+    "Halte dein Handy in den Himmel",
+    "Halte dein iPhone nachts nach oben und NEO Tracker sagt dir, was du siehst: Planeten, helle Sterne, Sternbilder und Asteroiden in der Nähe. Die Positionen berechnet das Handy selbst, aus deinem Standort und seiner Ausrichtung.",
+    "Himmelsansicht verfolgt den Asteroiden 2018 VA2 über Chicago",
+    "Himmelsansicht mit ausgewähltem Jupiter und seiner Entfernung"
+   ],
+   [
+    "Annäherungen",
+    "Jeder Vorbeiflug, genau vermessen",
+    "Die Annäherungen dieser Woche und der nächsten 60 Tage: Abstand, Tempo, Größe und Helligkeit jedes Objekts, dazu ein einfacher Risikowert, dessen Formel die App Schritt für Schritt erklärt.",
+    "Liste der Annäherungen dieser Woche mit Abstand, Tempo, Durchmesser und Risikowert"
+   ],
+   [
+    "Wissenschaftslabor",
+    "Rechne die Physik selbst nach",
+    "Verändere im Bahnsimulator die Umlaufbahn eines Asteroiden, oder wähle Größe, Tempo und Material und sieh zu, wie der Einschlagsrechner die Energie Zeile für Zeile ausrechnet. Dazu ein Quiz, ein Glossar und Unterrichtsaktivitäten.",
+    "Bahnsimulator mit Schiebereglern für die Umlaufbahn eines Asteroiden",
+    "Einschlagsrechner mit dem Rechenweg Schritt für Schritt"
+   ],
+   [
+    "Himmel heute Nacht",
+    "Was heute Nacht zu sehen ist",
+    "Was heute Nacht über dir steht, die Sternbilder und ihre Geschichten, das Bild des Tages der NASA und 3D-Ansichten des Sonnensystems.",
+    "Menü „Weltraum entdecken“ mit News, Himmel, Sternbildern und 3D-Modellen"
+   ],
+   [
+    "Raumfahrt-News",
+    "Immer auf dem Laufenden",
+    "Die neuesten Raumfahrt-Nachrichten mit Suche und Datumsfilter. Artikel der NASA öffnen sich komplett, direkt in der App.",
+    "Raumfahrt-News mit Datumsfiltern"
+   ]
+  ],
+  "data_kicker": "Offene Daten",
+  "data_title": "Gebaut auf offener Wissenschaft",
+  "data_lead": "Alles in der App stammt aus kostenlosen, öffentlichen Diensten. Die Annäherungsdaten werden einmal pro Stunde von der NASA kopiert und von dieser Website ausgeliefert, damit die App die NASA seltener fragen muss.",
+  "sources": [
+   [
+    "NASA NeoWs",
+    "Annäherungen, Größen und Gefahrenmarkierungen"
+   ],
+   [
+    "NASA/JPL Solar System Dynamics",
+    "Umlaufbahnen und Objektdetails"
+   ],
+   [
+    "JPL Horizons",
+    "Genaue Positionen für die Himmelsansicht"
+   ],
+   [
+    "NASA APOD",
+    "Astronomiebild des Tages"
+   ],
+   [
+    "Wikipedia",
+    "Fakten und Fotos zu Planeten und Sternen"
+   ],
+   [
+    "Spaceflight News API",
+    "Raumfahrt-Nachrichten"
+   ]
+  ],
+  "promise_title": "Gemacht zum Lernen, nicht zum Verkaufen",
+  "promises": [
+   [
+    "Kein Konto",
+    "App öffnen und loslegen. Es gibt nichts, wofür du dich anmelden musst."
+   ],
+   [
+    "Keine Werbung, kein Tracking",
+    "Keine Analyse, keine Werbung und keine Profile, weder in der App noch auf dieser Website."
+   ],
+   [
+    "Kostenlos",
+    "Alle Funktionen, ohne Kosten."
+   ]
+  ],
+  "footer_issues": "Ein Problem auf GitHub melden",
+  "skip": "Zum Inhalt springen"
  },
  "pl": {
   "name": "Polski",
@@ -315,7 +545,122 @@
     "Czy aplikacja zbiera dane o mnie?",
     "Nie. Nie ma kont, analityki, reklam ani śledzenia. Zobacz <a href=\"{privacy}\">politykę prywatności</a>."
    ]
-  ]
+  ],
+  "nav_features": "Funkcje",
+  "nav_week": "Ten tydzień",
+  "hero_eyebrow": "Obiekty bliskie Ziemi w przystępnej formie",
+  "hero_title": "Zobacz, co <em>przelatuje</em> obok Ziemi.",
+  "soon": "Wkrótce w App Store",
+  "free_iphone": "Za darmo · iPhone",
+  "hero_cta": "Przeloty w tym tygodniu",
+  "hero_alt": "Widok nieba w NEO Tracker śledzący planetoidę, a za nim lista bliskich przelotów w tym tygodniu",
+  "week_kicker": "Na żywo z NASA · co godzinę",
+  "week_title": "Przeloty w tym tygodniu",
+  "week_lead": "Każda planetoida, która według NASA minie Ziemię w tym tygodniu, ułożona według odległości. Jedna odległość księżycowa (LD) to dystans do Księżyca, około 384 400 km.",
+  "week_loading": "Wczytywanie danych z tego tygodnia…",
+  "week_error": "Nie udało się teraz wczytać aktualnych danych. Spróbuj ponownie później.",
+  "stat_count": "obiektów w tym tygodniu",
+  "stat_closest": "najbliższy przelot",
+  "stat_hazardous": "potencjalnie groźne",
+  "stat_fastest": "najszybszy",
+  "earth": "Ziemia",
+  "moon": "Księżyc",
+  "geo": "Satelity geostacjonarne",
+  "axis": "Odległość w odległościach księżycowych (skala logarytmiczna)",
+  "legend_hazard": "Potencjalnie groźne",
+  "legend_other": "Inne planetoidy",
+  "legend_size": "Większa kropka, większy obiekt",
+  "table_title": "Najbliższe nadchodzące przeloty",
+  "col_object": "Obiekt",
+  "col_date": "Największe zbliżenie",
+  "col_distance": "Odległość",
+  "col_speed": "Prędkość",
+  "col_size": "Rozmiar",
+  "data_updated": "Dane NASA skopiowane {time}",
+  "week_note": "To prognozy NASA, pokazane w celach edukacyjnych. Nic tutaj nie jest oficjalnym ostrzeżeniem; takie znajdziesz w NASA CNEOS i NEO Coordination Centre ESA.",
+  "features_kicker": "W aplikacji",
+  "features_title": "Obserwatorium w kieszeni",
+  "features_lead": "Pięć miejsc do odkrywania, wszystkie oparte na prawdziwych danych i wyjaśnione prostym językiem.",
+  "features": [
+   [
+    "Widok nieba",
+    "Skieruj telefon w niebo",
+    "Unieś iPhone’a nocą, a NEO Tracker powie Ci, na co patrzysz: planety, jasne gwiazdy, gwiazdozbiory i przelatujące w pobliżu planetoidy. Pozycje liczy sam telefon na podstawie Twojej lokalizacji i kierunku, w którym jest skierowany.",
+    "Widok nieba śledzący planetoidę 2018 VA2 nad Chicago",
+    "Widok nieba z zaznaczonym Jowiszem i jego odległością"
+   ],
+   [
+    "Bliskie przeloty",
+    "Każdy przelot w liczbach",
+    "Bliskie przeloty w tym tygodniu i w ciągu 60 dni: odległość, prędkość, rozmiar i jasność każdego obiektu, a do tego prosty wskaźnik ryzyka, którego wzór aplikacja wyjaśnia krok po kroku.",
+    "Lista bliskich przelotów w tym tygodniu z odległością, prędkością, średnicą i wskaźnikiem ryzyka"
+   ],
+   [
+    "Laboratorium naukowe",
+    "Policz fizykę sam",
+    "Zmieniaj orbitę planetoidy w symulatorze orbit albo wybierz rozmiar, prędkość i materiał i zobacz, jak kalkulator zderzeń liczy energię linijka po linijce. Do tego quiz, słowniczek i zajęcia dla klas.",
+    "Symulator orbit z suwakami orbity planetoidy",
+    "Kalkulator energii zderzenia z obliczeniami krok po kroku"
+   ],
+   [
+    "Niebo dziś wieczorem",
+    "Co widać dziś na niebie",
+    "Co jest nad Tobą dziś wieczorem, gwiazdozbiory i ich historie, zdjęcie dnia NASA oraz widoki 3D Układu Słonecznego.",
+    "Menu „Odkrywaj kosmos” z wiadomościami, niebem, gwiazdozbiorami i modelami 3D"
+   ],
+   [
+    "Wiadomości kosmiczne",
+    "Bądź na bieżąco",
+    "Najnowsze wiadomości o lotach kosmicznych z wyszukiwarką i filtrami dat. Artykuły NASA otwierają się w całości, prosto w aplikacji.",
+    "Wiadomości kosmiczne z filtrami dat"
+   ]
+  ],
+  "data_kicker": "Otwarte dane",
+  "data_title": "Zbudowane na otwartej nauce",
+  "data_lead": "Wszystko w aplikacji pochodzi z darmowych, publicznych usług. Dane o przelotach są kopiowane z NASA raz na godzinę i udostępniane z tej strony, dzięki czemu aplikacja rzadziej musi pytać NASA.",
+  "sources": [
+   [
+    "NASA NeoWs",
+    "Bliskie przeloty, rozmiary i oznaczenia zagrożenia"
+   ],
+   [
+    "NASA/JPL Solar System Dynamics",
+    "Orbity i szczegóły obiektów"
+   ],
+   [
+    "JPL Horizons",
+    "Dokładne pozycje dla widoku nieba"
+   ],
+   [
+    "NASA APOD",
+    "Astronomiczne zdjęcie dnia"
+   ],
+   [
+    "Wikipedia",
+    "Fakty i zdjęcia planet i gwiazd"
+   ],
+   [
+    "Spaceflight News API",
+    "Wiadomości o lotach kosmicznych"
+   ]
+  ],
+  "promise_title": "Stworzone do nauki, nie do sprzedaży",
+  "promises": [
+   [
+    "Bez konta",
+    "Otwórz aplikację i zaczynaj. Nie trzeba się nigdzie rejestrować."
+   ],
+   [
+    "Bez reklam i śledzenia",
+    "Bez analityki, reklam i profili, ani w aplikacji, ani na tej stronie."
+   ],
+   [
+    "Za darmo",
+    "Wszystkie funkcje bez żadnych opłat."
+   ]
+  ],
+  "footer_issues": "Zgłoś problem na GitHubie",
+  "skip": "Przejdź do treści"
  },
  "fr": {
   "name": "Français",
@@ -421,7 +766,122 @@
     "L'app collecte-t-elle des données sur moi ?",
     "Non. Pas de compte, d'outils d'analyse, de publicité ni de pistage. Consultez la <a href=\"{privacy}\">politique de confidentialité</a>."
    ]
-  ]
+  ],
+  "nav_features": "Fonctionnalités",
+  "nav_week": "Cette semaine",
+  "hero_eyebrow": "Les géocroiseurs, expliqués",
+  "hero_title": "Voyez ce qui <em>frôle</em> la Terre.",
+  "soon": "Bientôt sur l'App Store",
+  "free_iphone": "Gratuit · iPhone",
+  "hero_cta": "Les passages de la semaine",
+  "hero_alt": "La vue du ciel de NEO Tracker suit un astéroïde, avec derrière la liste des passages rapprochés de la semaine",
+  "week_kicker": "En direct de la NASA · mis à jour toutes les heures",
+  "week_title": "Les passages de la semaine",
+  "week_lead": "Chaque astéroïde que la NASA attend près de la Terre cette semaine, placé selon sa distance. Une distance lunaire (LD) correspond à la distance de la Lune, environ 384 400 km.",
+  "week_loading": "Chargement des données de la semaine…",
+  "week_error": "Les données en direct ne peuvent pas être chargées pour le moment. Réessayez plus tard.",
+  "stat_count": "objets cette semaine",
+  "stat_closest": "passage le plus proche",
+  "stat_hazardous": "potentiellement dangereux",
+  "stat_fastest": "le plus rapide",
+  "earth": "Terre",
+  "moon": "Lune",
+  "geo": "Satellites géostationnaires",
+  "axis": "Distance en distances lunaires (échelle logarithmique)",
+  "legend_hazard": "Potentiellement dangereux",
+  "legend_other": "Autres astéroïdes",
+  "legend_size": "Plus le point est gros, plus l'objet l'est",
+  "table_title": "Les passages les plus proches à venir",
+  "col_object": "Objet",
+  "col_date": "Approche maximale",
+  "col_distance": "Distance",
+  "col_speed": "Vitesse",
+  "col_size": "Taille",
+  "data_updated": "Données NASA copiées {time}",
+  "week_note": "Ce sont des prévisions de la NASA, présentées à but éducatif. Rien ici n'est une alerte officielle ; pour cela, consultez le CNEOS de la NASA et le NEO Coordination Centre de l'ESA.",
+  "features_kicker": "Dans l'app",
+  "features_title": "Un observatoire de poche",
+  "features_lead": "Cinq espaces à explorer, tous fondés sur des données réelles et expliqués simplement.",
+  "features": [
+   [
+    "Vue du ciel",
+    "Pointez votre téléphone vers le ciel",
+    "Levez votre iPhone la nuit et NEO Tracker vous dit ce que vous regardez : planètes, étoiles brillantes, constellations et astéroïdes qui passent à proximité. Les positions sont calculées sur le téléphone à partir de votre position et de son orientation.",
+    "Vue du ciel suivant l'astéroïde 2018 VA2 au-dessus de Chicago",
+    "Vue du ciel avec Jupiter sélectionnée et sa distance"
+   ],
+   [
+    "Passages rapprochés",
+    "Chaque passage, en détail",
+    "Les passages rapprochés de la semaine et des 60 prochains jours : distance, vitesse, taille et luminosité de chaque objet, avec un indice de risque simple dont l'app explique la formule pas à pas.",
+    "Liste des passages rapprochés de la semaine avec distance, vitesse, diamètre et indice de risque"
+   ],
+   [
+    "Labo scientifique",
+    "Faites la physique vous-même",
+    "Modifiez l'orbite d'un astéroïde dans le simulateur, ou choisissez une taille, une vitesse et un matériau et regardez le calculateur d'impact obtenir l'énergie ligne par ligne. Avec un quiz, un glossaire et des activités pour la classe.",
+    "Simulateur d'orbites avec des curseurs pour l'orbite d'un astéroïde",
+    "Calculateur d'énergie d'impact avec le calcul pas à pas"
+   ],
+   [
+    "Le ciel ce soir",
+    "Ce qu'il y a là-haut ce soir",
+    "Ce qui est au-dessus de vous ce soir, les constellations et leurs histoires, l'image du jour de la NASA et des vues 3D du système solaire.",
+    "Menu Explorer l'espace avec actualités, ciel, constellations et modèles 3D"
+   ],
+   [
+    "Actualités spatiales",
+    "Restez informé",
+    "Les dernières nouvelles du spatial, avec recherche et filtres par date. Les articles de la NASA s'ouvrent en entier, directement dans l'app.",
+    "Fil d'actualités spatiales avec filtres par date"
+   ]
+  ],
+  "data_kicker": "Données ouvertes",
+  "data_title": "Fondé sur la science ouverte",
+  "data_lead": "Tout dans l'app provient de services publics gratuits. Les données de passages sont copiées depuis la NASA une fois par heure et servies par ce site, pour que l'app interroge moins souvent la NASA.",
+  "sources": [
+   [
+    "NASA NeoWs",
+    "Passages rapprochés, tailles et indicateurs de danger"
+   ],
+   [
+    "NASA/JPL Solar System Dynamics",
+    "Orbites et détails des objets"
+   ],
+   [
+    "JPL Horizons",
+    "Positions précises pour la vue du ciel"
+   ],
+   [
+    "NASA APOD",
+    "Image astronomique du jour"
+   ],
+   [
+    "Wikipedia",
+    "Faits et photos des planètes et des étoiles"
+   ],
+   [
+    "Spaceflight News API",
+    "Actualités spatiales"
+   ]
+  ],
+  "promise_title": "Conçu pour apprendre, pas pour vendre",
+  "promises": [
+   [
+    "Pas de compte",
+    "Ouvrez l'app et commencez. Aucune inscription."
+   ],
+   [
+    "Ni publicité ni pistage",
+    "Pas d'analyse d'audience, pas de publicité, pas de profils, ni dans l'app ni sur ce site."
+   ],
+   [
+    "Gratuit",
+    "Toutes les fonctionnalités, sans frais."
+   ]
+  ],
+  "footer_issues": "Signaler un problème sur GitHub",
+  "skip": "Aller au contenu"
  },
  "es": {
   "name": "Español",
@@ -527,7 +987,122 @@
     "¿La app recopila datos sobre mí?",
     "No. No hay cuentas, analítica, anuncios ni seguimiento. Consulta la <a href=\"{privacy}\">política de privacidad</a>."
    ]
-  ]
+  ],
+  "nav_features": "Funciones",
+  "nav_week": "Esta semana",
+  "hero_eyebrow": "Los objetos cercanos a la Tierra, explicados",
+  "hero_title": "Descubre qué <em>pasa</em> junto a la Tierra.",
+  "soon": "Muy pronto en el App Store",
+  "free_iphone": "Gratis · iPhone",
+  "hero_cta": "Los pasos de esta semana",
+  "hero_alt": "La vista del cielo de NEO Tracker siguiendo un asteroide, con la lista de aproximaciones de esta semana detrás",
+  "week_kicker": "En directo de la NASA · cada hora",
+  "week_title": "Los pasos de esta semana",
+  "week_lead": "Cada asteroide que la NASA espera cerca de la Tierra esta semana, situado según lo cerca que pasa. Una distancia lunar (LD) es la distancia a la Luna, unos 384 400 km.",
+  "week_loading": "Cargando los datos de esta semana…",
+  "week_error": "Ahora mismo no se pueden cargar los datos en directo. Vuelve a intentarlo más tarde.",
+  "stat_count": "objetos esta semana",
+  "stat_closest": "paso más cercano",
+  "stat_hazardous": "potencialmente peligrosos",
+  "stat_fastest": "el más rápido",
+  "earth": "Tierra",
+  "moon": "Luna",
+  "geo": "Satélites geoestacionarios",
+  "axis": "Distancia en distancias lunares (escala logarítmica)",
+  "legend_hazard": "Potencialmente peligroso",
+  "legend_other": "Otros asteroides",
+  "legend_size": "Punto más grande, objeto más grande",
+  "table_title": "Los pasos más cercanos que quedan",
+  "col_object": "Objeto",
+  "col_date": "Máxima aproximación",
+  "col_distance": "Distancia",
+  "col_speed": "Velocidad",
+  "col_size": "Tamaño",
+  "data_updated": "Datos de la NASA copiados {time}",
+  "week_note": "Son predicciones de la NASA, mostradas con fines educativos. Nada de esto es una alerta oficial; para eso, consulta el CNEOS de la NASA y el NEO Coordination Centre de la ESA.",
+  "features_kicker": "Dentro de la app",
+  "features_title": "Un observatorio de bolsillo",
+  "features_lead": "Cinco lugares para explorar, todos con datos reales y explicados con palabras sencillas.",
+  "features": [
+   [
+    "Vista del cielo",
+    "Apunta el móvil al cielo",
+    "Levanta tu iPhone de noche y NEO Tracker te dice qué estás mirando: planetas, estrellas brillantes, constelaciones y asteroides que pasan cerca. Las posiciones se calculan en el propio teléfono a partir de tu ubicación y de hacia dónde apunta.",
+    "Vista del cielo siguiendo el asteroide 2018 VA2 sobre Chicago",
+    "Vista del cielo con Júpiter seleccionado y su distancia"
+   ],
+   [
+    "Aproximaciones",
+    "Cada paso, al detalle",
+    "Las aproximaciones de esta semana y de los próximos 60 días: distancia, velocidad, tamaño y brillo de cada objeto, y un índice de riesgo sencillo cuya fórmula la app explica paso a paso.",
+    "Lista de aproximaciones de esta semana con distancia, velocidad, diámetro e índice de riesgo"
+   ],
+   [
+    "Laboratorio científico",
+    "Haz tú mismo la física",
+    "Cambia la órbita de un asteroide en el simulador de órbitas, o elige tamaño, velocidad y material y mira cómo la calculadora de impactos obtiene la energía línea a línea. Además, un quiz, un glosario y actividades para clase.",
+    "Simulador de órbitas con controles para la órbita de un asteroide",
+    "Calculadora de energía de impacto con las cuentas paso a paso"
+   ],
+   [
+    "El cielo esta noche",
+    "Qué se ve esta noche",
+    "Qué hay sobre ti esta noche, las constelaciones y sus historias, la imagen del día de la NASA y vistas 3D del sistema solar.",
+    "Menú Explorar el espacio con noticias, cielo, constelaciones y modelos 3D"
+   ],
+   [
+    "Noticias espaciales",
+    "Mantente al día",
+    "Las últimas noticias de vuelos espaciales, con búsqueda y filtros por fecha. Los artículos de la NASA se abren completos, dentro de la app.",
+    "Noticias espaciales con filtros por fecha"
+   ]
+  ],
+  "data_kicker": "Datos abiertos",
+  "data_title": "Construido sobre ciencia abierta",
+  "data_lead": "Todo lo que hay en la app viene de servicios públicos y gratuitos. Los datos de aproximaciones se copian de la NASA una vez por hora y se sirven desde esta web, así la app tiene que consultar menos a la NASA.",
+  "sources": [
+   [
+    "NASA NeoWs",
+    "Aproximaciones, tamaños y avisos de peligro"
+   ],
+   [
+    "NASA/JPL Solar System Dynamics",
+    "Órbitas y detalles de los objetos"
+   ],
+   [
+    "JPL Horizons",
+    "Posiciones precisas para la vista del cielo"
+   ],
+   [
+    "NASA APOD",
+    "Imagen astronómica del día"
+   ],
+   [
+    "Wikipedia",
+    "Datos y fotos de planetas y estrellas"
+   ],
+   [
+    "Spaceflight News API",
+    "Noticias espaciales"
+   ]
+  ],
+  "promise_title": "Hecho para aprender, no para vender",
+  "promises": [
+   [
+    "Sin cuenta",
+    "Abre la app y empieza. No hay que registrarse en nada."
+   ],
+   [
+    "Sin anuncios ni seguimiento",
+    "Sin analíticas, sin publicidad y sin perfiles, ni en la app ni en esta web."
+   ],
+   [
+    "Gratis",
+    "Todas las funciones, sin coste."
+   ]
+  ],
+  "footer_issues": "Informar de un problema en GitHub",
+  "skip": "Saltar al contenido"
  },
  "it": {
   "name": "Italiano",
@@ -633,6 +1208,121 @@
     "L'app raccoglie dati su di me?",
     "No. Nessun account, analisi, pubblicità o tracciamento. Consulta l'<a href=\"{privacy}\">informativa sulla privacy</a>."
    ]
-  ]
+  ],
+  "nav_features": "Funzioni",
+  "nav_week": "Questa settimana",
+  "hero_eyebrow": "Gli oggetti vicini alla Terra, spiegati",
+  "hero_title": "Scopri cosa <em>sfiora</em> la Terra.",
+  "soon": "Presto sull'App Store",
+  "free_iphone": "Gratis · iPhone",
+  "hero_cta": "I passaggi di questa settimana",
+  "hero_alt": "La vista del cielo di NEO Tracker che segue un asteroide, con dietro l'elenco dei passaggi ravvicinati della settimana",
+  "week_kicker": "In diretta dalla NASA · ogni ora",
+  "week_title": "I passaggi di questa settimana",
+  "week_lead": "Ogni asteroide che la NASA prevede vicino alla Terra questa settimana, disposto in base a quanto si avvicina. Una distanza lunare (LD) è la distanza dalla Luna, circa 384.400 km.",
+  "week_loading": "Caricamento dei dati della settimana…",
+  "week_error": "Al momento non è possibile caricare i dati in tempo reale. Riprova più tardi.",
+  "stat_count": "oggetti questa settimana",
+  "stat_closest": "passaggio più vicino",
+  "stat_hazardous": "potenzialmente pericolosi",
+  "stat_fastest": "il più veloce",
+  "earth": "Terra",
+  "moon": "Luna",
+  "geo": "Satelliti geostazionari",
+  "axis": "Distanza in distanze lunari (scala logaritmica)",
+  "legend_hazard": "Potenzialmente pericoloso",
+  "legend_other": "Altri asteroidi",
+  "legend_size": "Punto più grande, oggetto più grande",
+  "table_title": "I passaggi più vicini ancora in arrivo",
+  "col_object": "Oggetto",
+  "col_date": "Massimo avvicinamento",
+  "col_distance": "Distanza",
+  "col_speed": "Velocità",
+  "col_size": "Dimensioni",
+  "data_updated": "Dati NASA copiati {time}",
+  "week_note": "Sono previsioni della NASA, mostrate a scopo didattico. Niente qui è un avviso ufficiale; per quello, consulta il CNEOS della NASA e il NEO Coordination Centre dell'ESA.",
+  "features_kicker": "Nell'app",
+  "features_title": "Un osservatorio tascabile",
+  "features_lead": "Cinque luoghi da esplorare, tutti basati su dati reali e spiegati in modo semplice.",
+  "features": [
+   [
+    "Vista del cielo",
+    "Punta il telefono verso il cielo",
+    "Alza il tuo iPhone di notte e NEO Tracker ti dice cosa stai guardando: pianeti, stelle luminose, costellazioni e asteroidi che passano vicino. Le posizioni sono calcolate dal telefono stesso, in base alla tua posizione e a dove è puntato.",
+    "Vista del cielo che segue l'asteroide 2018 VA2 sopra Chicago",
+    "Vista del cielo con Giove selezionato e la sua distanza"
+   ],
+   [
+    "Passaggi ravvicinati",
+    "Ogni passaggio, nel dettaglio",
+    "I passaggi ravvicinati di questa settimana e dei prossimi 60 giorni: distanza, velocità, dimensioni e luminosità di ogni oggetto, più un semplice indice di rischio di cui l'app spiega la formula passo dopo passo.",
+    "Elenco dei passaggi ravvicinati della settimana con distanza, velocità, diametro e indice di rischio"
+   ],
+   [
+    "Laboratorio scientifico",
+    "Fai tu i calcoli",
+    "Modifica l'orbita di un asteroide nel simulatore di orbite, oppure scegli dimensioni, velocità e materiale e guarda il calcolatore di impatti ricavare l'energia riga per riga. In più un quiz, un glossario e attività per la classe.",
+    "Simulatore di orbite con cursori per l'orbita di un asteroide",
+    "Calcolatore dell'energia d'impatto con i passaggi del calcolo"
+   ],
+   [
+    "Il cielo stasera",
+    "Cosa c'è lassù stasera",
+    "Cosa c'è sopra di te stasera, le costellazioni e le loro storie, l'immagine del giorno della NASA e viste 3D del sistema solare.",
+    "Menu Esplora lo spazio con notizie, cielo, costellazioni e modelli 3D"
+   ],
+   [
+    "Notizie spaziali",
+    "Resta aggiornato",
+    "Le ultime notizie sui voli spaziali, con ricerca e filtri per data. Gli articoli della NASA si aprono per intero, direttamente nell'app.",
+    "Notizie spaziali con filtri per data"
+   ]
+  ],
+  "data_kicker": "Dati aperti",
+  "data_title": "Costruito sulla scienza aperta",
+  "data_lead": "Tutto nell'app proviene da servizi pubblici gratuiti. I dati sui passaggi vengono copiati dalla NASA una volta all'ora e serviti da questo sito, così l'app deve interpellare la NASA meno spesso.",
+  "sources": [
+   [
+    "NASA NeoWs",
+    "Passaggi ravvicinati, dimensioni e indicatori di pericolo"
+   ],
+   [
+    "NASA/JPL Solar System Dynamics",
+    "Orbite e dettagli degli oggetti"
+   ],
+   [
+    "JPL Horizons",
+    "Posizioni precise per la vista del cielo"
+   ],
+   [
+    "NASA APOD",
+    "Immagine astronomica del giorno"
+   ],
+   [
+    "Wikipedia",
+    "Fatti e foto di pianeti e stelle"
+   ],
+   [
+    "Spaceflight News API",
+    "Notizie spaziali"
+   ]
+  ],
+  "promise_title": "Fatto per imparare, non per vendere",
+  "promises": [
+   [
+    "Nessun account",
+    "Apri l'app e inizia. Non c'è nulla a cui iscriversi."
+   ],
+   [
+    "Niente pubblicità né tracciamento",
+    "Nessuna analisi, nessuna pubblicità e nessun profilo, né nell'app né su questo sito."
+   ],
+   [
+    "Gratis",
+    "Tutte le funzioni, senza costi."
+   ]
+  ],
+  "footer_issues": "Segnala un problema su GitHub",
+  "skip": "Vai al contenuto"
  }
 }

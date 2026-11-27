@@ -82,61 +82,196 @@ document.addEventListener("click", function (e) {
 </script>"""
 
 
-def page(lang, name, title, description, main):
+ICONS = {
+    "account": '<path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M4.5 20c1.3-3.4 4.1-5 7.5-5s6.2 1.6 7.5 5"/><path d="M4 4l16 16"/>',
+    "track": '<path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M8.8 12.2l2.2 2.2 4.4-4.6"/>',
+    "free": '<rect x="3.5" y="8.5" width="17" height="4" rx="1"/><path d="M5 12.5v8h14v-8M12 8.5v12M12 8.5c-1.5-3.5-5.5-4-5.5-1.5 0 1.6 2.6 1.5 5.5 1.5zM12 8.5c1.5-3.5 5.5-4 5.5-1.5 0 1.6-2.6 1.5-5.5 1.5z"/>',
+}
+SHOTS = [["neo-sky.webp", "neo-jupiter.webp"], ["neo-list.webp"], ["neo-orbit.webp", "neo-impact.webp"], ["neo-explore.webp"], ["neo-news.webp"]]
+FEATURE_IDS = ["sky", "approaches", "lab", "tonight", "news"]
+LOGO = ('<svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5.2" fill="currentColor"/>'
+        '<ellipse cx="16" cy="16" rx="14" ry="6.2" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".55"/>'
+        '<circle cx="27.6" cy="9.6" r="2.1" fill="var(--amber)"/></svg>')
+
+
+def page(lang, name, title, description, main, head_band=""):
     t = CONTENT[lang]
     up = "" if lang == "en" else "../"
+    home_href = href(lang, lang, 'index.html')
+    on_home = name == "index.html"
+    section = (lambda frag: f"#{frag}") if on_home else (lambda frag: f"{home_href}#{frag}")
     alternates = "\n".join(f'<link rel="alternate" hreflang="{o}" href="{href(lang, o, name)}">' for o in LANGS)
-    script = (REDIRECT % (json.dumps(LANGS), json.dumps("" if name == "index.html" else name))) if lang == "en" else REMEMBER
+    script = (REDIRECT % (json.dumps(LANGS), json.dumps("" if on_home else name))) if lang == "en" else REMEMBER
+    current = lambda n: ' aria-current="page"' if n == name else ""
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#05070d">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(description)}">
+<meta property="og:title" content="{html.escape(title)}">
+<meta property="og:description" content="{html.escape(description)}">
+<meta property="og:image" content="https://max-1902.github.io/neotracker-site/icon.png">
 <link rel="icon" href="{up}icon.png">
 <link rel="apple-touch-icon" href="{up}icon.png">
+<link rel="preload" href="{up}fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{up}fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}style.css">
 {alternates}
 <link rel="alternate" hreflang="x-default" href="{href(lang, 'en', name)}">
 {script}
 </head>
-<body>
+<body class="{'home' if on_home else 'doc'}">
+<a class="skip" href="#main">{html.escape(t.get("skip", "Skip to content"))}</a>
+<div class="night">
+<canvas class="stars" aria-hidden="true"></canvas>
 <header class="top">
-  <a class="brand" href="{href(lang, lang, 'index.html')}"><img src="{up}icon.png" alt="" width="28" height="28"><span>NEO Tracker</span></a>
-  <nav>
-    <a href="{href(lang, lang, 'privacy.html')}">{t["nav_privacy"]}</a>
-    <a href="{href(lang, lang, 'support.html')}">{t["nav_support"]}</a>
+  <a class="brand" href="{home_href}">{LOGO}<span>NEO Tracker</span></a>
+  <nav aria-label="NEO Tracker">
+    <a class="opt" href="{section('features')}">{t["nav_features"]}</a>
+    <a class="opt" href="{section('week')}">{t["nav_week"]}</a>
+    <a href="{href(lang, lang, 'privacy.html')}"{current('privacy.html')}>{t["nav_privacy"]}</a>
+    <a href="{href(lang, lang, 'support.html')}"{current('support.html')}>{t["nav_support"]}</a>
     {language_menu(lang, name)}
   </nav>
 </header>
-<main>
+{head_band}
+</div>
+<main id="main">
 {main}
 </main>
-<footer>
-  <p>{html.escape(t["footer"])}</p>
+<footer class="foot">
+  <div class="foot-in">
+    <a class="brand" href="{home_href}">{LOGO}<span>NEO Tracker</span></a>
+    <p class="foot-links"><a href="{href(lang, lang, 'privacy.html')}">{t["privacy_title"]}</a><a href="{href(lang, lang, 'support.html')}">{t["support_title"]}</a><a href="{ISSUES}">{t["footer_issues"]}</a></p>
+    <p class="foot-note">{html.escape(t["footer"])}</p>
+  </div>
 </footer>
+<script src="{up}site.js" defer></script>
 </body>
 </html>
 """
 
 
+def phone(up, img, alt, cls="phone", eager=False):
+    loading = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    return (f'<figure class="{cls}"><img src="{up}images/{img}" alt="{html.escape(alt)}" width="540" height="1079" '
+            f'{loading} decoding="async"></figure>')
+
+
+def home_band(lang):
+    t = CONTENT[lang]
+    up = "" if lang == "en" else "../"
+    return f"""<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>{html.escape(t["hero_eyebrow"])}</p>
+    <h1>{t["hero_title"]}</h1>
+    <p class="lead">{html.escape(t["home_lead"])}</p>
+    <div class="cta">
+      <span class="store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.8 1.3 10.3.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.2zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.5-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.4z" fill="currentColor"/></svg><span><small>{html.escape(t["free_iphone"])}</small>{html.escape(t["soon"])}</span></span>
+      <a class="ghost" href="#week">{html.escape(t["hero_cta"])} <span aria-hidden="true">↓</span></a>
+    </div>
+    <p class="hero-live" data-live hidden></p>
+  </div>
+  <div class="hero-art" aria-hidden="false">
+    <svg class="orbit" viewBox="0 0 600 600" aria-hidden="true">
+      <ellipse cx="300" cy="300" rx="285" ry="118" transform="rotate(-24 300 300)"/>
+      <ellipse cx="300" cy="300" rx="230" ry="88" transform="rotate(-24 300 300)" class="o2"/>
+      <g class="spin"><circle cx="560" cy="185" r="6" class="rock"/></g>
+    </svg>
+    {phone(up, "neo-list.webp", "", "phone back")}
+    {phone(up, "neo-sky.webp", t["hero_alt"], "phone front", eager=True)}
+  </div>
+</section>"""
+
+
 def home(lang):
     t = CONTENT[lang]
     up = "" if lang == "en" else "../"
-    cards = "\n".join(f'<div class="card"><h2>{html.escape(a)}</h2><p>{html.escape(b)}</p></div>' for a, b in t["cards"])
-    return f"""<section class="hero">
-<img src="{up}icon.png" alt="" width="112" height="112">
-<h1>{t["home_title"]}</h1>
-<p class="lead">{html.escape(t["home_lead"])}</p>
+    strings = {k: t[k] for k in ("week_loading", "week_error", "stat_count", "stat_closest", "stat_hazardous", "stat_fastest",
+                                 "earth", "moon", "geo", "axis", "col_object", "col_date", "col_distance", "col_speed",
+                                 "col_size", "data_updated", "legend_hazard")}
+    features = []
+    for i, (fid, f, shots) in enumerate(zip(FEATURE_IDS, t["features"], SHOTS)):
+        kicker, title, text, *alts = f
+        phones = "".join(phone(up, img, alt) for img, alt in zip(shots, alts))
+        features.append(f"""<article class="feature{' flip' if i % 2 else ''}" id="f-{fid}">
+  <div class="feature-copy">
+    <p class="kicker">{html.escape(kicker)}</p>
+    <h3>{html.escape(title)}</h3>
+    <p>{html.escape(text)}</p>
+  </div>
+  <div class="shots n{len(shots)}">{phones}</div>
+</article>""")
+    sources = "\n".join(f'<li><span class="mono">{html.escape(a)}</span><span>{html.escape(b)}</span></li>' for a, b in t["sources"])
+    promises = "\n".join(f'<li><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[k]}</svg><h3>{html.escape(a)}</h3><p>{html.escape(b)}</p></li>'
+                         for k, (a, b) in zip(("account", "track", "free"), t["promises"]))
+    return f"""<section class="week" id="week" aria-labelledby="week-title">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker"><span class="pulse" aria-hidden="true"></span>{html.escape(t["week_kicker"])}</p>
+      <h2 id="week-title">{html.escape(t["week_title"])}</h2>
+      <p class="sec-lead">{html.escape(t["week_lead"])}</p>
+    </header>
+    <div class="live" data-week="{up}data/v1/week.json">
+      <dl class="stats" hidden></dl>
+      <div class="chart-card">
+        <div class="chart"><p class="status">{html.escape(t["week_loading"])}</p></div>
+        <ul class="legend">
+          <li><span class="sw haz"></span>{html.escape(t["legend_hazard"])}</li>
+          <li><span class="sw"></span>{html.escape(t["legend_other"])}</li>
+          <li><span class="sw size"></span>{html.escape(t["legend_size"])}</li>
+        </ul>
+      </div>
+      <div class="table-wrap" hidden>
+        <h3>{html.escape(t["table_title"])}</h3>
+        <div class="scroll"><table></table></div>
+      </div>
+      <p class="fine"><span data-updated></span> {html.escape(t["week_note"])}</p>
+    </div>
+  </div>
+  <script type="application/json" id="week-strings">{json.dumps(strings, ensure_ascii=False).replace("</", "<\\/")}</script>
 </section>
-<section class="grid">
-{cards}
+
+<section class="features" id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">{html.escape(t["features_kicker"])}</p>
+      <h2 id="features-title">{html.escape(t["features_title"])}</h2>
+      <p class="sec-lead">{html.escape(t["features_lead"])}</p>
+    </header>
+    {chr(10).join(features)}
+  </div>
 </section>
-<section class="links">
-<p><a href="{href(lang, lang, 'privacy.html')}">{t["privacy_title"]}</a> · <a href="{href(lang, lang, 'support.html')}">{t["support_title"]}</a></p>
-<p class="meta">{t["no_tracking"]}<br>{t["app_languages"]}</p>
+
+<section class="sources" aria-labelledby="data-title">
+  <div class="wrap split">
+    <header class="sec-head">
+      <p class="kicker">{html.escape(t["data_kicker"])}</p>
+      <h2 id="data-title">{html.escape(t["data_title"])}</h2>
+      <p class="sec-lead">{html.escape(t["data_lead"])}</p>
+    </header>
+    <ul class="log">{sources}</ul>
+  </div>
+</section>
+
+<section class="promise" aria-labelledby="promise-title">
+  <div class="wrap">
+    <h2 id="promise-title">{html.escape(t["promise_title"])}</h2>
+    <ul>{promises}</ul>
+    <p class="meta">{html.escape(t["app_languages"])}</p>
+  </div>
+</section>"""
+
+
+def doc_band(title, lead, meta=""):
+    return f"""<section class="doc-head">
+  <h1>{title}</h1>
+  <p class="lead">{html.escape(lead)}</p>
+  {meta}
 </section>"""
 
 
@@ -146,18 +281,16 @@ def privacy(lang):
     sections.append(f'<section><h2>{t["website_title"]}</h2>\n<p>{html.escape(t["website_text"])}</p></section>')
     sections.append(f'<section><h2>{t["contact_title"]}</h2>\n<p>{t["contact_text"].format(**links(t, lang))}</p></section>')
     note = f'<p class="note">{html.escape(t["translation_note"])}</p>' if t["translation_note"] else ""
-    return f"""<h1>{t["privacy_title"]}</h1>
-<p class="lead">{html.escape(t["privacy_intro"])}</p>
-<p class="meta">{t["updated"]}</p>
+    return f"""<div class="prose">
 {note}
-{chr(10).join(sections)}"""
+{chr(10).join(sections)}
+</div>"""
 
 
 def support(lang):
     t = CONTENT[lang]
     faq = "\n".join(f"<h3>{html.escape(q)}</h3>\n<p>{a.format(**links(t, lang))}</p>" for q, a in t["faq"])
-    return f"""<h1>{t["support_title"]}</h1>
-<p class="lead">{html.escape(t["support_lead"])}</p>
+    return f"""<div class="prose">
 <section class="card">
 <h2>{t["contact_title"]}</h2>
 <p>{t["support_contact"].format(**links(t, lang))}</p>
@@ -165,7 +298,8 @@ def support(lang):
 <section>
 <h2>{t["faq_title"]}</h2>
 {faq}
-</section>"""
+</section>
+</div>"""
 
 
 def write(path, text):
@@ -177,9 +311,11 @@ def write(path, text):
 
 for lang in LANGS:
     t = CONTENT[lang]
-    write(folder(lang) + "index.html", page(lang, "index.html", t["home_title"], t["home_description"], home(lang)))
-    write(folder(lang) + "privacy.html", page(lang, "privacy.html", f'{t["privacy_title"]} – NEO Tracker', t["privacy_intro"], privacy(lang)))
-    write(folder(lang) + "support.html", page(lang, "support.html", f'{t["support_title"]} – NEO Tracker', t["support_lead"], support(lang)))
+    write(folder(lang) + "index.html", page(lang, "index.html", t["home_title"], t["home_description"], home(lang), home_band(lang)))
+    write(folder(lang) + "privacy.html", page(lang, "privacy.html", f'{t["privacy_title"]} – NEO Tracker', t["privacy_intro"], privacy(lang),
+                                              doc_band(t["privacy_title"], t["privacy_intro"], f'<p class="meta">{t["updated"]}</p>')))
+    write(folder(lang) + "support.html", page(lang, "support.html", f'{t["support_title"]} – NEO Tracker', t["support_lead"], support(lang),
+                                              doc_band(t["support_title"], t["support_lead"])))
 
 # Old address of the German privacy policy, given out before the site had language folders
 write("datenschutz.html", """<!doctype html>

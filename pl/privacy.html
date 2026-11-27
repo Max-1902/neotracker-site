@@ -4,10 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#05070d">
 <title>Polityka prywatności – NEO Tracker</title>
 <meta name="description" content="Jak aplikacja NEO Tracker na iPhone&#x27;a i ta strona obchodzą się z Twoimi danymi.">
+<meta property="og:title" content="Polityka prywatności – NEO Tracker">
+<meta property="og:description" content="Jak aplikacja NEO Tracker na iPhone&#x27;a i ta strona obchodzą się z Twoimi danymi.">
+<meta property="og:image" content="https://max-1902.github.io/neotracker-site/icon.png">
 <link rel="icon" href="../icon.png">
 <link rel="apple-touch-icon" href="../icon.png">
+<link rel="preload" href="../fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../style.css">
 <link rel="alternate" hreflang="en" href="../privacy.html">
 <link rel="alternate" hreflang="de" href="../de/privacy.html">
@@ -23,19 +29,28 @@ document.addEventListener("click", function (e) {
 });
 </script>
 </head>
-<body>
+<body class="doc">
+<a class="skip" href="#main">Przejdź do treści</a>
+<div class="night">
+<canvas class="stars" aria-hidden="true"></canvas>
 <header class="top">
-  <a class="brand" href="../pl/"><img src="../icon.png" alt="" width="28" height="28"><span>NEO Tracker</span></a>
-  <nav>
-    <a href="../pl/privacy.html">Prywatność</a>
+  <a class="brand" href="../pl/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5.2" fill="currentColor"/><ellipse cx="16" cy="16" rx="14" ry="6.2" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".55"/><circle cx="27.6" cy="9.6" r="2.1" fill="var(--amber)"/></svg><span>NEO Tracker</span></a>
+  <nav aria-label="NEO Tracker">
+    <a class="opt" href="../pl/#features">Funkcje</a>
+    <a class="opt" href="../pl/#week">Ten tydzień</a>
+    <a href="../pl/privacy.html" aria-current="page">Prywatność</a>
     <a href="../pl/support.html">Pomoc</a>
     <details class="languages"><summary aria-label="Język"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>PL</span></summary><ul><li><a href="../privacy.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../de/privacy.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../pl/privacy.html" hreflang="pl" lang="pl" data-lang="pl" aria-current="true">Polski</a></li><li><a href="../fr/privacy.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../es/privacy.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../it/privacy.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li></ul></details>
   </nav>
 </header>
-<main>
-<h1>Polityka prywatności</h1>
-<p class="lead">Jak aplikacja NEO Tracker na iPhone&#x27;a i ta strona obchodzą się z Twoimi danymi.</p>
-<p class="meta">Ostatnia aktualizacja: 27 listopada 2026</p>
+<section class="doc-head">
+  <h1>Polityka prywatności</h1>
+  <p class="lead">Jak aplikacja NEO Tracker na iPhone&#x27;a i ta strona obchodzą się z Twoimi danymi.</p>
+  <p class="meta">Ostatnia aktualizacja: 27 listopada 2026</p>
+</section>
+</div>
+<main id="main">
+<div class="prose">
 <p class="note">To jest tłumaczenie. W razie rozbieżności obowiązuje wersja angielska.</p>
 <section><h2>Podsumowanie</h2>
 <p>NEO Tracker nie ma kont, analityki, reklam ani śledzenia. Twórca aplikacji nie zbiera ani nie otrzymuje żadnych danych o Tobie oraz nie sprzedaje ani nie udostępnia danych osobowych.</p></section>
@@ -66,9 +81,15 @@ document.addEventListener("click", function (e) {
 <p>Ta strona składa się ze statycznych stron hostowanych w GitHub Pages. Nie używa plików cookie, analityki ani śledzenia. GitHub może rejestrować dane techniczne, takie jak Twój adres IP, podczas dostarczania stron; zobacz oświadczenie o ochronie prywatności GitHub.</p></section>
 <section><h2>Kontakt</h2>
 <p>Pytania dotyczące prywatności? <a href="../pl/support.html">Skontaktuj się z nami</a>.</p></section>
+</div>
 </main>
-<footer>
-  <p>NEO Tracker to niezależna aplikacja edukacyjna, niepowiązana z NASA ani JPL i przez nie niepopierana.</p>
+<footer class="foot">
+  <div class="foot-in">
+    <a class="brand" href="../pl/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5.2" fill="currentColor"/><ellipse cx="16" cy="16" rx="14" ry="6.2" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".55"/><circle cx="27.6" cy="9.6" r="2.1" fill="var(--amber)"/></svg><span>NEO Tracker</span></a>
+    <p class="foot-links"><a href="../pl/privacy.html">Polityka prywatności</a><a href="../pl/support.html">Pomoc</a><a href="https://github.com/Max-1902/neotracker-site/issues">Zgłoś problem na GitHubie</a></p>
+    <p class="foot-note">NEO Tracker to niezależna aplikacja edukacyjna, niepowiązana z NASA ani JPL i przez nie niepopierana.</p>
+  </div>
 </footer>
+<script src="../site.js" defer></script>
 </body>
 </html>

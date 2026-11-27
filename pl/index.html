@@ -4,10 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#05070d">
 <title>NEO Tracker</title>
 <meta name="description" content="Darmowa aplikacja na iPhone&#x27;a do śledzenia planetoid i komet bliskich Ziemi z aktualnymi danymi NASA i JPL.">
+<meta property="og:title" content="NEO Tracker">
+<meta property="og:description" content="Darmowa aplikacja na iPhone&#x27;a do śledzenia planetoid i komet bliskich Ziemi z aktualnymi danymi NASA i JPL.">
+<meta property="og:image" content="https://max-1902.github.io/neotracker-site/icon.png">
 <link rel="icon" href="../icon.png">
 <link rel="apple-touch-icon" href="../icon.png">
+<link rel="preload" href="../fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../style.css">
 <link rel="alternate" hreflang="en" href="../">
 <link rel="alternate" hreflang="de" href="../de/">
@@ -23,34 +29,153 @@ document.addEventListener("click", function (e) {
 });
 </script>
 </head>
-<body>
+<body class="home">
+<a class="skip" href="#main">Przejdź do treści</a>
+<div class="night">
+<canvas class="stars" aria-hidden="true"></canvas>
 <header class="top">
-  <a class="brand" href="../pl/"><img src="../icon.png" alt="" width="28" height="28"><span>NEO Tracker</span></a>
-  <nav>
+  <a class="brand" href="../pl/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5.2" fill="currentColor"/><ellipse cx="16" cy="16" rx="14" ry="6.2" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".55"/><circle cx="27.6" cy="9.6" r="2.1" fill="var(--amber)"/></svg><span>NEO Tracker</span></a>
+  <nav aria-label="NEO Tracker">
+    <a class="opt" href="#features">Funkcje</a>
+    <a class="opt" href="#week">Ten tydzień</a>
     <a href="../pl/privacy.html">Prywatność</a>
     <a href="../pl/support.html">Pomoc</a>
     <details class="languages"><summary aria-label="Język"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>PL</span></summary><ul><li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl" aria-current="true">Polski</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li></ul></details>
   </nav>
 </header>
-<main>
 <section class="hero">
-<img src="../icon.png" alt="" width="112" height="112">
-<h1>NEO Tracker</h1>
-<p class="lead">Śledź planetoidy i komety przelatujące obok Ziemi dzięki aktualnym danym NASA i JPL. Niezależna, darmowa aplikacja do nauki o obiektach bliskich Ziemi.</p>
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Obiekty bliskie Ziemi w przystępnej formie</p>
+    <h1>Zobacz, co <em>przelatuje</em> obok Ziemi.</h1>
+    <p class="lead">Śledź planetoidy i komety przelatujące obok Ziemi dzięki aktualnym danym NASA i JPL. Niezależna, darmowa aplikacja do nauki o obiektach bliskich Ziemi.</p>
+    <div class="cta">
+      <span class="store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.8 1.3 10.3.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.2zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.5-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.4z" fill="currentColor"/></svg><span><small>Za darmo · iPhone</small>Wkrótce w App Store</span></span>
+      <a class="ghost" href="#week">Przeloty w tym tygodniu <span aria-hidden="true">↓</span></a>
+    </div>
+    <p class="hero-live" data-live hidden></p>
+  </div>
+  <div class="hero-art" aria-hidden="false">
+    <svg class="orbit" viewBox="0 0 600 600" aria-hidden="true">
+      <ellipse cx="300" cy="300" rx="285" ry="118" transform="rotate(-24 300 300)"/>
+      <ellipse cx="300" cy="300" rx="230" ry="88" transform="rotate(-24 300 300)" class="o2"/>
+      <g class="spin"><circle cx="560" cy="185" r="6" class="rock"/></g>
+    </svg>
+    <figure class="phone back"><img src="../images/neo-list.webp" alt="" width="540" height="1079" loading="lazy" decoding="async"></figure>
+    <figure class="phone front"><img src="../images/neo-sky.webp" alt="Widok nieba w NEO Tracker śledzący planetoidę, a za nim lista bliskich przelotów w tym tygodniu" width="540" height="1079" fetchpriority="high" decoding="async"></figure>
+  </div>
 </section>
-<section class="grid">
-<div class="card"><h2>Bliskie przeloty</h2><p>Które obiekty miną Ziemię w tym tygodniu i w ciągu najbliższych 60 dni, jak są duże i jak blisko przelecą.</p></div>
-<div class="card"><h2>Laboratorium naukowe</h2><p>Kalkulator zderzeń, symulator orbit, quiz, słowniczek i zajęcia dla klas.</p></div>
-<div class="card"><h2>Niebo dziś wieczorem</h2><p>Co jest nad Tobą dziś wieczorem, gwiazdozbiory i widok 3D Układu Słonecznego.</p></div>
-<div class="card"><h2>Wiadomości kosmiczne</h2><p>Najnowsze wiadomości o lotach kosmicznych, a artykuły NASA do przeczytania w całości.</p></div>
+</div>
+<main id="main">
+<section class="week" id="week" aria-labelledby="week-title">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker"><span class="pulse" aria-hidden="true"></span>Na żywo z NASA · co godzinę</p>
+      <h2 id="week-title">Przeloty w tym tygodniu</h2>
+      <p class="sec-lead">Każda planetoida, która według NASA minie Ziemię w tym tygodniu, ułożona według odległości. Jedna odległość księżycowa (LD) to dystans do Księżyca, około 384 400 km.</p>
+    </header>
+    <div class="live" data-week="../data/v1/week.json">
+      <dl class="stats" hidden></dl>
+      <div class="chart-card">
+        <div class="chart"><p class="status">Wczytywanie danych z tego tygodnia…</p></div>
+        <ul class="legend">
+          <li><span class="sw haz"></span>Potencjalnie groźne</li>
+          <li><span class="sw"></span>Inne planetoidy</li>
+          <li><span class="sw size"></span>Większa kropka, większy obiekt</li>
+        </ul>
+      </div>
+      <div class="table-wrap" hidden>
+        <h3>Najbliższe nadchodzące przeloty</h3>
+        <div class="scroll"><table></table></div>
+      </div>
+      <p class="fine"><span data-updated></span> To prognozy NASA, pokazane w celach edukacyjnych. Nic tutaj nie jest oficjalnym ostrzeżeniem; takie znajdziesz w NASA CNEOS i NEO Coordination Centre ESA.</p>
+    </div>
+  </div>
+  <script type="application/json" id="week-strings">{"week_loading": "Wczytywanie danych z tego tygodnia…", "week_error": "Nie udało się teraz wczytać aktualnych danych. Spróbuj ponownie później.", "stat_count": "obiektów w tym tygodniu", "stat_closest": "najbliższy przelot", "stat_hazardous": "potencjalnie groźne", "stat_fastest": "najszybszy", "earth": "Ziemia", "moon": "Księżyc", "geo": "Satelity geostacjonarne", "axis": "Odległość w odległościach księżycowych (skala logarytmiczna)", "col_object": "Obiekt", "col_date": "Największe zbliżenie", "col_distance": "Odległość", "col_speed": "Prędkość", "col_size": "Rozmiar", "data_updated": "Dane NASA skopiowane {time}", "legend_hazard": "Potencjalnie groźne"}</script>
 </section>
-<section class="links">
-<p><a href="../pl/privacy.html">Polityka prywatności</a> · <a href="../pl/support.html">Pomoc</a></p>
-<p class="meta">Bez kont, bez reklam, bez śledzenia.<br>Aplikacja jest dostępna po angielsku i niemiecku.</p>
+
+<section class="features" id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">W aplikacji</p>
+      <h2 id="features-title">Obserwatorium w kieszeni</h2>
+      <p class="sec-lead">Pięć miejsc do odkrywania, wszystkie oparte na prawdziwych danych i wyjaśnione prostym językiem.</p>
+    </header>
+    <article class="feature" id="f-sky">
+  <div class="feature-copy">
+    <p class="kicker">Widok nieba</p>
+    <h3>Skieruj telefon w niebo</h3>
+    <p>Unieś iPhone’a nocą, a NEO Tracker powie Ci, na co patrzysz: planety, jasne gwiazdy, gwiazdozbiory i przelatujące w pobliżu planetoidy. Pozycje liczy sam telefon na podstawie Twojej lokalizacji i kierunku, w którym jest skierowany.</p>
+  </div>
+  <div class="shots n2"><figure class="phone"><img src="../images/neo-sky.webp" alt="Widok nieba śledzący planetoidę 2018 VA2 nad Chicago" width="540" height="1079" loading="lazy" decoding="async"></figure><figure class="phone"><img src="../images/neo-jupiter.webp" alt="Widok nieba z zaznaczonym Jowiszem i jego odległością" width="540" height="1079" loading="lazy" decoding="async"></figure></div>
+</article>
+<article class="feature flip" id="f-approaches">
+  <div class="feature-copy">
+    <p class="kicker">Bliskie przeloty</p>
+    <h3>Każdy przelot w liczbach</h3>
+    <p>Bliskie przeloty w tym tygodniu i w ciągu 60 dni: odległość, prędkość, rozmiar i jasność każdego obiektu, a do tego prosty wskaźnik ryzyka, którego wzór aplikacja wyjaśnia krok po kroku.</p>
+  </div>
+  <div class="shots n1"><figure class="phone"><img src="../images/neo-list.webp" alt="Lista bliskich przelotów w tym tygodniu z odległością, prędkością, średnicą i wskaźnikiem ryzyka" width="540" height="1079" loading="lazy" decoding="async"></figure></div>
+</article>
+<article class="feature" id="f-lab">
+  <div class="feature-copy">
+    <p class="kicker">Laboratorium naukowe</p>
+    <h3>Policz fizykę sam</h3>
+    <p>Zmieniaj orbitę planetoidy w symulatorze orbit albo wybierz rozmiar, prędkość i materiał i zobacz, jak kalkulator zderzeń liczy energię linijka po linijce. Do tego quiz, słowniczek i zajęcia dla klas.</p>
+  </div>
+  <div class="shots n2"><figure class="phone"><img src="../images/neo-orbit.webp" alt="Symulator orbit z suwakami orbity planetoidy" width="540" height="1079" loading="lazy" decoding="async"></figure><figure class="phone"><img src="../images/neo-impact.webp" alt="Kalkulator energii zderzenia z obliczeniami krok po kroku" width="540" height="1079" loading="lazy" decoding="async"></figure></div>
+</article>
+<article class="feature flip" id="f-tonight">
+  <div class="feature-copy">
+    <p class="kicker">Niebo dziś wieczorem</p>
+    <h3>Co widać dziś na niebie</h3>
+    <p>Co jest nad Tobą dziś wieczorem, gwiazdozbiory i ich historie, zdjęcie dnia NASA oraz widoki 3D Układu Słonecznego.</p>
+  </div>
+  <div class="shots n1"><figure class="phone"><img src="../images/neo-explore.webp" alt="Menu „Odkrywaj kosmos” z wiadomościami, niebem, gwiazdozbiorami i modelami 3D" width="540" height="1079" loading="lazy" decoding="async"></figure></div>
+</article>
+<article class="feature" id="f-news">
+  <div class="feature-copy">
+    <p class="kicker">Wiadomości kosmiczne</p>
+    <h3>Bądź na bieżąco</h3>
+    <p>Najnowsze wiadomości o lotach kosmicznych z wyszukiwarką i filtrami dat. Artykuły NASA otwierają się w całości, prosto w aplikacji.</p>
+  </div>
+  <div class="shots n1"><figure class="phone"><img src="../images/neo-news.webp" alt="Wiadomości kosmiczne z filtrami dat" width="540" height="1079" loading="lazy" decoding="async"></figure></div>
+</article>
+  </div>
+</section>
+
+<section class="sources" aria-labelledby="data-title">
+  <div class="wrap split">
+    <header class="sec-head">
+      <p class="kicker">Otwarte dane</p>
+      <h2 id="data-title">Zbudowane na otwartej nauce</h2>
+      <p class="sec-lead">Wszystko w aplikacji pochodzi z darmowych, publicznych usług. Dane o przelotach są kopiowane z NASA raz na godzinę i udostępniane z tej strony, dzięki czemu aplikacja rzadziej musi pytać NASA.</p>
+    </header>
+    <ul class="log"><li><span class="mono">NASA NeoWs</span><span>Bliskie przeloty, rozmiary i oznaczenia zagrożenia</span></li>
+<li><span class="mono">NASA/JPL Solar System Dynamics</span><span>Orbity i szczegóły obiektów</span></li>
+<li><span class="mono">JPL Horizons</span><span>Dokładne pozycje dla widoku nieba</span></li>
+<li><span class="mono">NASA APOD</span><span>Astronomiczne zdjęcie dnia</span></li>
+<li><span class="mono">Wikipedia</span><span>Fakty i zdjęcia planet i gwiazd</span></li>
+<li><span class="mono">Spaceflight News API</span><span>Wiadomości o lotach kosmicznych</span></li></ul>
+  </div>
+</section>
+
+<section class="promise" aria-labelledby="promise-title">
+  <div class="wrap">
+    <h2 id="promise-title">Stworzone do nauki, nie do sprzedaży</h2>
+    <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M4.5 20c1.3-3.4 4.1-5 7.5-5s6.2 1.6 7.5 5"/><path d="M4 4l16 16"/></svg><h3>Bez konta</h3><p>Otwórz aplikację i zaczynaj. Nie trzeba się nigdzie rejestrować.</p></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M8.8 12.2l2.2 2.2 4.4-4.6"/></svg><h3>Bez reklam i śledzenia</h3><p>Bez analityki, reklam i profili, ani w aplikacji, ani na tej stronie.</p></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="8.5" width="17" height="4" rx="1"/><path d="M5 12.5v8h14v-8M12 8.5v12M12 8.5c-1.5-3.5-5.5-4-5.5-1.5 0 1.6 2.6 1.5 5.5 1.5zM12 8.5c1.5-3.5 5.5-4 5.5-1.5 0 1.6-2.6 1.5-5.5 1.5z"/></svg><h3>Za darmo</h3><p>Wszystkie funkcje bez żadnych opłat.</p></li></ul>
+    <p class="meta">Aplikacja jest dostępna po angielsku i niemiecku.</p>
+  </div>
 </section>
 </main>
-<footer>
-  <p>NEO Tracker to niezależna aplikacja edukacyjna, niepowiązana z NASA ani JPL i przez nie niepopierana.</p>
+<footer class="foot">
+  <div class="foot-in">
+    <a class="brand" href="../pl/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5.2" fill="currentColor"/><ellipse cx="16" cy="16" rx="14" ry="6.2" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".55"/><circle cx="27.6" cy="9.6" r="2.1" fill="var(--amber)"/></svg><span>NEO Tracker</span></a>
+    <p class="foot-links"><a href="../pl/privacy.html">Polityka prywatności</a><a href="../pl/support.html">Pomoc</a><a href="https://github.com/Max-1902/neotracker-site/issues">Zgłoś problem na GitHubie</a></p>
+    <p class="foot-note">NEO Tracker to niezależna aplikacja edukacyjna, niepowiązana z NASA ani JPL i przez nie niepopierana.</p>
+  </div>
 </footer>
+<script src="../site.js" defer></script>
 </body>
 </html>

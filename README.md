@@ -19,6 +19,15 @@ the English version applies if they differ.
 
 To add a language, add its block to `src/content.json` (same keys as English) and rebuild.
 
+## Design
+
+- `style.css`: the header band and footer are always night sky; the content follows the reader's light/dark setting
+- `site.js`: the starfield, scroll reveals and the homepage's live "This week's flybys" chart and table,
+  drawn from `data/v1/week.json` on this same site (no other requests)
+- `fonts/`: Instrument Serif, Hanken Grotesk and JetBrains Mono, self-hosted (SIL Open Font License, licences included)
+- `images/`: app screenshots used on the homepage
+- The App Store button text is the `soon` key in `src/content.json`; when the app is live, turn it into a link in `home_band()` in `src/build.py`
+
 ## App data (hourly)
 
 `.github/workflows/pages.yml` publishes this website with GitHub Actions. Every hour it also
