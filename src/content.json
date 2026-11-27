@@ -1,7 +1,7 @@
 {
  "en": {
   "name": "English",
-  "updated": "Last updated: November 4, 2026",
+  "updated": "Last updated: November 27, 2026",
   "nav_privacy": "Privacy",
   "nav_support": "Support",
   "language": "Language",
@@ -10,7 +10,7 @@
   "privacy_sections": [
    [
     "Summary",
-    "NEO Tracker has no accounts, no analytics, no advertising and no tracking. The developer does not collect or receive any data about you."
+    "NEO Tracker has no accounts, no analytics, no advertising and no tracking. The developer does not collect or receive any data about you, and does not sell or share personal information."
    ],
    [
     "Your Location",
@@ -18,7 +18,11 @@
    ],
    [
     "Data Providers",
-    "To show live data, the app downloads public information from these services. The requests contain only what's needed to look up the data (for example an asteroid's designation, a date range or the name of a star) and, like any internet request, your device's IP address:\n\n- NASA NeoWs (api.nasa.gov): weekly close approaches\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbits, impact monitoring, close approaches, new discoveries, fireballs, comet orbits and asteroid positions (Horizons)\n- Wikipedia and Wikimedia Commons: object summaries and pictures\n- Spaceflight News API: news articles\n- NASA (www.nasa.gov, science.nasa.gov): full text of NASA news articles\n- NASA Eyes on Asteroids and Eyes on the Solar System: NASA web pages shown inside the app\n\nArticles from other news sites open in Safari inside the app, which loads the publisher's own page.\n\nEach provider's own privacy policy applies to its servers."
+    "To show live data, the app downloads public information from these services. The requests contain only what's needed to look up the data (for example an asteroid's designation, a date range or the name of a star) and, like any internet request, your device's IP address:\n\n- NEO Tracker website (max-1902.github.io, hosted by GitHub): an hourly copy of NASA's close-approach data\n- NASA NeoWs (api.nasa.gov): weekly close approaches, when the hourly copy is unavailable\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbits, impact monitoring, close approaches, new discoveries, fireballs, comet orbits and asteroid positions (Horizons)\n- Wikipedia and Wikimedia Commons: object summaries and pictures\n- Spaceflight News API: news articles\n- NASA (www.nasa.gov, science.nasa.gov): full text of NASA news articles\n- NASA Eyes on Asteroids and Eyes on the Solar System: NASA web pages shown inside the app\n\nArticles from other news sites open in Safari inside the app, which loads the publisher's own page.\n\nEach provider's own privacy policy applies to its servers."
+   ],
+   [
+    "Hosting by GitHub",
+    "The NEO Tracker website and the hourly data copy are hosted on GitHub Pages by GitHub, Inc. in the USA. When the app or your browser loads them, GitHub processes your IP address and technical request data (such as the time, the requested file and your device type) to deliver the files and protect its service, and may keep this data in its logs. The developer does not receive these logs. GitHub's privacy statement explains how long GitHub keeps data and how it protects data transferred from the EU to the USA."
    ],
    [
     "Stored on Your Device",
@@ -27,6 +31,18 @@
    [
     "Notifications",
     "If you allow notifications, alerts are scheduled locally on your device. No push service or server is involved."
+   ],
+   [
+    "Your Rights in the EU and UK",
+    "Where the GDPR or the UK GDPR applies: the location features use your location only with your permission (Art. 6(1)(a) GDPR), which you can withdraw at any time in iOS Settings. Loading data from the services above is based on the legitimate interest in showing current data reliably and efficiently (Art. 6(1)(f) GDPR).\n\nYou have the right to access, correct and delete your data, to restrict or object to its processing, and to data portability. Because the developer holds no data about you, requests about a provider's server logs are best sent to that provider; contact us and we will help. You can also lodge a complaint with a data protection authority, in particular in the country where you live."
+   ],
+   [
+    "Your Rights in the USA",
+    "The developer does not sell or share personal information and does not use it for targeted advertising, as these terms are defined in the California Consumer Privacy Act and other US state privacy laws. Because the app does not track you, it does not respond differently to Do Not Track signals. NEO Tracker is suitable for all ages; the developer does not knowingly collect personal information from anyone, including children under 13."
+   ],
+   [
+    "Contact and Changes",
+    "Responsible for NEO Tracker (controller under the GDPR): Maximilian Wojciechowski, contact.neotracker@gmail.com.\n\nIf this policy changes, the date at the top is updated. Important changes are also mentioned in the app's release notes."
    ],
    [
     "Not Affiliated with NASA",
@@ -64,7 +80,7 @@
   "app_languages": "The app is available in English and German.",
   "support_title": "Support",
   "support_lead": "Help with the NEO Tracker iPhone app.",
-  "support_contact": "Found a bug, have a question or an idea? <a href=\"{issues}\">Open an issue on GitHub</a>. Please include your iPhone model, iOS version and what you were doing when the problem happened.",
+  "support_contact": "Found a bug, have a question or an idea? <a href=\"{issues}\">Open an issue on GitHub</a>. Please include your iPhone model, iOS version and what you were doing when the problem happened. No GitHub account? Email <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
   "faq_title": "Common questions",
   "faq": [
    [
@@ -73,7 +89,7 @@
    ],
    [
     "Where does the data come from?",
-    "From public services: NASA NeoWs and APOD, the NASA/JPL Solar System Dynamics APIs, Wikipedia and the Spaceflight News API. Each data provider is listed in the <a href=\"{privacy}\">privacy policy</a>."
+    "From public services: NASA NeoWs and APOD, the NASA/JPL Solar System Dynamics APIs, Wikipedia and the Spaceflight News API. Close-approach data comes from an hourly copy of NASA NeoWs on this website, so the app needs to ask NASA less often. Each data provider is listed in the <a href=\"{privacy}\">privacy policy</a>."
    ],
    [
     "Why does a feed say it couldn't load?",
@@ -91,7 +107,7 @@
  },
  "de": {
   "name": "Deutsch",
-  "updated": "Zuletzt aktualisiert: 4. November 2026",
+  "updated": "Zuletzt aktualisiert: 27. November 2026",
   "nav_privacy": "Datenschutz",
   "nav_support": "Support",
   "language": "Sprache",
@@ -100,7 +116,7 @@
   "privacy_sections": [
    [
     "Zusammenfassung",
-    "NEO Tracker hat keine Konten, keine Analyse, keine Werbung und kein Tracking. Der Entwickler erhebt oder erhält keinerlei Daten über dich."
+    "NEO Tracker hat keine Konten, keine Analyse, keine Werbung und kein Tracking. Der Entwickler erhebt oder erhält keinerlei Daten über dich und verkauft oder teilt keine personenbezogenen Daten."
    ],
    [
     "Dein Standort",
@@ -108,7 +124,11 @@
    ],
    [
     "Datenanbieter",
-    "Um Live-Daten anzuzeigen, lädt die App öffentliche Informationen von diesen Diensten. Die Anfragen enthalten nur, was zum Abrufen der Daten nötig ist (zum Beispiel die Bezeichnung eines Asteroiden, einen Zeitraum oder den Namen eines Sterns) und, wie jede Internetanfrage, die IP-Adresse deines Geräts:\n\n- NASA NeoWs (api.nasa.gov): wöchentliche Annäherungen\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): Bahnen, Überwachung von Einschlagsrisiken, Annäherungen, neue Entdeckungen, Feuerbälle, Kometenbahnen und Asteroidenpositionen (Horizons)\n- Wikipedia und Wikimedia Commons: Zusammenfassungen und Bilder zu Objekten\n- Spaceflight News API: News-Artikel\n- NASA (www.nasa.gov, science.nasa.gov): vollständiger Text von NASA-News-Artikeln\n- NASA Eyes on Asteroids und Eyes on the Solar System: Webseiten der NASA, die in der App angezeigt werden\n\nArtikel anderer News-Seiten öffnen sich in Safari innerhalb der App, das die Seite des jeweiligen Verlags lädt.\n\nFür die Server jedes Anbieters gilt dessen eigene Datenschutzerklärung."
+    "Um Live-Daten anzuzeigen, lädt die App öffentliche Informationen von diesen Diensten. Die Anfragen enthalten nur, was zum Abrufen der Daten nötig ist (zum Beispiel die Bezeichnung eines Asteroiden, einen Zeitraum oder den Namen eines Sterns) und, wie jede Internetanfrage, die IP-Adresse deines Geräts:\n\n- NEO-Tracker-Website (max-1902.github.io, gehostet von GitHub): eine stündliche Kopie der Annäherungsdaten der NASA\n- NASA NeoWs (api.nasa.gov): wöchentliche Annäherungen, wenn die stündliche Kopie nicht verfügbar ist\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): Bahnen, Überwachung von Einschlagsrisiken, Annäherungen, neue Entdeckungen, Feuerbälle, Kometenbahnen und Asteroidenpositionen (Horizons)\n- Wikipedia und Wikimedia Commons: Zusammenfassungen und Bilder zu Objekten\n- Spaceflight News API: News-Artikel\n- NASA (www.nasa.gov, science.nasa.gov): vollständiger Text von NASA-News-Artikeln\n- NASA Eyes on Asteroids und Eyes on the Solar System: Webseiten der NASA, die in der App angezeigt werden\n\nArtikel anderer News-Seiten öffnen sich in Safari innerhalb der App, das die Seite des jeweiligen Verlags lädt.\n\nFür die Server jedes Anbieters gilt dessen eigene Datenschutzerklärung."
+   ],
+   [
+    "Hosting durch GitHub",
+    "Die NEO-Tracker-Website und die stündliche Datenkopie werden bei GitHub Pages von GitHub, Inc. in den USA gehostet. Wenn die App oder dein Browser sie lädt, verarbeitet GitHub deine IP-Adresse und technische Anfragedaten (zum Beispiel Uhrzeit, abgerufene Datei und Gerätetyp), um die Dateien auszuliefern und den Dienst zu schützen, und kann diese Daten in seinen Protokollen speichern. Der Entwickler erhält diese Protokolle nicht. Wie lange GitHub Daten speichert und wie es Daten schützt, die aus der EU in die USA übermittelt werden, erklärt die Datenschutzerklärung von GitHub."
    ],
    [
     "Auf deinem Gerät gespeichert",
@@ -117,6 +137,18 @@
    [
     "Mitteilungen",
     "Wenn du Mitteilungen erlaubst, werden Hinweise lokal auf deinem Gerät geplant. Es sind weder ein Push-Dienst noch ein Server beteiligt."
+   ],
+   [
+    "Deine Rechte in der EU und im Vereinigten Königreich",
+    "Soweit die DSGVO oder die UK GDPR gilt: Die Standortfunktionen nutzen deinen Standort nur mit deiner Erlaubnis (Art. 6 Abs. 1 lit. a DSGVO), die du jederzeit in den iOS-Einstellungen widerrufen kannst. Das Laden von Daten von den oben genannten Diensten beruht auf dem berechtigten Interesse, aktuelle Daten zuverlässig und effizient anzuzeigen (Art. 6 Abs. 1 lit. f DSGVO).\n\nDu hast das Recht auf Auskunft, Berichtigung und Löschung deiner Daten, auf Einschränkung der Verarbeitung, auf Widerspruch gegen die Verarbeitung und auf Datenübertragbarkeit. Da der Entwickler keine Daten über dich speichert, richtest du Anfragen zu den Serverprotokollen eines Anbieters am besten an diesen Anbieter; schreib uns, und wir helfen dir. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, insbesondere in dem Land, in dem du lebst."
+   ],
+   [
+    "Deine Rechte in den USA",
+    "Der Entwickler verkauft oder teilt keine personenbezogenen Daten und nutzt sie nicht für zielgerichtete Werbung, im Sinne des California Consumer Privacy Act und anderer Datenschutzgesetze von US-Bundesstaaten. Da die App dich nicht trackt, reagiert sie auf „Do Not Track“-Signale nicht anders. NEO Tracker ist für alle Altersgruppen geeignet; der Entwickler erhebt wissentlich keine personenbezogenen Daten von irgendjemandem, auch nicht von Kindern unter 13 Jahren."
+   ],
+   [
+    "Kontakt und Änderungen",
+    "Verantwortlich für NEO Tracker (Verantwortlicher im Sinne der DSGVO): Maximilian Wojciechowski, contact.neotracker@gmail.com.\n\nWenn sich diese Datenschutzerklärung ändert, wird das Datum oben aktualisiert. Wichtige Änderungen werden außerdem in den Versionshinweisen der App genannt."
    ],
    [
     "Nicht mit der NASA verbunden",
@@ -154,7 +186,7 @@
   "app_languages": "Die App gibt es auf Englisch und Deutsch.",
   "support_title": "Support",
   "support_lead": "Hilfe zur iPhone-App NEO Tracker.",
-  "support_contact": "Fehler gefunden, eine Frage oder eine Idee? <a href=\"{issues}\">Eröffne ein Issue auf GitHub</a>. Nenne bitte dein iPhone-Modell, die iOS-Version und was du gerade gemacht hast, als das Problem auftrat.",
+  "support_contact": "Fehler gefunden, eine Frage oder eine Idee? <a href=\"{issues}\">Eröffne ein Issue auf GitHub</a>. Nenne bitte dein iPhone-Modell, die iOS-Version und was du gerade gemacht hast, als das Problem auftrat. Kein GitHub-Konto? Schreib an <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
   "faq_title": "Häufige Fragen",
   "faq": [
    [
@@ -163,7 +195,7 @@
    ],
    [
     "Woher kommen die Daten?",
-    "Von öffentlichen Diensten: NASA NeoWs und APOD, den Solar-System-Dynamics-Schnittstellen von NASA/JPL, Wikipedia und der Spaceflight News API. Alle Datenanbieter stehen in der <a href=\"{privacy}\">Datenschutzerklärung</a>."
+    "Von öffentlichen Diensten: NASA NeoWs und APOD, den Solar-System-Dynamics-Schnittstellen von NASA/JPL, Wikipedia und der Spaceflight News API. Die Annäherungsdaten kommen aus einer stündlichen Kopie von NASA NeoWs auf dieser Website, damit die App seltener bei der NASA anfragen muss. Alle Datenanbieter stehen in der <a href=\"{privacy}\">Datenschutzerklärung</a>."
    ],
    [
     "Warum meldet ein Bereich, dass er nicht laden konnte?",
@@ -181,7 +213,7 @@
  },
  "pl": {
   "name": "Polski",
-  "updated": "Ostatnia aktualizacja: 4 listopada 2026",
+  "updated": "Ostatnia aktualizacja: 27 listopada 2026",
   "nav_privacy": "Prywatność",
   "nav_support": "Pomoc",
   "language": "Język",
@@ -190,7 +222,7 @@
   "privacy_sections": [
    [
     "Podsumowanie",
-    "NEO Tracker nie ma kont, analityki, reklam ani śledzenia. Twórca aplikacji nie zbiera ani nie otrzymuje żadnych danych o Tobie."
+    "NEO Tracker nie ma kont, analityki, reklam ani śledzenia. Twórca aplikacji nie zbiera ani nie otrzymuje żadnych danych o Tobie oraz nie sprzedaje ani nie udostępnia danych osobowych."
    ],
    [
     "Twoja lokalizacja",
@@ -198,7 +230,11 @@
    ],
    [
     "Dostawcy danych",
-    "Aby pokazywać aktualne dane, aplikacja pobiera publiczne informacje z poniższych usług. Zapytania zawierają tylko to, co jest potrzebne do wyszukania danych (na przykład oznaczenie planetoidy, zakres dat lub nazwę gwiazdy) oraz, jak każde zapytanie w internecie, adres IP Twojego urządzenia:\n\n- NASA NeoWs (api.nasa.gov): bliskie przeloty w danym tygodniu\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbity, monitorowanie ryzyka zderzeń, bliskie przeloty, nowe odkrycia, bolidy, orbity komet i pozycje planetoid (Horizons)\n- Wikipedia i Wikimedia Commons: opisy i zdjęcia obiektów\n- Spaceflight News API: artykuły z wiadomościami\n- NASA (www.nasa.gov, science.nasa.gov): pełna treść artykułów NASA\n- NASA Eyes on Asteroids i Eyes on the Solar System: strony internetowe NASA wyświetlane w aplikacji\n\nArtykuły z innych serwisów informacyjnych otwierają się w Safari wewnątrz aplikacji, które wczytuje stronę wydawcy.\n\nDo serwerów każdego dostawcy ma zastosowanie jego własna polityka prywatności."
+    "Aby pokazywać aktualne dane, aplikacja pobiera publiczne informacje z poniższych usług. Zapytania zawierają tylko to, co jest potrzebne do wyszukania danych (na przykład oznaczenie planetoidy, zakres dat lub nazwę gwiazdy) oraz, jak każde zapytanie w internecie, adres IP Twojego urządzenia:\n\n- Strona NEO Tracker (max-1902.github.io, hostowana przez GitHub): cogodzinna kopia danych NASA o bliskich przelotach\n- NASA NeoWs (api.nasa.gov): bliskie przeloty w danym tygodniu, gdy cogodzinna kopia jest niedostępna\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbity, monitorowanie ryzyka zderzeń, bliskie przeloty, nowe odkrycia, bolidy, orbity komet i pozycje planetoid (Horizons)\n- Wikipedia i Wikimedia Commons: opisy i zdjęcia obiektów\n- Spaceflight News API: artykuły z wiadomościami\n- NASA (www.nasa.gov, science.nasa.gov): pełna treść artykułów NASA\n- NASA Eyes on Asteroids i Eyes on the Solar System: strony internetowe NASA wyświetlane w aplikacji\n\nArtykuły z innych serwisów informacyjnych otwierają się w Safari wewnątrz aplikacji, które wczytuje stronę wydawcy.\n\nDo serwerów każdego dostawcy ma zastosowanie jego własna polityka prywatności."
+   ],
+   [
+    "Hosting w GitHub",
+    "Strona NEO Tracker i cogodzinna kopia danych są hostowane w GitHub Pages przez GitHub, Inc. w USA. Gdy aplikacja lub Twoja przeglądarka je pobiera, GitHub przetwarza Twój adres IP i techniczne dane żądania (np. czas, pobrany plik i typ urządzenia), aby dostarczyć pliki i chronić swoją usługę, i może przechowywać te dane w swoich logach. Twórca aplikacji nie otrzymuje tych logów. Jak długo GitHub przechowuje dane i jak chroni dane przekazywane z UE do USA, wyjaśnia oświadczenie o prywatności GitHub."
    ],
    [
     "Przechowywane na Twoim urządzeniu",
@@ -207,6 +243,18 @@
    [
     "Powiadomienia",
     "Jeśli zezwolisz na powiadomienia, są one planowane lokalnie na Twoim urządzeniu. Nie jest używana żadna usługa push ani serwer."
+   ],
+   [
+    "Twoje prawa w UE i Wielkiej Brytanii",
+    "Jeśli ma zastosowanie RODO lub UK GDPR: funkcje lokalizacji korzystają z Twojej lokalizacji tylko za Twoją zgodą (art. 6 ust. 1 lit. a RODO), którą możesz w każdej chwili wycofać w Ustawieniach iOS. Pobieranie danych z powyższych usług opiera się na prawnie uzasadnionym interesie, jakim jest niezawodne i wydajne pokazywanie aktualnych danych (art. 6 ust. 1 lit. f RODO).\n\nMasz prawo dostępu do swoich danych, ich sprostowania i usunięcia, ograniczenia przetwarzania, sprzeciwu wobec przetwarzania oraz przenoszenia danych. Ponieważ twórca aplikacji nie przechowuje żadnych danych o Tobie, prośby dotyczące logów serwera danego dostawcy najlepiej kierować do tego dostawcy; napisz do nas, a pomożemy. Możesz też złożyć skargę do organu ochrony danych, w szczególności w kraju, w którym mieszkasz."
+   ],
+   [
+    "Twoje prawa w USA",
+    "Twórca aplikacji nie sprzedaje ani nie udostępnia danych osobowych i nie wykorzystuje ich do reklamy ukierunkowanej w rozumieniu California Consumer Privacy Act i innych stanowych przepisów o prywatności w USA. Ponieważ aplikacja Cię nie śledzi, nie reaguje inaczej na sygnały „Do Not Track”. NEO Tracker jest odpowiedni dla wszystkich grup wiekowych; twórca aplikacji świadomie nie zbiera danych osobowych od nikogo, w tym od dzieci poniżej 13 roku życia."
+   ],
+   [
+    "Kontakt i zmiany",
+    "Odpowiedzialny za NEO Tracker (administrator w rozumieniu RODO): Maximilian Wojciechowski, contact.neotracker@gmail.com.\n\nJeśli ta polityka się zmieni, data na górze zostanie zaktualizowana. Ważne zmiany są też opisywane w informacjach o wydaniu aplikacji."
    ],
    [
     "Brak powiązań z NASA",
@@ -244,7 +292,7 @@
   "app_languages": "Aplikacja jest dostępna po angielsku i niemiecku.",
   "support_title": "Pomoc",
   "support_lead": "Pomoc dotycząca aplikacji NEO Tracker na iPhone'a.",
-  "support_contact": "Błąd, pytanie albo pomysł? <a href=\"{issues}\">Zgłoś to na GitHubie</a>. Podaj model iPhone'a, wersję iOS i opisz, co się działo, gdy wystąpił problem.",
+  "support_contact": "Błąd, pytanie albo pomysł? <a href=\"{issues}\">Zgłoś to na GitHubie</a>. Podaj model iPhone'a, wersję iOS i opisz, co się działo, gdy wystąpił problem. Nie masz konta GitHub? Napisz na <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
   "faq_title": "Częste pytania",
   "faq": [
    [
@@ -253,7 +301,7 @@
    ],
    [
     "Skąd pochodzą dane?",
-    "Z publicznych usług: NASA NeoWs i APOD, interfejsów NASA/JPL Solar System Dynamics, Wikipedii i Spaceflight News API. Wszyscy dostawcy danych są wymienieni w <a href=\"{privacy}\">polityce prywatności</a>."
+    "Z publicznych usług: NASA NeoWs i APOD, interfejsów NASA/JPL Solar System Dynamics, Wikipedii i Spaceflight News API. Dane o bliskich przelotach pochodzą z cogodzinnej kopii NASA NeoWs na tej stronie, dzięki czemu aplikacja rzadziej odpytuje NASA. Wszyscy dostawcy danych są wymienieni w <a href=\"{privacy}\">polityce prywatności</a>."
    ],
    [
     "Dlaczego widzę komunikat, że nie udało się wczytać danych?",
@@ -271,7 +319,7 @@
  },
  "fr": {
   "name": "Français",
-  "updated": "Dernière mise à jour : 4 novembre 2026",
+  "updated": "Dernière mise à jour : 27 novembre 2026",
   "nav_privacy": "Confidentialité",
   "nav_support": "Assistance",
   "language": "Langue",
@@ -280,7 +328,7 @@
   "privacy_sections": [
    [
     "En bref",
-    "NEO Tracker n'a ni comptes, ni outils d'analyse, ni publicité, ni pistage. Le développeur ne collecte et ne reçoit aucune donnée vous concernant."
+    "NEO Tracker n'a ni comptes, ni outils d'analyse, ni publicité, ni pistage. Le développeur ne collecte et ne reçoit aucune donnée vous concernant, et ne vend ni ne partage aucune donnée personnelle."
    ],
    [
     "Votre position",
@@ -288,7 +336,11 @@
    ],
    [
     "Fournisseurs de données",
-    "Pour afficher des données en direct, l'app télécharge des informations publiques depuis les services suivants. Les requêtes ne contiennent que le nécessaire pour trouver les données (par exemple la désignation d'un astéroïde, une période ou le nom d'une étoile) et, comme toute requête sur Internet, l'adresse IP de votre appareil :\n\n- NASA NeoWs (api.nasa.gov) : passages rapprochés de la semaine\n- NASA Science (science.nasa.gov) : Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov) : orbites, surveillance des risques d'impact, passages rapprochés, nouvelles découvertes, bolides, orbites de comètes et positions d'astéroïdes (Horizons)\n- Wikipédia et Wikimedia Commons : résumés et images des objets\n- Spaceflight News API : articles d'actualité\n- NASA (www.nasa.gov, science.nasa.gov) : texte intégral des articles de la NASA\n- NASA Eyes on Asteroids et Eyes on the Solar System : pages web de la NASA affichées dans l'app\n\nLes articles d'autres sites d'actualité s'ouvrent dans Safari, au sein de l'app, qui charge la page de l'éditeur.\n\nLa politique de confidentialité de chaque fournisseur s'applique à ses serveurs."
+    "Pour afficher des données en direct, l'app télécharge des informations publiques depuis les services suivants. Les requêtes ne contiennent que le nécessaire pour trouver les données (par exemple la désignation d'un astéroïde, une période ou le nom d'une étoile) et, comme toute requête sur Internet, l'adresse IP de votre appareil :\n\n- Site de NEO Tracker (max-1902.github.io, hébergé par GitHub) : une copie horaire des données de passages rapprochés de la NASA\n- NASA NeoWs (api.nasa.gov) : passages rapprochés de la semaine, lorsque la copie horaire n'est pas disponible\n- NASA Science (science.nasa.gov) : Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov) : orbites, surveillance des risques d'impact, passages rapprochés, nouvelles découvertes, bolides, orbites de comètes et positions d'astéroïdes (Horizons)\n- Wikipédia et Wikimedia Commons : résumés et images des objets\n- Spaceflight News API : articles d'actualité\n- NASA (www.nasa.gov, science.nasa.gov) : texte intégral des articles de la NASA\n- NASA Eyes on Asteroids et Eyes on the Solar System : pages web de la NASA affichées dans l'app\n\nLes articles d'autres sites d'actualité s'ouvrent dans Safari, au sein de l'app, qui charge la page de l'éditeur.\n\nLa politique de confidentialité de chaque fournisseur s'applique à ses serveurs."
+   ],
+   [
+    "Hébergement par GitHub",
+    "Le site de NEO Tracker et la copie horaire des données sont hébergés sur GitHub Pages par GitHub, Inc. aux États-Unis. Lorsque l'app ou votre navigateur les charge, GitHub traite votre adresse IP et des données techniques de la requête (par exemple l'heure, le fichier demandé et le type d'appareil) pour livrer les fichiers et protéger son service, et peut conserver ces données dans ses journaux. Le développeur ne reçoit pas ces journaux. La déclaration de confidentialité de GitHub explique combien de temps GitHub conserve les données et comment il protège les données transférées de l'UE vers les États-Unis."
    ],
    [
     "Stocké sur votre appareil",
@@ -297,6 +349,18 @@
    [
     "Notifications",
     "Si vous autorisez les notifications, les alertes sont programmées localement sur votre appareil. Aucun service push ni serveur n'est utilisé."
+   ],
+   [
+    "Vos droits dans l'UE et au Royaume-Uni",
+    "Lorsque le RGPD ou le UK GDPR s'applique : les fonctions de localisation n'utilisent votre position qu'avec votre autorisation (art. 6, par. 1, point a) du RGPD), que vous pouvez retirer à tout moment dans les Réglages d'iOS. Le chargement des données depuis les services ci-dessus repose sur l'intérêt légitime d'afficher des données à jour de façon fiable et efficace (art. 6, par. 1, point f) du RGPD).\n\nVous disposez d'un droit d'accès, de rectification et d'effacement de vos données, d'un droit à la limitation du traitement, d'un droit d'opposition et d'un droit à la portabilité. Comme le développeur ne détient aucune donnée vous concernant, il est préférable d'adresser les demandes relatives aux journaux d'un fournisseur à ce fournisseur ; écrivez-nous et nous vous aiderons. Vous pouvez aussi introduire une réclamation auprès d'une autorité de protection des données, notamment dans le pays où vous résidez."
+   ],
+   [
+    "Vos droits aux États-Unis",
+    "Le développeur ne vend ni ne partage de données personnelles et ne les utilise pas pour de la publicité ciblée, au sens du California Consumer Privacy Act et d'autres lois des États américains sur la protection de la vie privée. Comme l'app ne vous piste pas, elle ne réagit pas différemment aux signaux « Do Not Track ». NEO Tracker convient à tous les âges ; le développeur ne collecte sciemment de données personnelles auprès de personne, y compris auprès des enfants de moins de 13 ans."
+   ],
+   [
+    "Contact et modifications",
+    "Responsable de NEO Tracker (responsable du traitement au sens du RGPD) : Maximilian Wojciechowski, contact.neotracker@gmail.com.\n\nSi cette politique change, la date en haut de page est mise à jour. Les changements importants sont aussi mentionnés dans les notes de version de l'app."
    ],
    [
     "Aucun lien avec la NASA",
@@ -334,7 +398,7 @@
   "app_languages": "L'app est disponible en anglais et en allemand.",
   "support_title": "Assistance",
   "support_lead": "Aide pour l'app iPhone NEO Tracker.",
-  "support_contact": "Un bug, une question ou une idée ? <a href=\"{issues}\">Ouvrez un ticket sur GitHub</a>. Indiquez votre modèle d'iPhone, votre version d'iOS et ce que vous faisiez quand le problème est survenu.",
+  "support_contact": "Un bug, une question ou une idée ? <a href=\"{issues}\">Ouvrez un ticket sur GitHub</a>. Indiquez votre modèle d'iPhone, votre version d'iOS et ce que vous faisiez quand le problème est survenu. Pas de compte GitHub ? Écrivez à <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
   "faq_title": "Questions fréquentes",
   "faq": [
    [
@@ -343,7 +407,7 @@
    ],
    [
     "D'où viennent les données ?",
-    "De services publics : NASA NeoWs et APOD, les API NASA/JPL Solar System Dynamics, Wikipédia et Spaceflight News API. Chaque fournisseur de données est indiqué dans la <a href=\"{privacy}\">politique de confidentialité</a>."
+    "De services publics : NASA NeoWs et APOD, les API NASA/JPL Solar System Dynamics, Wikipédia et Spaceflight News API. Les données de passages rapprochés proviennent d'une copie horaire de NASA NeoWs sur ce site, pour que l'app interroge moins souvent la NASA. Chaque fournisseur de données est indiqué dans la <a href=\"{privacy}\">politique de confidentialité</a>."
    ],
    [
     "Pourquoi un flux indique-t-il qu'il n'a pas pu se charger ?",
@@ -361,7 +425,7 @@
  },
  "es": {
   "name": "Español",
-  "updated": "Última actualización: 4 de noviembre de 2026",
+  "updated": "Última actualización: 27 de noviembre de 2026",
   "nav_privacy": "Privacidad",
   "nav_support": "Ayuda",
   "language": "Idioma",
@@ -370,7 +434,7 @@
   "privacy_sections": [
    [
     "Resumen",
-    "NEO Tracker no tiene cuentas, ni analítica, ni publicidad, ni seguimiento. El desarrollador no recopila ni recibe ningún dato sobre ti."
+    "NEO Tracker no tiene cuentas, ni analítica, ni publicidad, ni seguimiento. El desarrollador no recopila ni recibe ningún dato sobre ti, y no vende ni comparte datos personales."
    ],
    [
     "Tu ubicación",
@@ -378,7 +442,11 @@
    ],
    [
     "Proveedores de datos",
-    "Para mostrar datos en directo, la app descarga información pública de estos servicios. Las solicitudes contienen solo lo necesario para consultar los datos (por ejemplo, la designación de un asteroide, un intervalo de fechas o el nombre de una estrella) y, como cualquier solicitud en internet, la dirección IP de tu dispositivo:\n\n- NASA NeoWs (api.nasa.gov): aproximaciones de la semana\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): órbitas, vigilancia del riesgo de impacto, aproximaciones, nuevos descubrimientos, bólidos, órbitas de cometas y posiciones de asteroides (Horizons)\n- Wikipedia y Wikimedia Commons: resúmenes e imágenes de objetos\n- Spaceflight News API: artículos de noticias\n- NASA (www.nasa.gov, science.nasa.gov): texto completo de los artículos de la NASA\n- NASA Eyes on Asteroids y Eyes on the Solar System: páginas web de la NASA mostradas en la app\n\nLos artículos de otros sitios de noticias se abren en Safari dentro de la app, que carga la página del propio editor.\n\nA los servidores de cada proveedor se aplica su propia política de privacidad."
+    "Para mostrar datos en directo, la app descarga información pública de estos servicios. Las solicitudes contienen solo lo necesario para consultar los datos (por ejemplo, la designación de un asteroide, un intervalo de fechas o el nombre de una estrella) y, como cualquier solicitud en internet, la dirección IP de tu dispositivo:\n\n- Sitio web de NEO Tracker (max-1902.github.io, alojado por GitHub): una copia cada hora de los datos de aproximaciones de la NASA\n- NASA NeoWs (api.nasa.gov): aproximaciones de la semana, cuando la copia horaria no está disponible\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): órbitas, vigilancia del riesgo de impacto, aproximaciones, nuevos descubrimientos, bólidos, órbitas de cometas y posiciones de asteroides (Horizons)\n- Wikipedia y Wikimedia Commons: resúmenes e imágenes de objetos\n- Spaceflight News API: artículos de noticias\n- NASA (www.nasa.gov, science.nasa.gov): texto completo de los artículos de la NASA\n- NASA Eyes on Asteroids y Eyes on the Solar System: páginas web de la NASA mostradas en la app\n\nLos artículos de otros sitios de noticias se abren en Safari dentro de la app, que carga la página del propio editor.\n\nA los servidores de cada proveedor se aplica su propia política de privacidad."
+   ],
+   [
+    "Alojamiento en GitHub",
+    "El sitio web de NEO Tracker y la copia horaria de los datos están alojados en GitHub Pages por GitHub, Inc. en EE. UU. Cuando la app o tu navegador los cargan, GitHub trata tu dirección IP y datos técnicos de la solicitud (como la hora, el archivo solicitado y el tipo de dispositivo) para entregar los archivos y proteger su servicio, y puede guardar estos datos en sus registros. El desarrollador no recibe estos registros. La declaración de privacidad de GitHub explica cuánto tiempo conserva GitHub los datos y cómo protege los datos transferidos de la UE a EE. UU."
    ],
    [
     "Guardado en tu dispositivo",
@@ -387,6 +455,18 @@
    [
     "Notificaciones",
     "Si permites las notificaciones, los avisos se programan localmente en tu dispositivo. No interviene ningún servicio push ni servidor."
+   ],
+   [
+    "Tus derechos en la UE y el Reino Unido",
+    "Cuando se aplica el RGPD o el UK GDPR: las funciones de ubicación usan tu ubicación solo con tu permiso (art. 6, apartado 1, letra a, del RGPD), que puedes retirar en cualquier momento en los Ajustes de iOS. La carga de datos de los servicios anteriores se basa en el interés legítimo de mostrar datos actuales de forma fiable y eficiente (art. 6, apartado 1, letra f, del RGPD).\n\nTienes derecho a acceder a tus datos, rectificarlos y suprimirlos, a limitar su tratamiento, a oponerte a él y a la portabilidad de los datos. Como el desarrollador no guarda ningún dato sobre ti, es mejor enviar las solicitudes sobre los registros del servidor de un proveedor a ese proveedor; escríbenos y te ayudaremos. También puedes presentar una reclamación ante una autoridad de protección de datos, en particular en el país donde vives."
+   ],
+   [
+    "Tus derechos en EE. UU.",
+    "El desarrollador no vende ni comparte datos personales ni los usa para publicidad dirigida, según la definición de estos términos en la California Consumer Privacy Act y otras leyes estatales de privacidad de EE. UU. Como la app no te rastrea, no responde de forma distinta a las señales «Do Not Track». NEO Tracker es apto para todas las edades; el desarrollador no recopila a sabiendas datos personales de nadie, incluidos los menores de 13 años."
+   ],
+   [
+    "Contacto y cambios",
+    "Responsable de NEO Tracker (responsable del tratamiento según el RGPD): Maximilian Wojciechowski, contact.neotracker@gmail.com.\n\nSi esta política cambia, se actualiza la fecha de arriba. Los cambios importantes también se indican en las notas de la versión de la app."
    ],
    [
     "Sin relación con la NASA",
@@ -424,7 +504,7 @@
   "app_languages": "La app está disponible en inglés y alemán.",
   "support_title": "Ayuda",
   "support_lead": "Ayuda con la app NEO Tracker para iPhone.",
-  "support_contact": "¿Un error, una pregunta o una idea? <a href=\"{issues}\">Abre una incidencia en GitHub</a>. Indica tu modelo de iPhone, la versión de iOS y qué estabas haciendo cuando ocurrió el problema.",
+  "support_contact": "¿Un error, una pregunta o una idea? <a href=\"{issues}\">Abre una incidencia en GitHub</a>. Indica tu modelo de iPhone, la versión de iOS y qué estabas haciendo cuando ocurrió el problema. ¿No tienes cuenta de GitHub? Escribe a <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
   "faq_title": "Preguntas frecuentes",
   "faq": [
    [
@@ -433,7 +513,7 @@
    ],
    [
     "¿De dónde vienen los datos?",
-    "De servicios públicos: NASA NeoWs y APOD, las API NASA/JPL Solar System Dynamics, Wikipedia y Spaceflight News API. Cada proveedor de datos aparece en la <a href=\"{privacy}\">política de privacidad</a>."
+    "De servicios públicos: NASA NeoWs y APOD, las API NASA/JPL Solar System Dynamics, Wikipedia y Spaceflight News API. Los datos de aproximaciones vienen de una copia horaria de NASA NeoWs en este sitio web, para que la app consulte menos a la NASA. Cada proveedor de datos aparece en la <a href=\"{privacy}\">política de privacidad</a>."
    ],
    [
     "¿Por qué una sección dice que no se pudo cargar?",
@@ -451,7 +531,7 @@
  },
  "it": {
   "name": "Italiano",
-  "updated": "Ultimo aggiornamento: 4 novembre 2026",
+  "updated": "Ultimo aggiornamento: 27 novembre 2026",
   "nav_privacy": "Privacy",
   "nav_support": "Assistenza",
   "language": "Lingua",
@@ -460,7 +540,7 @@
   "privacy_sections": [
    [
     "In sintesi",
-    "NEO Tracker non ha account, analisi, pubblicità né tracciamento. Lo sviluppatore non raccoglie né riceve alcun dato su di te."
+    "NEO Tracker non ha account, analisi, pubblicità né tracciamento. Lo sviluppatore non raccoglie né riceve alcun dato su di te e non vende né condivide dati personali."
    ],
    [
     "La tua posizione",
@@ -468,7 +548,11 @@
    ],
    [
     "Fornitori di dati",
-    "Per mostrare dati in tempo reale, l'app scarica informazioni pubbliche da questi servizi. Le richieste contengono solo quanto serve per trovare i dati (ad esempio la designazione di un asteroide, un intervallo di date o il nome di una stella) e, come ogni richiesta su internet, l'indirizzo IP del tuo dispositivo:\n\n- NASA NeoWs (api.nasa.gov): passaggi ravvicinati della settimana\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbite, monitoraggio del rischio di impatto, passaggi ravvicinati, nuove scoperte, bolidi, orbite delle comete e posizioni degli asteroidi (Horizons)\n- Wikipedia e Wikimedia Commons: descrizioni e immagini degli oggetti\n- Spaceflight News API: articoli di notizie\n- NASA (www.nasa.gov, science.nasa.gov): testo completo degli articoli della NASA\n- NASA Eyes on Asteroids ed Eyes on the Solar System: pagine web della NASA mostrate nell'app\n\nGli articoli di altri siti di notizie si aprono in Safari all'interno dell'app, che carica la pagina dell'editore.\n\nAi server di ciascun fornitore si applica la sua informativa sulla privacy."
+    "Per mostrare dati in tempo reale, l'app scarica informazioni pubbliche da questi servizi. Le richieste contengono solo quanto serve per trovare i dati (ad esempio la designazione di un asteroide, un intervallo di date o il nome di una stella) e, come ogni richiesta su internet, l'indirizzo IP del tuo dispositivo:\n\n- Sito web di NEO Tracker (max-1902.github.io, ospitato da GitHub): una copia oraria dei dati della NASA sui passaggi ravvicinati\n- NASA NeoWs (api.nasa.gov): passaggi ravvicinati della settimana, quando la copia oraria non è disponibile\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbite, monitoraggio del rischio di impatto, passaggi ravvicinati, nuove scoperte, bolidi, orbite delle comete e posizioni degli asteroidi (Horizons)\n- Wikipedia e Wikimedia Commons: descrizioni e immagini degli oggetti\n- Spaceflight News API: articoli di notizie\n- NASA (www.nasa.gov, science.nasa.gov): testo completo degli articoli della NASA\n- NASA Eyes on Asteroids ed Eyes on the Solar System: pagine web della NASA mostrate nell'app\n\nGli articoli di altri siti di notizie si aprono in Safari all'interno dell'app, che carica la pagina dell'editore.\n\nAi server di ciascun fornitore si applica la sua informativa sulla privacy."
+   ],
+   [
+    "Hosting su GitHub",
+    "Il sito web di NEO Tracker e la copia oraria dei dati sono ospitati su GitHub Pages da GitHub, Inc. negli Stati Uniti. Quando l'app o il tuo browser li caricano, GitHub tratta il tuo indirizzo IP e dati tecnici della richiesta (come l'ora, il file richiesto e il tipo di dispositivo) per consegnare i file e proteggere il proprio servizio, e può conservare questi dati nei propri log. Lo sviluppatore non riceve questi log. L'informativa sulla privacy di GitHub spiega per quanto tempo GitHub conserva i dati e come protegge i dati trasferiti dall'UE agli Stati Uniti."
    ],
    [
     "Salvato sul tuo dispositivo",
@@ -477,6 +561,18 @@
    [
     "Notifiche",
     "Se consenti le notifiche, gli avvisi vengono programmati localmente sul tuo dispositivo. Non è coinvolto alcun servizio push né server."
+   ],
+   [
+    "I tuoi diritti nell'UE e nel Regno Unito",
+    "Quando si applica il GDPR o lo UK GDPR: le funzioni di posizione usano la tua posizione solo con il tuo permesso (art. 6, par. 1, lett. a, GDPR), che puoi revocare in qualsiasi momento nelle Impostazioni di iOS. Il caricamento dei dati dai servizi sopra indicati si basa sul legittimo interesse a mostrare dati aggiornati in modo affidabile ed efficiente (art. 6, par. 1, lett. f, GDPR).\n\nHai il diritto di accedere ai tuoi dati, di rettificarli e cancellarli, di limitarne il trattamento, di opporti al trattamento e alla portabilità dei dati. Poiché lo sviluppatore non conserva alcun dato su di te, è meglio inviare le richieste sui log del server di un fornitore a quel fornitore; scrivici e ti aiuteremo. Puoi anche presentare un reclamo a un'autorità di protezione dei dati, in particolare nel paese in cui vivi."
+   ],
+   [
+    "I tuoi diritti negli Stati Uniti",
+    "Lo sviluppatore non vende né condivide dati personali e non li usa per pubblicità mirata, secondo la definizione di questi termini nel California Consumer Privacy Act e in altre leggi statali statunitensi sulla privacy. Poiché l'app non ti traccia, non risponde in modo diverso ai segnali «Do Not Track». NEO Tracker è adatto a tutte le età; lo sviluppatore non raccoglie consapevolmente dati personali da nessuno, compresi i minori di 13 anni."
+   ],
+   [
+    "Contatti e modifiche",
+    "Responsabile di NEO Tracker (titolare del trattamento ai sensi del GDPR): Maximilian Wojciechowski, contact.neotracker@gmail.com.\n\nSe questa informativa cambia, la data in alto viene aggiornata. Le modifiche importanti sono indicate anche nelle note di rilascio dell'app."
    ],
    [
     "Nessun legame con la NASA",
@@ -514,7 +610,7 @@
   "app_languages": "L'app è disponibile in inglese e tedesco.",
   "support_title": "Assistenza",
   "support_lead": "Aiuto per l'app NEO Tracker per iPhone.",
-  "support_contact": "Un bug, una domanda o un'idea? <a href=\"{issues}\">Apri una segnalazione su GitHub</a>. Indica il modello di iPhone, la versione di iOS e cosa stavi facendo quando si è verificato il problema.",
+  "support_contact": "Un bug, una domanda o un'idea? <a href=\"{issues}\">Apri una segnalazione su GitHub</a>. Indica il modello di iPhone, la versione di iOS e cosa stavi facendo quando si è verificato il problema. Non hai un account GitHub? Scrivi a <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
   "faq_title": "Domande frequenti",
   "faq": [
    [
@@ -523,7 +619,7 @@
    ],
    [
     "Da dove vengono i dati?",
-    "Da servizi pubblici: NASA NeoWs e APOD, le API NASA/JPL Solar System Dynamics, Wikipedia e Spaceflight News API. Ogni fornitore di dati è elencato nell'<a href=\"{privacy}\">informativa sulla privacy</a>."
+    "Da servizi pubblici: NASA NeoWs e APOD, le API NASA/JPL Solar System Dynamics, Wikipedia e Spaceflight News API. I dati sui passaggi ravvicinati provengono da una copia oraria di NASA NeoWs su questo sito, così l'app interroga la NASA meno spesso. Ogni fornitore di dati è elencato nell'<a href=\"{privacy}\">informativa sulla privacy</a>."
    ],
    [
     "Perché una sezione dice che non è stato possibile caricare i dati?",
