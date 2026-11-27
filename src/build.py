@@ -4,6 +4,7 @@ links point there), every other language in its own folder (/de/, /pl/, ...).
 
 Run from the repo root:  python3 src/build.py
 """
+import hashlib
 import html
 import json
 import os
@@ -13,6 +14,14 @@ CONTENT = json.load(open(os.path.join(ROOT, "src", "content.json"), encoding="ut
 ISSUES = "https://github.com/Max-1902/neotracker-site/issues"
 LANGS = list(CONTENT)  # English first
 PAGES = ["index.html", "privacy.html", "support.html"]
+
+
+def version(name):
+    """Short content hash, so browsers never mix new pages with an old cached file"""
+    return hashlib.sha256(open(os.path.join(ROOT, name), "rb").read()).hexdigest()[:10]
+
+
+CSS_V, JS_V = version("style.css"), version("site.js")
 
 
 def folder(lang):
@@ -119,7 +128,7 @@ def page(lang, name, title, description, main, head_band=""):
 <link rel="apple-touch-icon" href="{up}icon.png">
 <link rel="preload" href="{up}fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{up}fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{up}style.css">
+<link rel="stylesheet" href="{up}style.css?v={CSS_V}">
 {alternates}
 <link rel="alternate" hreflang="x-default" href="{href(lang, 'en', name)}">
 {script}
@@ -150,7 +159,7 @@ def page(lang, name, title, description, main, head_band=""):
     <p class="foot-note">{html.escape(t["footer"])}</p>
   </div>
 </footer>
-<script src="{up}site.js" defer></script>
+<script src="{up}site.js?v={JS_V}" defer></script>
 </body>
 </html>
 """

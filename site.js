@@ -185,7 +185,9 @@
     var narrow = W < 560;
     var H = narrow ? 340 : 320;
     var padL = narrow ? 38 : 70, padR = 14, top = 34, bottom = 46;
-    var minLD = 0.05, maxLD = Math.max(200, Math.max.apply(null, list.map(function (o) { return o.ld; })) * 1.1);
+    // Start just inside the closest pass, but always keep the Moon on the chart
+    var closestLD = Math.min.apply(null, list.map(function (o) { return o.ld; }));
+    var minLD = Math.min(0.5, closestLD / 1.6), maxLD = Math.max(200, Math.max.apply(null, list.map(function (o) { return o.ld; })) * 1.1);
     var lx0 = Math.log10(minLD), lx1 = Math.log10(maxLD);
     function x(ld) { return padL + (Math.log10(Math.max(ld, minLD)) - lx0) / (lx1 - lx0) * (W - padL - padR); }
     var bandTop = top + 10, bandH = H - top - bottom - 20;
@@ -218,6 +220,7 @@
 
     // References: geostationary orbit and the Moon
     [[42164 / KM_PER_LD, narrow ? "GEO" : S.geo], [1, S.moon]].forEach(function (ref, i) {
+      if (ref[0] < minLD) return;
       var X = x(ref[0]);
       el("line", { x1: X, x2: X, y1: top - 8, y2: H - bottom, class: "ref" }, svg);
       var lt = el("text", { x: X + (i ? 6 : -6), y: top - 14, "text-anchor": i ? "start" : "end", class: "ref-l" }, svg);
