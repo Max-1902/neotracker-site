@@ -1,4 +1,4 @@
-/* NEO Tracker website: starfield, scroll reveals and the live "this week" chart.
+/* NEO Tracker website: scroll reveals and the live "this week" chart.
    Everything runs locally; the only data read is data/v1/week.json on this same site. */
 (function () {
   "use strict";
@@ -6,87 +6,6 @@
   doc.classList.add("js");
   var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var lang = doc.lang || "en";
-
-  /* ---------- Starfield ---------- */
-  function starfield(canvas) {
-    var ctx = canvas.getContext("2d");
-    if (!ctx) return;
-    var stars = [], w = 0, h = 0, dpr = 1, running = false, visible = true, rock = null, t0 = performance.now();
-
-    function seed() {
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
-      w = canvas.clientWidth; h = canvas.clientHeight;
-      canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      var n = Math.round(w * h / 2600);
-      stars = [];
-      for (var i = 0; i < n; i++) {
-        var big = Math.random() < 0.06;
-        stars.push({
-          x: Math.random() * w, y: Math.random() * h,
-          r: big ? 0.9 + Math.random() * 0.9 : 0.25 + Math.random() * 0.7,
-          a: big ? 0.7 + Math.random() * 0.3 : 0.25 + Math.random() * 0.5,
-          tw: Math.random() * Math.PI * 2, sp: 0.4 + Math.random() * 1.4,
-          warm: Math.random() < 0.18
-        });
-      }
-    }
-
-    function newRock(now) {
-      var fromLeft = Math.random() < 0.5;
-      rock = {
-        x: fromLeft ? -40 : w + 40, y: h * (0.08 + Math.random() * 0.5),
-        vx: (fromLeft ? 1 : -1) * (w / 9000), vy: h / 30000 * (0.5 + Math.random()),
-        born: now
-      };
-    }
-
-    function draw(now) {
-      var t = (now - t0) / 1000;
-      ctx.clearRect(0, 0, w, h);
-      for (var i = 0; i < stars.length; i++) {
-        var s = stars[i];
-        var a = reduced ? s.a : s.a * (0.72 + 0.28 * Math.sin(t * s.sp + s.tw));
-        ctx.globalAlpha = a;
-        ctx.fillStyle = s.warm ? "#ffe2b8" : "#dfe8ff";
-        ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, 6.2832); ctx.fill();
-      }
-      ctx.globalAlpha = 1;
-      if (reduced) return;
-      if (!rock) newRock(now);
-      var dt = now - rock.born;
-      var x = rock.x + rock.vx * dt, y = rock.y + rock.vy * dt;
-      var tail = 140, tx = x - rock.vx * tail * 9, ty = y - rock.vy * tail * 9;
-      var g = ctx.createLinearGradient(tx, ty, x, y);
-      g.addColorStop(0, "rgba(255,179,71,0)"); g.addColorStop(1, "rgba(255,190,110,.55)");
-      ctx.strokeStyle = g; ctx.lineWidth = 1.2;
-      ctx.beginPath(); ctx.moveTo(tx, ty); ctx.lineTo(x, y); ctx.stroke();
-      ctx.fillStyle = "#ffd59a"; ctx.beginPath(); ctx.arc(x, y, 1.6, 0, 6.2832); ctx.fill();
-      if (x < -200 || x > w + 200 || y > h + 50) newRock(now + 4000 + Math.random() * 6000);
-    }
-
-    function loop(now) {
-      if (!running) return;
-      draw(now);
-      requestAnimationFrame(loop);
-    }
-    function update() {
-      var go = visible && !document.hidden && !reduced;
-      if (go && !running) { running = true; requestAnimationFrame(loop); }
-      if (!go) { running = false; if (reduced) draw(performance.now()); }
-    }
-
-    seed(); draw(performance.now());
-    var rt;
-    window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { seed(); draw(performance.now()); }, 150); });
-    document.addEventListener("visibilitychange", update);
-    if ("IntersectionObserver" in window) {
-      new IntersectionObserver(function (e) { visible = e[0].isIntersecting; update(); }).observe(canvas);
-    }
-    update();
-  }
-  var canvas = document.querySelector(".stars");
-  if (canvas) starfield(canvas);
 
   /* ---------- Reveal on scroll ---------- */
   var revealables = document.querySelectorAll(".sec-head, .feature-copy, .shots, .chart-card, .stats, .log, .promise li");

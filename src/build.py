@@ -117,8 +117,8 @@ def page(lang, name, title, description, main, head_band=""):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#05070d">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(description)}">
 <meta property="og:title" content="{html.escape(title)}">
@@ -126,7 +126,6 @@ def page(lang, name, title, description, main, head_band=""):
 <meta property="og:image" content="https://max-1902.github.io/neotracker-site/icon.png">
 <link rel="icon" href="{up}icon.png">
 <link rel="apple-touch-icon" href="{up}icon.png">
-<link rel="preload" href="{up}fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{up}fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}style.css?v={CSS_V}">
 {alternates}
@@ -136,7 +135,6 @@ def page(lang, name, title, description, main, head_band=""):
 <body class="{'home' if on_home else 'doc'}">
 <a class="skip" href="#main">{html.escape(t.get("skip", "Skip to content"))}</a>
 <div class="night">
-<canvas class="stars" aria-hidden="true"></canvas>
 <header class="top">
   <a class="brand" href="{home_href}">{LOGO}<span>NEO Tracker</span></a>
   <nav aria-label="NEO Tracker">
