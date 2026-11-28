@@ -42,3 +42,10 @@ All app users read these files, so the app's NASA key is used about 11 times an 
 The key is removed from NASA's responses, and the run stops before publishing if it still appears
 anywhere. If a run fails, the previous website and data stay online. The app ignores data older
 than 6 hours and then asks NASA directly.
+
+GitHub's own hourly schedule is unreliable (runs start late or are skipped). As a backup, the
+Cloudflare Worker in `tools/cron-worker` runs every hour at :37: if `meta.json` is 50 minutes old
+or more, it starts this workflow through the GitHub API. It has no URL. Its `GITHUB_TOKEN` secret
+is a fine-grained token for this repository only, with Actions read and write; if it expires,
+create a new one and run `npx wrangler secret put GITHUB_TOKEN` in `tools/cron-worker`.
+Deploy changes with `npx wrangler deploy` in that folder.

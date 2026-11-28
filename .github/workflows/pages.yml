@@ -8,6 +8,9 @@
 # If NASA fails or the key-leak check trips, the job stops BEFORE deploying:
 # the last good website + data stay online and GitHub emails the owner.
 #
+# GitHub often starts the hourly schedule late or skips it; the Cloudflare Worker
+# in tools/cron-worker starts this workflow at :37 whenever the data is 50+ min old.
+#
 # Secret: NASA_API_KEY (Settings > Secrets and variables > Actions)
 name: Website and NEO data
 

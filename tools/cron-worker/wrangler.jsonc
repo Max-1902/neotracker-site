@@ -1,0 +1,15 @@
+// Backup timer for the hourly NEO data (see ../../.github/workflows/pages.yml).
+// GitHub's own schedule can start late or skip runs. Every hour at :37 this
+// Worker checks how old the published data is and, only if GitHub's :07 run
+// didn't happen, starts the workflow through the GitHub API.
+// No URL, no route: it only runs on the timer.
+// Secret: GITHUB_TOKEN (fine-grained token, this repo only, Actions: read and write)
+{
+  "name": "neotracker-cron",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "triggers": { "crons": ["37 * * * *"] },
+  "observability": { "enabled": true }
+}
