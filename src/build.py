@@ -126,7 +126,7 @@ def page(lang, name, title, description, main, head_band=""):
 <meta property="og:image" content="https://max-1902.github.io/neotracker-site/icon.png">
 <link rel="icon" href="{up}icon.png">
 <link rel="apple-touch-icon" href="{up}icon.png">
-<link rel="preload" href="{up}fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{up}fonts/eb-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}style.css?v={CSS_V}">
 {alternates}
 <link rel="alternate" hreflang="x-default" href="{href(lang, 'en', name)}">

@@ -24,7 +24,7 @@ To add a language, add its block to `src/content.json` (same keys as English) an
 - `style.css`: every page is the same night sky: black with a static star field (`stars-*.svg`, made by `python3 src/stars.py`)
 - `site.js`: the starfield, scroll reveals and the homepage's live "This week's flybys" chart and table,
   drawn from `data/v1/week.json` on this same site (no other requests)
-- `fonts/`: two typefaces only, Hanken Grotesk (text and headings) and JetBrains Mono (labels and data), self-hosted (SIL Open Font License, licences included)
+- `fonts/`: two typefaces only, EB Garamond (text, headings, figures) and Cinzel (small capital labels), self-hosted (SIL Open Font License, licences included)
 - `images/`: app screenshots used on the homepage
 - The App Store button text is the `soon` key in `src/content.json`; when the app is live, turn it into a link in `home_band()` in `src/build.py`
 
