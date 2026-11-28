@@ -1,7 +1,7 @@
 {
  "en": {
   "name": "English",
-  "updated": "Last updated: November 27, 2026",
+  "updated": "Last updated: November 28, 2026",
   "nav_privacy": "Privacy",
   "nav_support": "Support",
   "language": "Language",
@@ -18,7 +18,7 @@
    ],
    [
     "Data Providers",
-    "To show live data, the app downloads public information from these services. The requests contain only what's needed to look up the data (for example an asteroid's designation, a date range or the name of a star) and, like any internet request, your device's IP address:\n\n- NEO Tracker website (max-1902.github.io, hosted by GitHub): an hourly copy of NASA's close-approach data\n- NASA NeoWs (api.nasa.gov): weekly close approaches, when the hourly copy is unavailable\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbits, impact monitoring, close approaches, new discoveries, fireballs, comet orbits and asteroid positions (Horizons)\n- Wikipedia and Wikimedia Commons: object summaries and pictures\n- Spaceflight News API: news articles\n- NASA (www.nasa.gov, science.nasa.gov): full text of NASA news articles\n- NASA Eyes on Asteroids and Eyes on the Solar System: NASA web pages shown inside the app\n\nArticles from other news sites open in Safari inside the app, which loads the publisher's own page.\n\nEach provider's own privacy policy applies to its servers."
+    "To show live data, the app downloads public information from these services. The requests contain only what's needed to look up the data (for example an asteroid's designation, a date range or the name of a star) and, like any internet request, your device's IP address:\n\n- NEO Tracker website (max-1902.github.io, hosted by GitHub): an hourly copy of NASA's close-approach data\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbits, impact monitoring, close approaches, new discoveries, fireballs, comet orbits and asteroid positions (Horizons)\n- Wikipedia and Wikimedia Commons: object summaries and pictures\n- Spaceflight News API: news articles\n- NASA (www.nasa.gov, science.nasa.gov): full text of NASA news articles\n- NASA Eyes on Asteroids and Eyes on the Solar System: NASA web pages shown inside the app\n\nArticles from other news sites open in Safari inside the app, which loads the publisher's own page.\n\nEach provider's own privacy policy applies to its servers."
    ],
    [
     "Hosting by GitHub",
@@ -89,7 +89,7 @@
    ],
    [
     "Where does the data come from?",
-    "From public services: NASA NeoWs and APOD, the NASA/JPL Solar System Dynamics APIs, Wikipedia and the Spaceflight News API. Close-approach data comes from an hourly copy of NASA NeoWs on this website, so the app needs to ask NASA less often. Each data provider is listed in the <a href=\"{privacy}\">privacy policy</a>."
+    "From public services: NASA NeoWs and APOD, the NASA/JPL Solar System Dynamics APIs, Wikipedia and the Spaceflight News API. Close-approach data comes from an hourly copy of NASA NeoWs on this website; the app doesn't contact NeoWs itself. Each data provider is listed in the <a href=\"{privacy}\">privacy policy</a>."
    ],
    [
     "Why does a feed say it couldn't load?",
@@ -222,7 +222,7 @@
  },
  "de": {
   "name": "Deutsch",
-  "updated": "Zuletzt aktualisiert: 27. November 2026",
+  "updated": "Zuletzt aktualisiert: 28. November 2026",
   "nav_privacy": "Datenschutz",
   "nav_support": "Support",
   "language": "Sprache",
@@ -239,7 +239,7 @@
    ],
    [
     "Datenanbieter",
-    "Um Live-Daten anzuzeigen, lädt die App öffentliche Informationen von diesen Diensten. Die Anfragen enthalten nur, was zum Abrufen der Daten nötig ist (zum Beispiel die Bezeichnung eines Asteroiden, einen Zeitraum oder den Namen eines Sterns) und, wie jede Internetanfrage, die IP-Adresse deines Geräts:\n\n- NEO-Tracker-Website (max-1902.github.io, gehostet von GitHub): eine stündliche Kopie der Annäherungsdaten der NASA\n- NASA NeoWs (api.nasa.gov): wöchentliche Annäherungen, wenn die stündliche Kopie nicht verfügbar ist\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): Bahnen, Überwachung von Einschlagsrisiken, Annäherungen, neue Entdeckungen, Feuerbälle, Kometenbahnen und Asteroidenpositionen (Horizons)\n- Wikipedia und Wikimedia Commons: Zusammenfassungen und Bilder zu Objekten\n- Spaceflight News API: News-Artikel\n- NASA (www.nasa.gov, science.nasa.gov): vollständiger Text von NASA-News-Artikeln\n- NASA Eyes on Asteroids und Eyes on the Solar System: Webseiten der NASA, die in der App angezeigt werden\n\nArtikel anderer News-Seiten öffnen sich in Safari innerhalb der App, das die Seite des jeweiligen Verlags lädt.\n\nFür die Server jedes Anbieters gilt dessen eigene Datenschutzerklärung."
+    "Um Live-Daten anzuzeigen, lädt die App öffentliche Informationen von diesen Diensten. Die Anfragen enthalten nur, was zum Abrufen der Daten nötig ist (zum Beispiel die Bezeichnung eines Asteroiden, einen Zeitraum oder den Namen eines Sterns) und, wie jede Internetanfrage, die IP-Adresse deines Geräts:\n\n- NEO-Tracker-Website (max-1902.github.io, gehostet von GitHub): eine stündliche Kopie der Annäherungsdaten der NASA\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): Bahnen, Überwachung von Einschlagsrisiken, Annäherungen, neue Entdeckungen, Feuerbälle, Kometenbahnen und Asteroidenpositionen (Horizons)\n- Wikipedia und Wikimedia Commons: Zusammenfassungen und Bilder zu Objekten\n- Spaceflight News API: News-Artikel\n- NASA (www.nasa.gov, science.nasa.gov): vollständiger Text von NASA-News-Artikeln\n- NASA Eyes on Asteroids und Eyes on the Solar System: Webseiten der NASA, die in der App angezeigt werden\n\nArtikel anderer News-Seiten öffnen sich in Safari innerhalb der App, das die Seite des jeweiligen Verlags lädt.\n\nFür die Server jedes Anbieters gilt dessen eigene Datenschutzerklärung."
    ],
    [
     "Hosting durch GitHub",
@@ -310,7 +310,7 @@
    ],
    [
     "Woher kommen die Daten?",
-    "Von öffentlichen Diensten: NASA NeoWs und APOD, den Solar-System-Dynamics-Schnittstellen von NASA/JPL, Wikipedia und der Spaceflight News API. Die Annäherungsdaten kommen aus einer stündlichen Kopie von NASA NeoWs auf dieser Website, damit die App seltener bei der NASA anfragen muss. Alle Datenanbieter stehen in der <a href=\"{privacy}\">Datenschutzerklärung</a>."
+    "Von öffentlichen Diensten: NASA NeoWs und APOD, den Solar-System-Dynamics-Schnittstellen von NASA/JPL, Wikipedia und der Spaceflight News API. Die Annäherungsdaten kommen aus einer stündlichen Kopie von NASA NeoWs auf dieser Website; die App fragt NeoWs nicht selbst ab. Alle Datenanbieter stehen in der <a href=\"{privacy}\">Datenschutzerklärung</a>."
    ],
    [
     "Warum meldet ein Bereich, dass er nicht laden konnte?",
@@ -443,7 +443,7 @@
  },
  "pl": {
   "name": "Polski",
-  "updated": "Ostatnia aktualizacja: 27 listopada 2026",
+  "updated": "Ostatnia aktualizacja: 28 listopada 2026",
   "nav_privacy": "Prywatność",
   "nav_support": "Pomoc",
   "language": "Język",
@@ -460,7 +460,7 @@
    ],
    [
     "Dostawcy danych",
-    "Aby pokazywać aktualne dane, aplikacja pobiera publiczne informacje z poniższych usług. Zapytania zawierają tylko to, co jest potrzebne do wyszukania danych (na przykład oznaczenie planetoidy, zakres dat lub nazwę gwiazdy) oraz, jak każde zapytanie w internecie, adres IP Twojego urządzenia:\n\n- Strona NEO Tracker (max-1902.github.io, hostowana przez GitHub): cogodzinna kopia danych NASA o bliskich przelotach\n- NASA NeoWs (api.nasa.gov): bliskie przeloty w danym tygodniu, gdy cogodzinna kopia jest niedostępna\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbity, monitorowanie ryzyka zderzeń, bliskie przeloty, nowe odkrycia, bolidy, orbity komet i pozycje planetoid (Horizons)\n- Wikipedia i Wikimedia Commons: opisy i zdjęcia obiektów\n- Spaceflight News API: artykuły z wiadomościami\n- NASA (www.nasa.gov, science.nasa.gov): pełna treść artykułów NASA\n- NASA Eyes on Asteroids i Eyes on the Solar System: strony internetowe NASA wyświetlane w aplikacji\n\nArtykuły z innych serwisów informacyjnych otwierają się w Safari wewnątrz aplikacji, które wczytuje stronę wydawcy.\n\nDo serwerów każdego dostawcy ma zastosowanie jego własna polityka prywatności."
+    "Aby pokazywać aktualne dane, aplikacja pobiera publiczne informacje z poniższych usług. Zapytania zawierają tylko to, co jest potrzebne do wyszukania danych (na przykład oznaczenie planetoidy, zakres dat lub nazwę gwiazdy) oraz, jak każde zapytanie w internecie, adres IP Twojego urządzenia:\n\n- Strona NEO Tracker (max-1902.github.io, hostowana przez GitHub): cogodzinna kopia danych NASA o bliskich przelotach\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbity, monitorowanie ryzyka zderzeń, bliskie przeloty, nowe odkrycia, bolidy, orbity komet i pozycje planetoid (Horizons)\n- Wikipedia i Wikimedia Commons: opisy i zdjęcia obiektów\n- Spaceflight News API: artykuły z wiadomościami\n- NASA (www.nasa.gov, science.nasa.gov): pełna treść artykułów NASA\n- NASA Eyes on Asteroids i Eyes on the Solar System: strony internetowe NASA wyświetlane w aplikacji\n\nArtykuły z innych serwisów informacyjnych otwierają się w Safari wewnątrz aplikacji, które wczytuje stronę wydawcy.\n\nDo serwerów każdego dostawcy ma zastosowanie jego własna polityka prywatności."
    ],
    [
     "Hosting w GitHub",
@@ -531,7 +531,7 @@
    ],
    [
     "Skąd pochodzą dane?",
-    "Z publicznych usług: NASA NeoWs i APOD, interfejsów NASA/JPL Solar System Dynamics, Wikipedii i Spaceflight News API. Dane o bliskich przelotach pochodzą z cogodzinnej kopii NASA NeoWs na tej stronie, dzięki czemu aplikacja rzadziej odpytuje NASA. Wszyscy dostawcy danych są wymienieni w <a href=\"{privacy}\">polityce prywatności</a>."
+    "Z publicznych usług: NASA NeoWs i APOD, interfejsów NASA/JPL Solar System Dynamics, Wikipedii i Spaceflight News API. Dane o bliskich przelotach pochodzą z cogodzinnej kopii NASA NeoWs na tej stronie; aplikacja nie łączy się z NeoWs bezpośrednio. Wszyscy dostawcy danych są wymienieni w <a href=\"{privacy}\">polityce prywatności</a>."
    ],
    [
     "Dlaczego widzę komunikat, że nie udało się wczytać danych?",
@@ -664,7 +664,7 @@
  },
  "fr": {
   "name": "Français",
-  "updated": "Dernière mise à jour : 27 novembre 2026",
+  "updated": "Dernière mise à jour : 28 novembre 2026",
   "nav_privacy": "Confidentialité",
   "nav_support": "Assistance",
   "language": "Langue",
@@ -681,7 +681,7 @@
    ],
    [
     "Fournisseurs de données",
-    "Pour afficher des données en direct, l'app télécharge des informations publiques depuis les services suivants. Les requêtes ne contiennent que le nécessaire pour trouver les données (par exemple la désignation d'un astéroïde, une période ou le nom d'une étoile) et, comme toute requête sur Internet, l'adresse IP de votre appareil :\n\n- Site de NEO Tracker (max-1902.github.io, hébergé par GitHub) : une copie horaire des données de passages rapprochés de la NASA\n- NASA NeoWs (api.nasa.gov) : passages rapprochés de la semaine, lorsque la copie horaire n'est pas disponible\n- NASA Science (science.nasa.gov) : Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov) : orbites, surveillance des risques d'impact, passages rapprochés, nouvelles découvertes, bolides, orbites de comètes et positions d'astéroïdes (Horizons)\n- Wikipédia et Wikimedia Commons : résumés et images des objets\n- Spaceflight News API : articles d'actualité\n- NASA (www.nasa.gov, science.nasa.gov) : texte intégral des articles de la NASA\n- NASA Eyes on Asteroids et Eyes on the Solar System : pages web de la NASA affichées dans l'app\n\nLes articles d'autres sites d'actualité s'ouvrent dans Safari, au sein de l'app, qui charge la page de l'éditeur.\n\nLa politique de confidentialité de chaque fournisseur s'applique à ses serveurs."
+    "Pour afficher des données en direct, l'app télécharge des informations publiques depuis les services suivants. Les requêtes ne contiennent que le nécessaire pour trouver les données (par exemple la désignation d'un astéroïde, une période ou le nom d'une étoile) et, comme toute requête sur Internet, l'adresse IP de votre appareil :\n\n- Site de NEO Tracker (max-1902.github.io, hébergé par GitHub) : une copie horaire des données de passages rapprochés de la NASA\n- NASA Science (science.nasa.gov) : Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov) : orbites, surveillance des risques d'impact, passages rapprochés, nouvelles découvertes, bolides, orbites de comètes et positions d'astéroïdes (Horizons)\n- Wikipédia et Wikimedia Commons : résumés et images des objets\n- Spaceflight News API : articles d'actualité\n- NASA (www.nasa.gov, science.nasa.gov) : texte intégral des articles de la NASA\n- NASA Eyes on Asteroids et Eyes on the Solar System : pages web de la NASA affichées dans l'app\n\nLes articles d'autres sites d'actualité s'ouvrent dans Safari, au sein de l'app, qui charge la page de l'éditeur.\n\nLa politique de confidentialité de chaque fournisseur s'applique à ses serveurs."
    ],
    [
     "Hébergement par GitHub",
@@ -752,7 +752,7 @@
    ],
    [
     "D'où viennent les données ?",
-    "De services publics : NASA NeoWs et APOD, les API NASA/JPL Solar System Dynamics, Wikipédia et Spaceflight News API. Les données de passages rapprochés proviennent d'une copie horaire de NASA NeoWs sur ce site, pour que l'app interroge moins souvent la NASA. Chaque fournisseur de données est indiqué dans la <a href=\"{privacy}\">politique de confidentialité</a>."
+    "De services publics : NASA NeoWs et APOD, les API NASA/JPL Solar System Dynamics, Wikipédia et Spaceflight News API. Les données de passages rapprochés proviennent d'une copie horaire de NASA NeoWs sur ce site ; l'app n'interroge pas NeoWs elle-même. Chaque fournisseur de données est indiqué dans la <a href=\"{privacy}\">politique de confidentialité</a>."
    ],
    [
     "Pourquoi un flux indique-t-il qu'il n'a pas pu se charger ?",
@@ -885,7 +885,7 @@
  },
  "es": {
   "name": "Español",
-  "updated": "Última actualización: 27 de noviembre de 2026",
+  "updated": "Última actualización: 28 de noviembre de 2026",
   "nav_privacy": "Privacidad",
   "nav_support": "Ayuda",
   "language": "Idioma",
@@ -902,7 +902,7 @@
    ],
    [
     "Proveedores de datos",
-    "Para mostrar datos en directo, la app descarga información pública de estos servicios. Las solicitudes contienen solo lo necesario para consultar los datos (por ejemplo, la designación de un asteroide, un intervalo de fechas o el nombre de una estrella) y, como cualquier solicitud en internet, la dirección IP de tu dispositivo:\n\n- Sitio web de NEO Tracker (max-1902.github.io, alojado por GitHub): una copia cada hora de los datos de aproximaciones de la NASA\n- NASA NeoWs (api.nasa.gov): aproximaciones de la semana, cuando la copia horaria no está disponible\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): órbitas, vigilancia del riesgo de impacto, aproximaciones, nuevos descubrimientos, bólidos, órbitas de cometas y posiciones de asteroides (Horizons)\n- Wikipedia y Wikimedia Commons: resúmenes e imágenes de objetos\n- Spaceflight News API: artículos de noticias\n- NASA (www.nasa.gov, science.nasa.gov): texto completo de los artículos de la NASA\n- NASA Eyes on Asteroids y Eyes on the Solar System: páginas web de la NASA mostradas en la app\n\nLos artículos de otros sitios de noticias se abren en Safari dentro de la app, que carga la página del propio editor.\n\nA los servidores de cada proveedor se aplica su propia política de privacidad."
+    "Para mostrar datos en directo, la app descarga información pública de estos servicios. Las solicitudes contienen solo lo necesario para consultar los datos (por ejemplo, la designación de un asteroide, un intervalo de fechas o el nombre de una estrella) y, como cualquier solicitud en internet, la dirección IP de tu dispositivo:\n\n- Sitio web de NEO Tracker (max-1902.github.io, alojado por GitHub): una copia cada hora de los datos de aproximaciones de la NASA\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): órbitas, vigilancia del riesgo de impacto, aproximaciones, nuevos descubrimientos, bólidos, órbitas de cometas y posiciones de asteroides (Horizons)\n- Wikipedia y Wikimedia Commons: resúmenes e imágenes de objetos\n- Spaceflight News API: artículos de noticias\n- NASA (www.nasa.gov, science.nasa.gov): texto completo de los artículos de la NASA\n- NASA Eyes on Asteroids y Eyes on the Solar System: páginas web de la NASA mostradas en la app\n\nLos artículos de otros sitios de noticias se abren en Safari dentro de la app, que carga la página del propio editor.\n\nA los servidores de cada proveedor se aplica su propia política de privacidad."
    ],
    [
     "Alojamiento en GitHub",
@@ -973,7 +973,7 @@
    ],
    [
     "¿De dónde vienen los datos?",
-    "De servicios públicos: NASA NeoWs y APOD, las API NASA/JPL Solar System Dynamics, Wikipedia y Spaceflight News API. Los datos de aproximaciones vienen de una copia horaria de NASA NeoWs en este sitio web, para que la app consulte menos a la NASA. Cada proveedor de datos aparece en la <a href=\"{privacy}\">política de privacidad</a>."
+    "De servicios públicos: NASA NeoWs y APOD, las API NASA/JPL Solar System Dynamics, Wikipedia y Spaceflight News API. Los datos de aproximaciones vienen de una copia horaria de NASA NeoWs en este sitio web; la app no consulta NeoWs directamente. Cada proveedor de datos aparece en la <a href=\"{privacy}\">política de privacidad</a>."
    ],
    [
     "¿Por qué una sección dice que no se pudo cargar?",
@@ -1106,7 +1106,7 @@
  },
  "it": {
   "name": "Italiano",
-  "updated": "Ultimo aggiornamento: 27 novembre 2026",
+  "updated": "Ultimo aggiornamento: 28 novembre 2026",
   "nav_privacy": "Privacy",
   "nav_support": "Assistenza",
   "language": "Lingua",
@@ -1123,7 +1123,7 @@
    ],
    [
     "Fornitori di dati",
-    "Per mostrare dati in tempo reale, l'app scarica informazioni pubbliche da questi servizi. Le richieste contengono solo quanto serve per trovare i dati (ad esempio la designazione di un asteroide, un intervallo di date o il nome di una stella) e, come ogni richiesta su internet, l'indirizzo IP del tuo dispositivo:\n\n- Sito web di NEO Tracker (max-1902.github.io, ospitato da GitHub): una copia oraria dei dati della NASA sui passaggi ravvicinati\n- NASA NeoWs (api.nasa.gov): passaggi ravvicinati della settimana, quando la copia oraria non è disponibile\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbite, monitoraggio del rischio di impatto, passaggi ravvicinati, nuove scoperte, bolidi, orbite delle comete e posizioni degli asteroidi (Horizons)\n- Wikipedia e Wikimedia Commons: descrizioni e immagini degli oggetti\n- Spaceflight News API: articoli di notizie\n- NASA (www.nasa.gov, science.nasa.gov): testo completo degli articoli della NASA\n- NASA Eyes on Asteroids ed Eyes on the Solar System: pagine web della NASA mostrate nell'app\n\nGli articoli di altri siti di notizie si aprono in Safari all'interno dell'app, che carica la pagina dell'editore.\n\nAi server di ciascun fornitore si applica la sua informativa sulla privacy."
+    "Per mostrare dati in tempo reale, l'app scarica informazioni pubbliche da questi servizi. Le richieste contengono solo quanto serve per trovare i dati (ad esempio la designazione di un asteroide, un intervallo di date o il nome di una stella) e, come ogni richiesta su internet, l'indirizzo IP del tuo dispositivo:\n\n- Sito web di NEO Tracker (max-1902.github.io, ospitato da GitHub): una copia oraria dei dati della NASA sui passaggi ravvicinati\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbite, monitoraggio del rischio di impatto, passaggi ravvicinati, nuove scoperte, bolidi, orbite delle comete e posizioni degli asteroidi (Horizons)\n- Wikipedia e Wikimedia Commons: descrizioni e immagini degli oggetti\n- Spaceflight News API: articoli di notizie\n- NASA (www.nasa.gov, science.nasa.gov): testo completo degli articoli della NASA\n- NASA Eyes on Asteroids ed Eyes on the Solar System: pagine web della NASA mostrate nell'app\n\nGli articoli di altri siti di notizie si aprono in Safari all'interno dell'app, che carica la pagina dell'editore.\n\nAi server di ciascun fornitore si applica la sua informativa sulla privacy."
    ],
    [
     "Hosting su GitHub",
@@ -1194,7 +1194,7 @@
    ],
    [
     "Da dove vengono i dati?",
-    "Da servizi pubblici: NASA NeoWs e APOD, le API NASA/JPL Solar System Dynamics, Wikipedia e Spaceflight News API. I dati sui passaggi ravvicinati provengono da una copia oraria di NASA NeoWs su questo sito, così l'app interroga la NASA meno spesso. Ogni fornitore di dati è elencato nell'<a href=\"{privacy}\">informativa sulla privacy</a>."
+    "Da servizi pubblici: NASA NeoWs e APOD, le API NASA/JPL Solar System Dynamics, Wikipedia e Spaceflight News API. I dati sui passaggi ravvicinati provengono da una copia oraria di NASA NeoWs su questo sito; l'app non interroga NeoWs direttamente. Ogni fornitore di dati è elencato nell'<a href=\"{privacy}\">informativa sulla privacy</a>."
    ],
    [
     "Perché una sezione dice che non è stato possibile caricare i dati?",
