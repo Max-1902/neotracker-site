@@ -85,7 +85,7 @@
   "faq": [
    [
     "Is any of this an official warning?",
-    "No. The risk score is a simplified, educational indicator, not an official hazard rating. For real impact assessments, rely on NASA's CNEOS and ESA's NEO Coordination Centre."
+    "No. A close approach is a flyby: the asteroid passes Earth and keeps going. The app shows NASA's facts and, where it applies, the official impact rating from NASA's Sentry system. For real impact assessments, rely on NASA's CNEOS and ESA's NEO Coordination Centre."
    ],
    [
     "Where does the data come from?",
@@ -150,8 +150,8 @@
    [
     "Close approaches",
     "Every flyby, sized up",
-    "This week's close approaches and the next 60 days: distance, speed, size and brightness for each object, plus a simple risk score whose formula the app explains step by step.",
-    "List of this week's close approaches with distance, speed, diameter and risk score"
+    "This week's close approaches and the next 60 days: distance, speed, size and brightness for each object, NASA's PHA category, and the official impact rating from JPL's Sentry system where it applies.",
+    "List of this week's close approaches with distance, speed and diameter"
    ],
    [
     "Science Lab",
@@ -306,7 +306,7 @@
   "faq": [
    [
     "Ist das eine offizielle Warnung?",
-    "Nein. Der Risikowert ist ein vereinfachter Lernwert, keine offizielle Gefahreneinstufung. Für echte Einschlagsbewertungen verlass dich auf CNEOS der NASA und das NEO Coordination Centre der ESA."
+    "Nein. Ein Nahvorbeiflug ist ein Vorbeiflug: Der Asteroid zieht an der Erde vorbei und fliegt weiter. Die App zeigt die Fakten der NASA und, wo es zutrifft, die offizielle Einschlagsbewertung des Sentry-Systems der NASA. Für echte Einschlagsbewertungen verlass dich auf CNEOS der NASA und das NEO Coordination Centre der ESA."
    ],
    [
     "Woher kommen die Daten?",
@@ -371,8 +371,8 @@
    [
     "Annäherungen",
     "Jeder Vorbeiflug, genau vermessen",
-    "Die Annäherungen dieser Woche und der nächsten 60 Tage: Abstand, Tempo, Größe und Helligkeit jedes Objekts, dazu ein einfacher Risikowert, dessen Formel die App Schritt für Schritt erklärt.",
-    "Liste der Annäherungen dieser Woche mit Abstand, Tempo, Durchmesser und Risikowert"
+    "Die Nahvorbeiflüge dieser Woche und der nächsten 60 Tage: Abstand, Geschwindigkeit, Größe und Helligkeit jedes Objekts, die PHA-Kategorie der NASA und, wo es zutrifft, die offizielle Einschlagsbewertung des Sentry-Systems des JPL.",
+    "Liste der Nahvorbeiflüge dieser Woche mit Abstand, Geschwindigkeit und Durchmesser"
    ],
    [
     "Wissenschaftslabor",
@@ -527,7 +527,7 @@
   "faq": [
    [
     "Czy to oficjalne ostrzeżenie?",
-    "Nie. Wskaźnik ryzyka to uproszczony wskaźnik edukacyjny, a nie oficjalna ocena zagrożenia. W sprawie rzeczywistych ocen ryzyka zderzeń polegaj na CNEOS NASA i Centrum Koordynacji NEO ESA."
+    "Nie. Bliskie zbliżenie to przelot: planetoida mija Ziemię i leci dalej. Aplikacja pokazuje dane NASA oraz, jeśli dotyczy, oficjalną ocenę ryzyka zderzenia z systemu Sentry NASA. W sprawie rzeczywistych ocen ryzyka zderzeń polegaj na CNEOS NASA i Centrum Koordynacji NEO ESA."
    ],
    [
     "Skąd pochodzą dane?",
@@ -592,8 +592,8 @@
    [
     "Bliskie przeloty",
     "Każdy przelot w liczbach",
-    "Bliskie przeloty w tym tygodniu i w ciągu 60 dni: odległość, prędkość, rozmiar i jasność każdego obiektu, a do tego prosty wskaźnik ryzyka, którego wzór aplikacja wyjaśnia krok po kroku.",
-    "Lista bliskich przelotów w tym tygodniu z odległością, prędkością, średnicą i wskaźnikiem ryzyka"
+    "Bliskie przeloty z tego tygodnia i kolejnych 60 dni: odległość, prędkość, rozmiar i jasność każdego obiektu, kategoria PHA NASA oraz, jeśli dotyczy, oficjalna ocena ryzyka zderzenia z systemu Sentry JPL.",
+    "Lista bliskich przelotów z tego tygodnia z odległością, prędkością i średnicą"
    ],
    [
     "Laboratorium naukowe",
@@ -748,7 +748,7 @@
   "faq": [
    [
     "S'agit-il d'une alerte officielle ?",
-    "Non. Le score de risque est un indicateur éducatif simplifié, pas une évaluation officielle du danger. Pour les vraies évaluations d'impact, fiez-vous au CNEOS de la NASA et au NEO Coordination Centre de l'ESA."
+    "Non. Une approche rapprochée est un survol : l'astéroïde passe près de la Terre et poursuit sa route. L'application affiche les données de la NASA et, le cas échéant, l'évaluation officielle du risque d'impact du système Sentry de la NASA. Pour les vraies évaluations d'impact, fiez-vous au CNEOS de la NASA et au NEO Coordination Centre de l'ESA."
    ],
    [
     "D'où viennent les données ?",
@@ -813,8 +813,8 @@
    [
     "Passages rapprochés",
     "Chaque passage, en détail",
-    "Les passages rapprochés de la semaine et des 60 prochains jours : distance, vitesse, taille et luminosité de chaque objet, avec un indice de risque simple dont l'app explique la formule pas à pas.",
-    "Liste des passages rapprochés de la semaine avec distance, vitesse, diamètre et indice de risque"
+    "Les approches rapprochées de la semaine et des 60 prochains jours : distance, vitesse, taille et luminosité de chaque objet, la catégorie PHA de la NASA et, le cas échéant, l'évaluation officielle du risque d'impact du système Sentry du JPL.",
+    "Liste des approches rapprochées de la semaine avec distance, vitesse et diamètre"
    ],
    [
     "Labo scientifique",
@@ -969,7 +969,7 @@
   "faq": [
    [
     "¿Es esto un aviso oficial?",
-    "No. La puntuación de riesgo es un indicador educativo simplificado, no una valoración oficial del peligro. Para evaluaciones reales de impacto, confía en el CNEOS de la NASA y el NEO Coordination Centre de la ESA."
+    "No. Una aproximación cercana es un sobrevuelo: el asteroide pasa junto a la Tierra y sigue su camino. La app muestra los datos de la NASA y, cuando corresponde, la valoración oficial del riesgo de impacto del sistema Sentry de la NASA. Para evaluaciones reales de impacto, confía en el CNEOS de la NASA y el NEO Coordination Centre de la ESA."
    ],
    [
     "¿De dónde vienen los datos?",
@@ -1034,8 +1034,8 @@
    [
     "Aproximaciones",
     "Cada paso, al detalle",
-    "Las aproximaciones de esta semana y de los próximos 60 días: distancia, velocidad, tamaño y brillo de cada objeto, y un índice de riesgo sencillo cuya fórmula la app explica paso a paso.",
-    "Lista de aproximaciones de esta semana con distancia, velocidad, diámetro e índice de riesgo"
+    "Las aproximaciones cercanas de esta semana y de los próximos 60 días: distancia, velocidad, tamaño y brillo de cada objeto, la categoría PHA de la NASA y, cuando corresponde, la valoración oficial del riesgo de impacto del sistema Sentry del JPL.",
+    "Lista de las aproximaciones cercanas de esta semana con distancia, velocidad y diámetro"
    ],
    [
     "Laboratorio científico",
@@ -1190,7 +1190,7 @@
   "faq": [
    [
     "È un allarme ufficiale?",
-    "No. Il punteggio di rischio è un indicatore educativo semplificato, non una valutazione ufficiale del pericolo. Per valutazioni reali degli impatti, affidati al CNEOS della NASA e al NEO Coordination Centre dell'ESA."
+    "No. Un passaggio ravvicinato è un sorvolo: l'asteroide passa vicino alla Terra e prosegue. L'app mostra i dati della NASA e, quando previsto, la valutazione ufficiale del rischio di impatto del sistema Sentry della NASA. Per valutazioni reali degli impatti, affidati al CNEOS della NASA e al NEO Coordination Centre dell'ESA."
    ],
    [
     "Da dove vengono i dati?",
@@ -1255,8 +1255,8 @@
    [
     "Passaggi ravvicinati",
     "Ogni passaggio, nel dettaglio",
-    "I passaggi ravvicinati di questa settimana e dei prossimi 60 giorni: distanza, velocità, dimensioni e luminosità di ogni oggetto, più un semplice indice di rischio di cui l'app spiega la formula passo dopo passo.",
-    "Elenco dei passaggi ravvicinati della settimana con distanza, velocità, diametro e indice di rischio"
+    "I passaggi ravvicinati di questa settimana e dei prossimi 60 giorni: distanza, velocità, dimensioni e luminosità di ogni oggetto, la categoria PHA della NASA e, quando previsto, la valutazione ufficiale del rischio di impatto del sistema Sentry del JPL.",
+    "Elenco dei passaggi ravvicinati di questa settimana con distanza, velocità e diametro"
    ],
    [
     "Laboratorio scientifico",
