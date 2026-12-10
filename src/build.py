@@ -11,6 +11,7 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = json.load(open(os.path.join(ROOT, "src", "content.json"), encoding="utf-8"))
+APP_STORE = "https://apps.apple.com/app/id6843668552"
 ISSUES = "https://github.com/Max-1902/neotracker-site/issues"
 LANGS = list(CONTENT)  # English first
 PAGES = ["index.html", "privacy.html", "support.html"]
@@ -97,6 +98,8 @@ ICONS = {
     "free": '<rect x="3.5" y="8.5" width="17" height="4" rx="1"/><path d="M5 12.5v8h14v-8M12 8.5v12M12 8.5c-1.5-3.5-5.5-4-5.5-1.5 0 1.6 2.6 1.5 5.5 1.5zM12 8.5c1.5-3.5 5.5-4 5.5-1.5 0 1.6-2.6 1.5-5.5 1.5z"/>',
 }
 SHOTS = [["neo-sky.webp", "neo-jupiter.webp"], ["neo-list.webp"], ["neo-orbit.webp", "neo-impact.webp"], ["neo-explore.webp"], ["neo-news.webp"]]
+THEME_ICONS = ('<svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
+               '<svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>')
 FEATURE_IDS = ["sky", "approaches", "lab", "tonight", "news"]
 LOGO = ('<svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5.2" fill="currentColor"/>'
         '<ellipse cx="16" cy="16" rx="14" ry="6.2" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".55"/>'
@@ -117,8 +120,10 @@ def page(lang, name, title, description, main, head_band=""):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAFAF9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0C0E" media="(prefers-color-scheme: dark)">
+<script>try {{ var th = localStorage.getItem("theme"); if (th) document.documentElement.dataset.theme = th; }} catch (e) {{}}</script>
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(description)}">
 <meta property="og:title" content="{html.escape(title)}">
@@ -126,7 +131,7 @@ def page(lang, name, title, description, main, head_band=""):
 <meta property="og:image" content="https://max-1902.github.io/neotracker-site/icon.png">
 <link rel="icon" href="{up}icon.png">
 <link rel="apple-touch-icon" href="{up}icon.png">
-<link rel="preload" href="{up}fonts/eb-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{up}fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}style.css?v={CSS_V}">
 {alternates}
 <link rel="alternate" hreflang="x-default" href="{href(lang, 'en', name)}">
@@ -134,7 +139,6 @@ def page(lang, name, title, description, main, head_band=""):
 </head>
 <body class="{'home' if on_home else 'doc'}">
 <a class="skip" href="#main">{html.escape(t.get("skip", "Skip to content"))}</a>
-<div class="night">
 <header class="top">
   <a class="brand" href="{home_href}">{LOGO}<span>NEO Tracker</span></a>
   <nav aria-label="NEO Tracker">
@@ -143,8 +147,10 @@ def page(lang, name, title, description, main, head_band=""):
     <a href="{href(lang, lang, 'privacy.html')}"{current('privacy.html')}>{t["nav_privacy"]}</a>
     <a href="{href(lang, lang, 'support.html')}"{current('support.html')}>{t["nav_support"]}</a>
     {language_menu(lang, name)}
+    <button class="theme-toggle" type="button" aria-label="{html.escape(t["theme"])}" title="{html.escape(t["theme"])}">{THEME_ICONS}</button>
   </nav>
 </header>
+<div class="night">
 {head_band}
 </div>
 <main id="main">
@@ -178,7 +184,7 @@ def home_band(lang):
     <h1>{t["hero_title"]}</h1>
     <p class="lead">{html.escape(t["home_lead"])}</p>
     <div class="cta">
-      <span class="store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.8 1.3 10.3.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.2zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.5-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.4z" fill="currentColor"/></svg><span><small>{html.escape(t["free_iphone"])}</small>{html.escape(t["soon"])}</span></span>
+      <a class="store" href="{APP_STORE}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.8 1.3 10.3.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.2zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.5-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.4z" fill="currentColor"/></svg><span><small>{html.escape(t["free_iphone"])}</small>{html.escape(t["soon"])}</span></a>
       <a class="ghost" href="#week">{html.escape(t["hero_cta"])} <span aria-hidden="true">↓</span></a>
     </div>
     <p class="hero-live" data-live hidden></p>

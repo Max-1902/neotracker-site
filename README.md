@@ -21,12 +21,13 @@ To add a language, add its block to `src/content.json` (same keys as English) an
 
 ## Design
 
-- `style.css`: every page is the same night sky: black with a static star field (`stars-*.svg`, made by `python3 src/stars.py`)
-- `site.js`: the starfield, scroll reveals and the homepage's live "This week's flybys" chart and table,
-  drawn from `data/v1/week.json` on this same site (no other requests)
-- `fonts/`: two typefaces only, EB Garamond (text, headings, figures) and Cinzel (small capital labels), self-hosted (SIL Open Font License, licences included)
+- Same look as maximilianwojciechowski.com: Inter, a dot-grid background, rounded cards, pill buttons and a green accent
+- `style.css`: light and dark themes; the page follows the device, and the toggle in the top bar is remembered (like the language)
+- `site.js`: the theme toggle, scroll reveals and the homepage's live "This week's flybys" chart and table,
+  drawn from `data/v1/week.json` on this same site (no other requests). The chart is a dark card in both themes
+- `fonts/`: Inter only, self-hosted (SIL Open Font License, licence included)
 - `images/`: app screenshots used on the homepage
-- The App Store button text is the `soon` key in `src/content.json`; when the app is live, turn it into a link in `home_band()` in `src/build.py`
+- The App Store button links to `APP_STORE` in `src/build.py`; its text is the `soon` key in `src/content.json`
 
 ## App data (hourly)
 

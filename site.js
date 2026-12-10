@@ -23,6 +23,18 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary").focus(); } });
   }
 
+  /* ---------- Light / dark toggle (remembered like the language) ---------- */
+  var toggle = document.querySelector(".theme-toggle");
+  if (toggle) {
+    toggle.addEventListener("click", function () {
+      var current = doc.dataset.theme ||
+        (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      var next = current === "light" ? "dark" : "light";
+      doc.dataset.theme = next;
+      try { localStorage.setItem("theme", next); } catch (e) {}
+    });
+  }
+
   /* ---------- This week's flybys ---------- */
   var live = document.querySelector("[data-week]");
   var stringsEl = document.getElementById("week-strings");
