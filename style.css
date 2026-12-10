@@ -1,5 +1,5 @@
 /* NEO Tracker website
-   Same look as maximilianwojciechowski.com: Inter, a quiet dot grid, rounded cards, pill buttons, green accent,
+   Same look as maximilianwojciechowski.com: Inter, a plain background, rounded cards, pill buttons, green accent,
    light and dark themes (follows the device; the toggle choice is remembered like the language).
    Inter is self-hosted in fonts/ (SIL Open Font License), so no requests leave this site.
    The flyby chart stays a dark "night" card in both themes. */
@@ -13,32 +13,32 @@
 
 /* ---------- Tokens ---------- */
 :root, [data-theme="dark"] {
-  --bg: #0B0C0E; --surface: #131418; --text: #F4F4F5; --text-2: #A1A1AA; --text-3: #83838C;
-  --line: rgba(255,255,255,.09); --line-2: rgba(255,255,255,.18); --dot: rgba(255,255,255,.07);
-  --btn-bg: #F4F4F5; --btn-text: #0B0C0E; --accent: #4ADE80; --haz: #FBBF24;
-  --nav-bg: rgba(19,20,24,.78); --bezel: #1D1F25;
+  --bg: #0B0D12; --surface: #12151C; --text: #F3F4F6; --text-2: #A3A9B5; --text-3: #8A909C;
+  --line: #232833; --line-2: #343B48;
+  --btn-bg: #F3F4F6; --btn-text: #0B0D12; --accent: #34D399; --haz: #FBBF24;
+  --nav-bg: rgba(11,13,18,.85); --bezel: #1A2030;
   color-scheme: dark;
 }
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
-    --bg: #FAFAF9; --surface: #FFFFFF; --text: #18181B; --text-2: #52525B; --text-3: #71717A;
-    --line: rgba(0,0,0,.09); --line-2: rgba(0,0,0,.2); --dot: rgba(0,0,0,.08);
-    --btn-bg: #18181B; --btn-text: #FAFAF9; --accent: #16A34A; --haz: #B45309;
-    --nav-bg: rgba(255,255,255,.8); --bezel: #18181B;
+    --bg: #FAFAFA; --surface: #FFFFFF; --text: #111827; --text-2: #4B5563; --text-3: #6B7280;
+    --line: #E5E7EB; --line-2: #D1D5DB;
+    --btn-bg: #0F172A; --btn-text: #FFFFFF; --accent: #047857; --haz: #B45309;
+    --nav-bg: rgba(250,250,250,.88); --bezel: #0F172A;
     color-scheme: light;
   }
 }
 [data-theme="light"] {
-  --bg: #FAFAF9; --surface: #FFFFFF; --text: #18181B; --text-2: #52525B; --text-3: #71717A;
-  --line: rgba(0,0,0,.09); --line-2: rgba(0,0,0,.2); --dot: rgba(0,0,0,.08);
-  --btn-bg: #18181B; --btn-text: #FAFAF9; --accent: #16A34A; --haz: #B45309;
-  --nav-bg: rgba(255,255,255,.8); --bezel: #18181B;
+  --bg: #FAFAFA; --surface: #FFFFFF; --text: #111827; --text-2: #4B5563; --text-3: #6B7280;
+  --line: #E5E7EB; --line-2: #D1D5DB;
+  --btn-bg: #0F172A; --btn-text: #FFFFFF; --accent: #047857; --haz: #B45309;
+  --nav-bg: rgba(250,250,250,.88); --bezel: #0F172A;
   color-scheme: light;
 }
 :root {
   /* The flyby chart: always a dark card */
-  --night: #0B0C0E; --night-text: #F4F4F5; --night-2nd: #A1A1AA; --night-line: rgba(255,255,255,.1);
-  --amber: #FBBF24; --chart-bg: #0B0C0E;
+  --night: #0B0D12; --night-text: #F4F4F5; --night-2nd: #A1A1AA; --night-line: rgba(255,255,255,.1);
+  --amber: #FBBF24; --chart-bg: #0F172A;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
@@ -49,7 +49,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: 
 body {
   margin: 0; color: var(--text); font: 400 16px/1.6 var(--sans); -webkit-font-smoothing: antialiased;
   font-feature-settings: "cv11", "ss01"; overflow-wrap: break-word; overflow-x: hidden;
-  background: radial-gradient(var(--dot) 1px, transparent 1.5px) 0 0 / 28px 28px fixed, var(--bg);
+  background: var(--bg);
 }
 img { display: block; max-width: 100%; height: auto; }
 a { color: var(--text); text-underline-offset: 3px; text-decoration-thickness: 1px; text-decoration-color: var(--line-2); }

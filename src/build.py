@@ -121,8 +121,8 @@ def page(lang, name, title, description, main, head_band=""):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#FAFAF9" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0B0C0E" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0D12" media="(prefers-color-scheme: dark)">
 <script>try {{ var th = localStorage.getItem("theme"); if (th) document.documentElement.dataset.theme = th; }} catch (e) {{}}</script>
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(description)}">

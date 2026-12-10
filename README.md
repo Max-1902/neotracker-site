@@ -21,7 +21,7 @@ To add a language, add its block to `src/content.json` (same keys as English) an
 
 ## Design
 
-- Same look as maximilianwojciechowski.com: Inter, a dot-grid background, rounded cards, pill buttons and a green accent
+- Same look as maximilianwojciechowski.com: Inter, a plain background, rounded cards, pill buttons and a green accent
 - `style.css`: light and dark themes; the page follows the device, and the toggle in the top bar is remembered (like the language)
 - `site.js`: the theme toggle, scroll reveals and the homepage's live "This week's flybys" chart and table,
   drawn from `data/v1/week.json` on this same site (no other requests). The chart is a dark card in both themes
