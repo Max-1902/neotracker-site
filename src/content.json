@@ -112,7 +112,7 @@
   "theme": "Switch light or dark",
   "free_iphone": "Free · iPhone",
   "hero_cta": "See this week's flybys",
-  "hero_alt": "NEO Tracker's sky view tracking an asteroid, with the list of this week's close approaches behind it",
+  "hero_alt": "NEO Tracker's sky view showing this week's asteroid paths, with the list of close approaches behind it",
   "week_kicker": "Live from NASA · refreshed hourly",
   "week_title": "This week's flybys",
   "week_lead": "Every asteroid NASA expects to pass Earth this week, placed by how close it comes. One lunar distance (LD) is the distance to the Moon, about 384,400 km.",
@@ -145,8 +145,8 @@
     "Sky view",
     "Point your phone at the sky",
     "Hold your iPhone up at night and NEO Tracker names what you're looking at: planets, bright stars, constellations and asteroids passing nearby. Positions are worked out on the phone from your location and the way it's pointing.",
-    "Sky view tracking asteroid 2018 VA2 over Chicago",
-    "Sky view with Jupiter selected, showing its distance"
+    "Sky view showing this week's closest asteroids as dated paths across the sky over Berlin",
+    "Sky view centred on the Sun in Ophiuchus, with constellation artwork and the Milky Way"
    ],
    [
     "Close approaches",
@@ -334,7 +334,7 @@
   "theme": "Hell oder dunkel",
   "free_iphone": "Kostenlos · iPhone",
   "hero_cta": "Die Vorbeiflüge dieser Woche",
-  "hero_alt": "Die Himmelsansicht von NEO Tracker verfolgt einen Asteroiden, dahinter die Liste der Annäherungen dieser Woche",
+  "hero_alt": "Die Himmelsansicht von NEO Tracker mit den Asteroidenbahnen dieser Woche, dahinter die Liste der Annäherungen",
   "week_kicker": "Live von der NASA · stündlich aktualisiert",
   "week_title": "Die Vorbeiflüge dieser Woche",
   "week_lead": "Jeder Asteroid, den die NASA diese Woche an der Erde erwartet, eingeordnet nach seinem Abstand. Eine Monddistanz (LD) ist die Entfernung zum Mond, etwa 384.400 km.",
@@ -367,8 +367,8 @@
     "Himmelsansicht",
     "Halte dein Handy in den Himmel",
     "Halte dein iPhone nachts nach oben und NEO Tracker sagt dir, was du siehst: Planeten, helle Sterne, Sternbilder und Asteroiden in der Nähe. Die Positionen berechnet das Handy selbst, aus deinem Standort und seiner Ausrichtung.",
-    "Himmelsansicht verfolgt den Asteroiden 2018 VA2 über Chicago",
-    "Himmelsansicht mit ausgewähltem Jupiter und seiner Entfernung"
+    "Himmelsansicht mit den Bahnen der nächsten Asteroiden dieser Woche über Berlin, mit Datum",
+    "Himmelsansicht auf die Sonne im Schlangenträger, mit Sternbildern und der Milchstraße"
    ],
    [
     "Annäherungen",
@@ -556,7 +556,7 @@
   "theme": "Jasny lub ciemny motyw",
   "free_iphone": "Za darmo · iPhone",
   "hero_cta": "Przeloty w tym tygodniu",
-  "hero_alt": "Widok nieba w NEO Tracker śledzący planetoidę, a za nim lista bliskich przelotów w tym tygodniu",
+  "hero_alt": "Widok nieba w NEO Tracker z trasami planetoid z tego tygodnia, a za nim lista bliskich przelotów",
   "week_kicker": "Na żywo z NASA · co godzinę",
   "week_title": "Przeloty w tym tygodniu",
   "week_lead": "Każda planetoida, która według NASA minie Ziemię w tym tygodniu, ułożona według odległości. Jedna odległość księżycowa (LD) to dystans do Księżyca, około 384 400 km.",
@@ -589,8 +589,8 @@
     "Widok nieba",
     "Skieruj telefon w niebo",
     "Unieś iPhone’a nocą, a NEO Tracker powie Ci, na co patrzysz: planety, jasne gwiazdy, gwiazdozbiory i przelatujące w pobliżu planetoidy. Pozycje liczy sam telefon na podstawie Twojej lokalizacji i kierunku, w którym jest skierowany.",
-    "Widok nieba śledzący planetoidę 2018 VA2 nad Chicago",
-    "Widok nieba z zaznaczonym Jowiszem i jego odległością"
+    "Widok nieba z trasami najbliższych planetoid tego tygodnia nad Berlinem, z datami",
+    "Widok nieba skierowany na Słońce w Wężowniku, z rysunkami gwiazdozbiorów i Drogą Mleczną"
    ],
    [
     "Bliskie przeloty",
@@ -778,7 +778,7 @@
   "theme": "Mode clair ou sombre",
   "free_iphone": "Gratuit · iPhone",
   "hero_cta": "Les passages de la semaine",
-  "hero_alt": "La vue du ciel de NEO Tracker suit un astéroïde, avec derrière la liste des passages rapprochés de la semaine",
+  "hero_alt": "La vue du ciel de NEO Tracker avec les trajectoires des astéroïdes de la semaine, et derrière la liste des passages rapprochés",
   "week_kicker": "En direct de la NASA · mis à jour toutes les heures",
   "week_title": "Les passages de la semaine",
   "week_lead": "Chaque astéroïde que la NASA attend près de la Terre cette semaine, placé selon sa distance. Une distance lunaire (LD) correspond à la distance de la Lune, environ 384 400 km.",
@@ -811,8 +811,8 @@
     "Vue du ciel",
     "Pointez votre téléphone vers le ciel",
     "Levez votre iPhone la nuit et NEO Tracker vous dit ce que vous regardez : planètes, étoiles brillantes, constellations et astéroïdes qui passent à proximité. Les positions sont calculées sur le téléphone à partir de votre position et de son orientation.",
-    "Vue du ciel suivant l'astéroïde 2018 VA2 au-dessus de Chicago",
-    "Vue du ciel avec Jupiter sélectionnée et sa distance"
+    "Vue du ciel montrant les trajectoires datées des astéroïdes les plus proches de la semaine au-dessus de Berlin",
+    "Vue du ciel centrée sur le Soleil dans Ophiuchus, avec les figures des constellations et la Voie lactée"
    ],
    [
     "Passages rapprochés",
@@ -1000,7 +1000,7 @@
   "theme": "Modo claro u oscuro",
   "free_iphone": "Gratis · iPhone",
   "hero_cta": "Los pasos de esta semana",
-  "hero_alt": "La vista del cielo de NEO Tracker siguiendo un asteroide, con la lista de aproximaciones de esta semana detrás",
+  "hero_alt": "La vista del cielo de NEO Tracker con las trayectorias de los asteroides de esta semana, con la lista de aproximaciones detrás",
   "week_kicker": "En directo de la NASA · cada hora",
   "week_title": "Los pasos de esta semana",
   "week_lead": "Cada asteroide que la NASA espera cerca de la Tierra esta semana, situado según lo cerca que pasa. Una distancia lunar (LD) es la distancia a la Luna, unos 384 400 km.",
@@ -1033,8 +1033,8 @@
     "Vista del cielo",
     "Apunta el móvil al cielo",
     "Levanta tu iPhone de noche y NEO Tracker te dice qué estás mirando: planetas, estrellas brillantes, constelaciones y asteroides que pasan cerca. Las posiciones se calculan en el propio teléfono a partir de tu ubicación y de hacia dónde apunta.",
-    "Vista del cielo siguiendo el asteroide 2018 VA2 sobre Chicago",
-    "Vista del cielo con Júpiter seleccionado y su distancia"
+    "Vista del cielo con las trayectorias fechadas de los asteroides más cercanos de esta semana sobre Berlín",
+    "Vista del cielo centrada en el Sol en Ofiuco, con las figuras de las constelaciones y la Vía Láctea"
    ],
    [
     "Aproximaciones",
@@ -1222,7 +1222,7 @@
   "theme": "Tema chiaro o scuro",
   "free_iphone": "Gratis · iPhone",
   "hero_cta": "I passaggi di questa settimana",
-  "hero_alt": "La vista del cielo di NEO Tracker che segue un asteroide, con dietro l'elenco dei passaggi ravvicinati della settimana",
+  "hero_alt": "La vista del cielo di NEO Tracker con le traiettorie degli asteroidi della settimana, con dietro l'elenco dei passaggi ravvicinati",
   "week_kicker": "In diretta dalla NASA · ogni ora",
   "week_title": "I passaggi di questa settimana",
   "week_lead": "Ogni asteroide che la NASA prevede vicino alla Terra questa settimana, disposto in base a quanto si avvicina. Una distanza lunare (LD) è la distanza dalla Luna, circa 384.400 km.",
@@ -1255,8 +1255,8 @@
     "Vista del cielo",
     "Punta il telefono verso il cielo",
     "Alza il tuo iPhone di notte e NEO Tracker ti dice cosa stai guardando: pianeti, stelle luminose, costellazioni e asteroidi che passano vicino. Le posizioni sono calcolate dal telefono stesso, in base alla tua posizione e a dove è puntato.",
-    "Vista del cielo che segue l'asteroide 2018 VA2 sopra Chicago",
-    "Vista del cielo con Giove selezionato e la sua distanza"
+    "Vista del cielo con le traiettorie datate degli asteroidi più vicini della settimana sopra Berlino",
+    "Vista del cielo centrata sul Sole nell'Ofiuco, con le figure delle costellazioni e la Via Lattea"
    ],
    [
     "Passaggi ravvicinati",
