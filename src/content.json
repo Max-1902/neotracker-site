@@ -81,7 +81,7 @@
    ]
   ],
   "no_tracking": "No accounts, no ads, no tracking.",
-  "app_languages": "The app is available in English and German.",
+  "app_languages": "The app is available in English, German, Spanish, French and Italian.",
   "support_title": "Support",
   "support_lead": "Help with the NEO Tracker iPhone app.",
   "support_contact": "Found a bug, have a question or an idea? <a href=\"{issues}\">Open an issue on GitHub</a>. Please include your iPhone model, iOS version and what you were doing when the problem happened. No GitHub account? Email <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
@@ -174,7 +174,7 @@
    [
     "Space news",
     "Stay in the loop",
-    "The latest spaceflight news with search and date filters. NASA's own articles open in full, right in the app.",
+    "The latest spaceflight news with search and date filters. NASA's own articles open in full, right in the app. In other languages, a Translate button translates them on your device (iOS 18 or later).",
     "Space news feed with date filters"
    ]
   ],
@@ -307,7 +307,7 @@
    ]
   ],
   "no_tracking": "Keine Konten, keine Werbung, kein Tracking.",
-  "app_languages": "Die App gibt es auf Englisch und Deutsch.",
+  "app_languages": "Die App gibt es auf Deutsch, Englisch, Spanisch, Französisch und Italienisch.",
   "support_title": "Support",
   "support_lead": "Hilfe zur iPhone-App NEO Tracker.",
   "support_contact": "Fehler gefunden, eine Frage oder eine Idee? <a href=\"{issues}\">Eröffne ein Issue auf GitHub</a>. Nenne bitte dein iPhone-Modell, die iOS-Version und was du gerade gemacht hast, als das Problem auftrat. Kein GitHub-Konto? Schreib an <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
@@ -400,7 +400,7 @@
    [
     "Raumfahrt-News",
     "Immer auf dem Laufenden",
-    "Die neuesten Raumfahrt-Nachrichten mit Suche und Datumsfilter. Artikel der NASA öffnen sich komplett, direkt in der App.",
+    "Die neuesten Raumfahrt-Nachrichten mit Suche und Datumsfilter. Artikel der NASA öffnen sich komplett, direkt in der App. Mit „Übersetzen“ werden sie auf deinem Gerät übersetzt (ab iOS 18).",
     "Raumfahrt-News mit Datumsfiltern"
    ]
   ],
@@ -533,7 +533,7 @@
    ]
   ],
   "no_tracking": "Bez kont, bez reklam, bez śledzenia.",
-  "app_languages": "Aplikacja jest dostępna po angielsku i niemiecku.",
+  "app_languages": "Aplikacja jest dostępna po angielsku, niemiecku, hiszpańsku, francusku i włosku.",
   "support_title": "Pomoc",
   "support_lead": "Pomoc dotycząca aplikacji NEO Tracker na iPhone'a.",
   "support_contact": "Błąd, pytanie albo pomysł? <a href=\"{issues}\">Zgłoś to na GitHubie</a>. Podaj model iPhone'a, wersję iOS i opisz, co się działo, gdy wystąpił problem. Nie masz konta GitHub? Napisz na <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
@@ -626,7 +626,7 @@
    [
     "Wiadomości kosmiczne",
     "Bądź na bieżąco",
-    "Najnowsze wiadomości o lotach kosmicznych z wyszukiwarką i filtrami dat. Artykuły NASA otwierają się w całości, prosto w aplikacji.",
+    "Najnowsze wiadomości o lotach kosmicznych z wyszukiwarką i filtrami dat. Artykuły NASA otwierają się w całości, prosto w aplikacji. Przycisk „Przetłumacz” tłumaczy je na urządzeniu (iOS 18 lub nowszy), gdy aplikacja działa w innym języku niż angielski.",
     "Wiadomości kosmiczne z filtrami dat"
    ]
   ],
@@ -759,7 +759,7 @@
    ]
   ],
   "no_tracking": "Pas de compte, pas de publicité, pas de pistage.",
-  "app_languages": "L'app est disponible en anglais et en allemand.",
+  "app_languages": "L'app est disponible en français, anglais, allemand, espagnol et italien.",
   "support_title": "Assistance",
   "support_lead": "Aide pour l'app iPhone NEO Tracker.",
   "support_contact": "Un bug, une question ou une idée ? <a href=\"{issues}\">Ouvrez un ticket sur GitHub</a>. Indiquez votre modèle d'iPhone, votre version d'iOS et ce que vous faisiez quand le problème est survenu. Pas de compte GitHub ? Écrivez à <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
@@ -852,7 +852,7 @@
    [
     "Actualités spatiales",
     "Restez informé",
-    "Les dernières nouvelles du spatial, avec recherche et filtres par date. Les articles de la NASA s'ouvrent en entier, directement dans l'app.",
+    "Les dernières nouvelles du spatial, avec recherche et filtres par date. Les articles de la NASA s'ouvrent en entier, directement dans l'app. Le bouton Traduire les traduit sur votre appareil (iOS 18 ou ultérieur).",
     "Fil d'actualités spatiales avec filtres par date"
    ]
   ],
@@ -985,7 +985,7 @@
    ]
   ],
   "no_tracking": "Sin cuentas, sin anuncios, sin seguimiento.",
-  "app_languages": "La app está disponible en inglés y alemán.",
+  "app_languages": "La app está disponible en español, inglés, alemán, francés e italiano.",
   "support_title": "Ayuda",
   "support_lead": "Ayuda con la app NEO Tracker para iPhone.",
   "support_contact": "¿Un error, una pregunta o una idea? <a href=\"{issues}\">Abre una incidencia en GitHub</a>. Indica tu modelo de iPhone, la versión de iOS y qué estabas haciendo cuando ocurrió el problema. ¿No tienes cuenta de GitHub? Escribe a <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
@@ -1078,7 +1078,7 @@
    [
     "Noticias espaciales",
     "Mantente al día",
-    "Las últimas noticias de vuelos espaciales, con búsqueda y filtros por fecha. Los artículos de la NASA se abren completos, dentro de la app.",
+    "Las últimas noticias de vuelos espaciales, con búsqueda y filtros por fecha. Los artículos de la NASA se abren completos, dentro de la app. El botón Traducir las traduce en tu dispositivo (iOS 18 o posterior).",
     "Noticias espaciales con filtros por fecha"
    ]
   ],
@@ -1211,7 +1211,7 @@
    ]
   ],
   "no_tracking": "Nessun account, nessuna pubblicità, nessun tracciamento.",
-  "app_languages": "L'app è disponibile in inglese e tedesco.",
+  "app_languages": "L'app è disponibile in italiano, inglese, tedesco, spagnolo e francese.",
   "support_title": "Assistenza",
   "support_lead": "Aiuto per l'app NEO Tracker per iPhone.",
   "support_contact": "Un bug, una domanda o un'idea? <a href=\"{issues}\">Apri una segnalazione su GitHub</a>. Indica il modello di iPhone, la versione di iOS e cosa stavi facendo quando si è verificato il problema. Non hai un account GitHub? Scrivi a <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
@@ -1304,7 +1304,7 @@
    [
     "Notizie spaziali",
     "Resta aggiornato",
-    "Le ultime notizie sui voli spaziali, con ricerca e filtri per data. Gli articoli della NASA si aprono per intero, direttamente nell'app.",
+    "Le ultime notizie sui voli spaziali, con ricerca e filtri per data. Gli articoli della NASA si aprono per intero, direttamente nell'app. Il pulsante Traduci le traduce sul tuo dispositivo (iOS 18 o successivo).",
     "Notizie spaziali con filtri per data"
    ]
   ],
