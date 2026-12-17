@@ -1,7 +1,7 @@
 {
  "en": {
   "name": "English",
-  "updated": "Last updated: December 6, 2026",
+  "updated": "Last updated: December 17, 2026",
   "nav_privacy": "Privacy",
   "nav_support": "Support",
   "language": "Language",
@@ -31,6 +31,10 @@
    [
     "Notifications",
     "If you allow notifications, alerts are scheduled locally on your device. No push service or server is involved."
+   ],
+   [
+    "Translation",
+    "Some content comes from English-language sources: news, NASA articles, the Astronomy Picture of the Day, and Wikipedia when it has no article in your language. If you tap Translate, the text is translated on your device with Apple's built-in translation (iOS 18 or later). The text is not sent to the developer or to the provider of the content. If the language files aren't on your device yet, iOS asks you to download them from Apple first; Apple's privacy policy applies to this download."
    ],
    [
     "Your Rights in the EU and UK",
@@ -223,7 +227,7 @@
  },
  "de": {
   "name": "Deutsch",
-  "updated": "Zuletzt aktualisiert: 6. Dezember 2026",
+  "updated": "Zuletzt aktualisiert: 17. Dezember 2026",
   "nav_privacy": "Datenschutz",
   "nav_support": "Support",
   "language": "Sprache",
@@ -253,6 +257,10 @@
    [
     "Mitteilungen",
     "Wenn du Mitteilungen erlaubst, werden Hinweise lokal auf deinem Gerät geplant. Es sind weder ein Push-Dienst noch ein Server beteiligt."
+   ],
+   [
+    "Übersetzung",
+    "Manche Inhalte stammen aus englischsprachigen Quellen: Nachrichten, Artikel der NASA, das Astronomiebild des Tages und Wikipedia, wenn es keinen Artikel in deiner Sprache gibt. Wenn du auf „Übersetzen“ tippst, wird der Text auf deinem Gerät mit der in iOS eingebauten Übersetzung von Apple übersetzt (ab iOS 18). Der Text wird weder an den Entwickler noch an den Anbieter des Inhalts gesendet. Sind die Sprachdateien noch nicht auf deinem Gerät, fragt iOS zuerst, ob sie von Apple geladen werden sollen; für diesen Download gilt die Datenschutzrichtlinie von Apple."
    ],
    [
     "Deine Rechte in der EU und im Vereinigten Königreich",
@@ -445,7 +453,7 @@
  },
  "pl": {
   "name": "Polski",
-  "updated": "Ostatnia aktualizacja: 6 grudnia 2026",
+  "updated": "Ostatnia aktualizacja: 17 grudnia 2026",
   "nav_privacy": "Prywatność",
   "nav_support": "Pomoc",
   "language": "Język",
@@ -475,6 +483,10 @@
    [
     "Powiadomienia",
     "Jeśli zezwolisz na powiadomienia, są one planowane lokalnie na Twoim urządzeniu. Nie jest używana żadna usługa push ani serwer."
+   ],
+   [
+    "Tłumaczenie",
+    "Część treści pochodzi ze źródeł anglojęzycznych: wiadomości, artykuły NASA, astronomiczne zdjęcie dnia oraz Wikipedia, gdy nie ma artykułu w Twoim języku. Jeśli dotkniesz „Przetłumacz”, tekst zostanie przetłumaczony na Twoim urządzeniu za pomocą wbudowanego tłumaczenia Apple (iOS 18 lub nowszy). Tekst nie jest wysyłany do dewelopera ani do dostawcy treści. Jeśli plików językowych nie ma jeszcze na urządzeniu, iOS najpierw zapyta, czy pobrać je od Apple; do tego pobierania ma zastosowanie polityka prywatności Apple."
    ],
    [
     "Twoje prawa w UE i Wielkiej Brytanii",
@@ -667,7 +679,7 @@
  },
  "fr": {
   "name": "Français",
-  "updated": "Dernière mise à jour : 6 décembre 2026",
+  "updated": "Dernière mise à jour : 17 décembre 2026",
   "nav_privacy": "Confidentialité",
   "nav_support": "Assistance",
   "language": "Langue",
@@ -697,6 +709,10 @@
    [
     "Notifications",
     "Si vous autorisez les notifications, les alertes sont programmées localement sur votre appareil. Aucun service push ni serveur n'est utilisé."
+   ],
+   [
+    "Traduction",
+    "Certains contenus proviennent de sources en anglais : actualités, articles de la NASA, image astronomique du jour, et Wikipédia lorsqu'il n'existe pas d'article dans votre langue. Si vous touchez Traduire, le texte est traduit sur votre appareil avec la traduction intégrée d'Apple (iOS 18 ou ultérieur). Le texte n'est envoyé ni au développeur ni au fournisseur du contenu. Si les fichiers de langue ne sont pas encore sur votre appareil, iOS vous propose d'abord de les télécharger depuis Apple ; la politique de confidentialité d'Apple s'applique à ce téléchargement."
    ],
    [
     "Vos droits dans l'UE et au Royaume-Uni",
@@ -889,7 +905,7 @@
  },
  "es": {
   "name": "Español",
-  "updated": "Última actualización: 6 de diciembre de 2026",
+  "updated": "Última actualización: 17 de diciembre de 2026",
   "nav_privacy": "Privacidad",
   "nav_support": "Ayuda",
   "language": "Idioma",
@@ -919,6 +935,10 @@
    [
     "Notificaciones",
     "Si permites las notificaciones, los avisos se programan localmente en tu dispositivo. No interviene ningún servicio push ni servidor."
+   ],
+   [
+    "Traducción",
+    "Parte del contenido procede de fuentes en inglés: noticias, artículos de la NASA, la imagen astronómica del día y Wikipedia cuando no tiene un artículo en tu idioma. Si tocas Traducir, el texto se traduce en tu dispositivo con la traducción integrada de Apple (iOS 18 o posterior). El texto no se envía al desarrollador ni al proveedor del contenido. Si los archivos de idioma aún no están en tu dispositivo, iOS te pide primero descargarlos de Apple; a esta descarga se aplica la política de privacidad de Apple."
    ],
    [
     "Tus derechos en la UE y el Reino Unido",
@@ -1111,7 +1131,7 @@
  },
  "it": {
   "name": "Italiano",
-  "updated": "Ultimo aggiornamento: 6 dicembre 2026",
+  "updated": "Ultimo aggiornamento: 17 dicembre 2026",
   "nav_privacy": "Privacy",
   "nav_support": "Assistenza",
   "language": "Lingua",
@@ -1141,6 +1161,10 @@
    [
     "Notifiche",
     "Se consenti le notifiche, gli avvisi vengono programmati localmente sul tuo dispositivo. Non è coinvolto alcun servizio push né server."
+   ],
+   [
+    "Traduzione",
+    "Alcuni contenuti provengono da fonti in inglese: notizie, articoli della NASA, l'immagine astronomica del giorno e Wikipedia quando non c'è un articolo nella tua lingua. Se tocchi Traduci, il testo viene tradotto sul tuo dispositivo con la traduzione integrata di Apple (iOS 18 o successivo). Il testo non viene inviato allo sviluppatore né al fornitore del contenuto. Se i file della lingua non sono ancora sul dispositivo, iOS chiede prima di scaricarli da Apple; a questo download si applica l'informativa sulla privacy di Apple."
    ],
    [
     "I tuoi diritti nell'UE e nel Regno Unito",
