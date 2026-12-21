@@ -69,19 +69,39 @@ def fetch_chunk(key: str, start, end, detailed: bool) -> dict:
                 body = json.load(resp)
             if not isinstance(body.get("near_earth_objects"), dict):
                 raise ValueError("response has no near_earth_objects")
+            check_chunk(body["near_earth_objects"], start, end)
             log(f"  {start}..{end} detailed={detailed}: ok "
                 f"({body.get('element_count', '?')} objects, rate limit left {remaining})")
             return body["near_earth_objects"]
         except (urllib.error.URLError, TimeoutError, ValueError, json.JSONDecodeError) as exc:
-            # Never log the URL: it contains the key
+            # Never log the URL: it contains the key. Our own ValueError
+            # messages are safe and say what was wrong with the data.
             status = getattr(exc, "code", None)
-            log(f"  {start}..{end}: attempt {attempt} failed ({status or type(exc).__name__})")
+            reason = exc if type(exc) is ValueError else (status or type(exc).__name__)
+            log(f"  {start}..{end}: attempt {attempt} failed ({reason})")
             if status in (401, 403):
                 raise SystemExit("NASA rejected the API key (HTTP %s)" % status)
             if attempt == RETRIES:
                 raise
             time.sleep(delay)
             delay *= 2
+
+
+def check_chunk(objects_by_date: dict, start, end) -> None:
+    """Refuse an answer that looks normal but can't be right, so the last good
+    data stays live instead of the app showing days without asteroids as fact.
+    NASA normally lists every requested day with 2 or more approaches (Dec 2026:
+    2-12 a day). A single empty day is allowed; two in one chunk are not."""
+    days = {(start + timedelta(days=i)).isoformat() for i in range((end - start).days + 1)}
+    extra = set(objects_by_date) - days
+    if extra:
+        raise ValueError(f"dates outside the request: {', '.join(sorted(extra)[:3])}")
+    for day, neos in objects_by_date.items():
+        if not isinstance(neos, list):
+            raise ValueError(f"{day} is not a list")
+    empty = sorted(d for d in days if not objects_by_date.get(d))
+    if len(empty) > 1:
+        raise ValueError(f"{len(empty)} of {len(days)} days missing or empty: {', '.join(empty[:3])}")
 
 
 API_KEY_PARAM = re.compile(r"([?&])api_key=[^&#\"\s]*&?")
