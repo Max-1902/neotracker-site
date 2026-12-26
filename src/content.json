@@ -1,7 +1,7 @@
 {
  "en": {
   "name": "English",
-  "updated": "Last updated: December 17, 2026",
+  "updated": "Last updated: December 26, 2026",
   "nav_privacy": "Privacy",
   "nav_support": "Support",
   "language": "Language",
@@ -18,7 +18,7 @@
    ],
    [
     "Data Providers",
-    "To show live data, the app downloads public information from these services. The requests contain only what's needed to look up the data (for example an asteroid's designation, a date range or the name of a star) and, like any internet request, your device's IP address:\n\n- NEO Tracker website (max-1902.github.io, hosted by GitHub): an hourly copy of NASA's close-approach data\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbits, impact monitoring, close approaches, new discoveries, fireballs, comet orbits and asteroid positions (Horizons)\n- Wikipedia and Wikimedia Commons: object summaries and pictures\n- Spaceflight News API: news articles\n- NASA (www.nasa.gov, science.nasa.gov): full text of NASA news articles\n- NASA Eyes on Asteroids and Eyes on the Solar System: NASA's 3D viewers, shown inside the app. The app lets these pages connect only to NASA's own servers, which blocks the analytics and video services they would otherwise load. Cookies and website data from these pages are kept in memory only and never saved on your device.\n\nArticles from other news sites open in Safari inside the app, which loads the publisher's own page.\n\nEach provider's own privacy policy applies to its servers, including how long it keeps request logs. Apple, NASA, JPL, GitHub and the Wikimedia Foundation are based in the USA, so your IP address may be processed there when the app contacts them. The developer has no access to these logs and no influence over how long they are kept."
+    "To show live data, the app downloads public information from these services. The requests contain only what's needed to look up the data (for example an asteroid's designation, a date range or the name of a star) and, like any internet request, your device's IP address:\n\n- NEO Tracker website (max-1902.github.io, hosted by GitHub): an hourly copy of NASA's close-approach data\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbits, impact monitoring, close approaches, new discoveries, fireballs, comet orbits and asteroid positions (Horizons)\n- Wikipedia and Wikimedia Commons: object summaries and pictures\n- Spaceflight News API: news articles; their pictures load directly from each news site's own server\n- NASA (www.nasa.gov, science.nasa.gov): full text of NASA news articles\n- NASA Eyes on Asteroids and Eyes on the Solar System: NASA's 3D viewers, shown inside the app. The app lets these pages connect only to NASA's own servers, which blocks the analytics and video services they would otherwise load. Cookies and website data from these pages are kept in memory only and never saved on your device.\n\nArticles from other news sites open in Safari inside the app, which loads the publisher's own page.\n\nEach provider's own privacy policy applies to its servers, including how long it keeps request logs. Apple, NASA, JPL, GitHub and the Wikimedia Foundation are based in the USA, so your IP address may be processed there when the app contacts them. The developer has no access to these logs and no influence over how long they are kept."
    ],
    [
     "Hosting by GitHub",
@@ -34,7 +34,7 @@
    ],
    [
     "Translation",
-    "Some content comes from English-language sources: news, NASA articles, the Astronomy Picture of the Day, and Wikipedia when it has no article in your language. If you tap Translate, the text is translated on your device with Apple's built-in translation (iOS 18 or later). The text is not sent to the developer or to the provider of the content. If the language files aren't on your device yet, iOS asks you to download them from Apple first; Apple's privacy policy applies to this download."
+    "Some content comes from English-language sources: news, NASA articles, the Astronomy Picture of the Day, and Wikipedia when it has no article in your language. When the app runs in a language other than English, the text is translated automatically on your device with Apple's built-in translation (iOS 18 or later); \"Show original\" switches back. The text is not sent to the developer or to the provider of the content. If the language files aren't on your device yet, iOS asks you to download them from Apple first; Apple's privacy policy applies to this download."
    ],
    [
     "Your Rights in the EU and UK",
@@ -81,7 +81,7 @@
    ]
   ],
   "no_tracking": "No accounts, no ads, no tracking.",
-  "app_languages": "The app is available in English, German, Spanish, French and Italian.",
+  "app_languages": "The app is available in English, German, Spanish, French, Italian, Polish, Dutch, Portuguese (Brazil), Japanese and Korean.",
   "support_title": "Support",
   "support_lead": "Help with the NEO Tracker iPhone app.",
   "support_contact": "Found a bug, have a question or an idea? <a href=\"{issues}\">Open an issue on GitHub</a>. Please include your iPhone model, iOS version and what you were doing when the problem happened. No GitHub account? Email <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
@@ -174,8 +174,8 @@
    [
     "Space news",
     "Stay in the loop",
-    "The latest spaceflight news with search and date filters. NASA's own articles open in full, right in the app. In other languages, a Translate button translates them on your device (iOS 18 or later).",
-    "Space news feed with date filters"
+    "The latest spaceflight news with search and a filter by news site. NASA's own articles open in full, right in the app. In other languages, headlines and articles are translated automatically on your device (iOS 18 or later).",
+    "Space news feed with a filter by news site"
    ]
   ],
   "data_kicker": "Open data",
@@ -227,7 +227,7 @@
  },
  "de": {
   "name": "Deutsch",
-  "updated": "Zuletzt aktualisiert: 17. Dezember 2026",
+  "updated": "Zuletzt aktualisiert: 26. Dezember 2026",
   "nav_privacy": "Datenschutz",
   "nav_support": "Support",
   "language": "Sprache",
@@ -244,7 +244,7 @@
    ],
    [
     "Datenanbieter",
-    "Um Live-Daten anzuzeigen, lädt die App öffentliche Informationen von diesen Diensten. Die Anfragen enthalten nur, was zum Abrufen der Daten nötig ist (zum Beispiel die Bezeichnung eines Asteroiden, einen Zeitraum oder den Namen eines Sterns) und, wie jede Internetanfrage, die IP-Adresse deines Geräts:\n\n- NEO-Tracker-Website (max-1902.github.io, gehostet von GitHub): eine stündliche Kopie der Annäherungsdaten der NASA\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): Bahnen, Überwachung von Einschlagsrisiken, Annäherungen, neue Entdeckungen, Feuerbälle, Kometenbahnen und Asteroidenpositionen (Horizons)\n- Wikipedia und Wikimedia Commons: Zusammenfassungen und Bilder zu Objekten\n- Spaceflight News API: News-Artikel\n- NASA (www.nasa.gov, science.nasa.gov): vollständiger Text von NASA-News-Artikeln\n- NASA Eyes on Asteroids und Eyes on the Solar System: die 3D-Ansichten der NASA, in der App angezeigt. Die App lässt diese Seiten nur Verbindungen zu den Servern der NASA aufbauen; so werden die Analyse- und Videodienste blockiert, die sie sonst laden würden. Cookies und Website-Daten dieser Seiten liegen nur im Arbeitsspeicher und werden nie auf deinem Gerät gespeichert.\n\nArtikel anderer News-Seiten öffnen sich in Safari innerhalb der App, das die Seite des jeweiligen Verlags lädt.\n\nFür die Server jedes Anbieters gilt dessen eigene Datenschutzerklärung, auch dazu, wie lange er Serverprotokolle aufbewahrt. Apple, NASA, JPL, GitHub und die Wikimedia Foundation haben ihren Sitz in den USA, daher kann deine IP-Adresse dort verarbeitet werden, wenn die App sie kontaktiert. Der Entwickler hat keinen Zugriff auf diese Protokolle und keinen Einfluss darauf, wie lange sie aufbewahrt werden."
+    "Um Live-Daten anzuzeigen, lädt die App öffentliche Informationen von diesen Diensten. Die Anfragen enthalten nur, was zum Abrufen der Daten nötig ist (zum Beispiel die Bezeichnung eines Asteroiden, einen Zeitraum oder den Namen eines Sterns) und, wie jede Internetanfrage, die IP-Adresse deines Geräts:\n\n- NEO-Tracker-Website (max-1902.github.io, gehostet von GitHub): eine stündliche Kopie der Annäherungsdaten der NASA\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): Bahnen, Überwachung von Einschlagsrisiken, Annäherungen, neue Entdeckungen, Feuerbälle, Kometenbahnen und Asteroidenpositionen (Horizons)\n- Wikipedia und Wikimedia Commons: Zusammenfassungen und Bilder zu Objekten\n- Spaceflight News API: News-Artikel; ihre Bilder lädt die App direkt vom Server der jeweiligen Nachrichtenseite\n- NASA (www.nasa.gov, science.nasa.gov): vollständiger Text von NASA-News-Artikeln\n- NASA Eyes on Asteroids und Eyes on the Solar System: die 3D-Ansichten der NASA, in der App angezeigt. Die App lässt diese Seiten nur Verbindungen zu den Servern der NASA aufbauen; so werden die Analyse- und Videodienste blockiert, die sie sonst laden würden. Cookies und Website-Daten dieser Seiten liegen nur im Arbeitsspeicher und werden nie auf deinem Gerät gespeichert.\n\nArtikel anderer News-Seiten öffnen sich in Safari innerhalb der App, das die Seite des jeweiligen Verlags lädt.\n\nFür die Server jedes Anbieters gilt dessen eigene Datenschutzerklärung, auch dazu, wie lange er Serverprotokolle aufbewahrt. Apple, NASA, JPL, GitHub und die Wikimedia Foundation haben ihren Sitz in den USA, daher kann deine IP-Adresse dort verarbeitet werden, wenn die App sie kontaktiert. Der Entwickler hat keinen Zugriff auf diese Protokolle und keinen Einfluss darauf, wie lange sie aufbewahrt werden."
    ],
    [
     "Hosting durch GitHub",
@@ -260,7 +260,7 @@
    ],
    [
     "Übersetzung",
-    "Manche Inhalte stammen aus englischsprachigen Quellen: Nachrichten, Artikel der NASA, das Astronomiebild des Tages und Wikipedia, wenn es keinen Artikel in deiner Sprache gibt. Wenn du auf „Übersetzen“ tippst, wird der Text auf deinem Gerät mit der in iOS eingebauten Übersetzung von Apple übersetzt (ab iOS 18). Der Text wird weder an den Entwickler noch an den Anbieter des Inhalts gesendet. Sind die Sprachdateien noch nicht auf deinem Gerät, fragt iOS zuerst, ob sie von Apple geladen werden sollen; für diesen Download gilt die Datenschutzrichtlinie von Apple."
+    "Manche Inhalte stammen aus englischsprachigen Quellen: Nachrichten, Artikel der NASA, das Astronomiebild des Tages und Wikipedia, wenn es keinen Artikel in deiner Sprache gibt. Läuft die App in einer anderen Sprache als Englisch, wird der Text automatisch auf deinem Gerät mit der in iOS eingebauten Übersetzung von Apple übersetzt (ab iOS 18); „Original anzeigen“ schaltet zurück. Der Text wird weder an den Entwickler noch an den Anbieter des Inhalts gesendet. Sind die Sprachdateien noch nicht auf deinem Gerät, fragt iOS zuerst, ob sie von Apple geladen werden sollen; für diesen Download gilt die Datenschutzrichtlinie von Apple."
    ],
    [
     "Deine Rechte in der EU und im Vereinigten Königreich",
@@ -307,7 +307,7 @@
    ]
   ],
   "no_tracking": "Keine Konten, keine Werbung, kein Tracking.",
-  "app_languages": "Die App gibt es auf Deutsch, Englisch, Spanisch, Französisch und Italienisch.",
+  "app_languages": "Die App gibt es auf Deutsch, Englisch, Spanisch, Französisch, Italienisch, Polnisch, Niederländisch, Portugiesisch (Brasilien), Japanisch und Koreanisch.",
   "support_title": "Support",
   "support_lead": "Hilfe zur iPhone-App NEO Tracker.",
   "support_contact": "Fehler gefunden, eine Frage oder eine Idee? <a href=\"{issues}\">Eröffne ein Issue auf GitHub</a>. Nenne bitte dein iPhone-Modell, die iOS-Version und was du gerade gemacht hast, als das Problem auftrat. Kein GitHub-Konto? Schreib an <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
@@ -400,8 +400,8 @@
    [
     "Raumfahrt-News",
     "Immer auf dem Laufenden",
-    "Die neuesten Raumfahrt-Nachrichten mit Suche und Datumsfilter. Artikel der NASA öffnen sich komplett, direkt in der App. Mit „Übersetzen“ werden sie auf deinem Gerät übersetzt (ab iOS 18).",
-    "Raumfahrt-News mit Datumsfiltern"
+    "Die neuesten Raumfahrt-Nachrichten mit Suche und Filter nach Nachrichtenseite. Artikel der NASA öffnen sich komplett, direkt in der App. Schlagzeilen und Artikel werden automatisch auf deinem Gerät in deine Sprache übersetzt (ab iOS 18).",
+    "Raumfahrt-News mit Filter nach Nachrichtenseite"
    ]
   ],
   "data_kicker": "Offene Daten",
@@ -453,7 +453,7 @@
  },
  "pl": {
   "name": "Polski",
-  "updated": "Ostatnia aktualizacja: 17 grudnia 2026",
+  "updated": "Ostatnia aktualizacja: 26 grudnia 2026",
   "nav_privacy": "Prywatność",
   "nav_support": "Pomoc",
   "language": "Język",
@@ -470,7 +470,7 @@
    ],
    [
     "Dostawcy danych",
-    "Aby pokazywać aktualne dane, aplikacja pobiera publiczne informacje z poniższych usług. Zapytania zawierają tylko to, co jest potrzebne do wyszukania danych (na przykład oznaczenie planetoidy, zakres dat lub nazwę gwiazdy) oraz, jak każde zapytanie w internecie, adres IP Twojego urządzenia:\n\n- Strona NEO Tracker (max-1902.github.io, hostowana przez GitHub): cogodzinna kopia danych NASA o bliskich przelotach\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbity, monitorowanie ryzyka zderzeń, bliskie przeloty, nowe odkrycia, bolidy, orbity komet i pozycje planetoid (Horizons)\n- Wikipedia i Wikimedia Commons: opisy i zdjęcia obiektów\n- Spaceflight News API: artykuły z wiadomościami\n- NASA (www.nasa.gov, science.nasa.gov): pełna treść artykułów NASA\n- NASA Eyes on Asteroids i Eyes on the Solar System: trójwymiarowe przeglądarki NASA wyświetlane w aplikacji. Aplikacja pozwala tym stronom łączyć się wyłącznie z serwerami NASA, co blokuje usługi analityczne i wideo, które w przeciwnym razie by wczytały. Pliki cookie i dane witryn z tych stron są przechowywane tylko w pamięci operacyjnej i nigdy nie są zapisywane na Twoim urządzeniu.\n\nArtykuły z innych serwisów informacyjnych otwierają się w Safari wewnątrz aplikacji, które wczytuje stronę wydawcy.\n\nDo serwerów każdego dostawcy ma zastosowanie jego własna polityka prywatności, w tym to, jak długo przechowuje logi zapytań. Apple, NASA, JPL, GitHub i Wikimedia Foundation mają siedzibę w USA, więc Twój adres IP może być tam przetwarzany, gdy aplikacja się z nimi łączy. Twórca aplikacji nie ma dostępu do tych logów ani wpływu na to, jak długo są przechowywane."
+    "Aby pokazywać aktualne dane, aplikacja pobiera publiczne informacje z poniższych usług. Zapytania zawierają tylko to, co jest potrzebne do wyszukania danych (na przykład oznaczenie planetoidy, zakres dat lub nazwę gwiazdy) oraz, jak każde zapytanie w internecie, adres IP Twojego urządzenia:\n\n- Strona NEO Tracker (max-1902.github.io, hostowana przez GitHub): cogodzinna kopia danych NASA o bliskich przelotach\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbity, monitorowanie ryzyka zderzeń, bliskie przeloty, nowe odkrycia, bolidy, orbity komet i pozycje planetoid (Horizons)\n- Wikipedia i Wikimedia Commons: opisy i zdjęcia obiektów\n- Spaceflight News API: artykuły z wiadomościami; ich zdjęcia są pobierane bezpośrednio z serwera danego serwisu informacyjnego\n- NASA (www.nasa.gov, science.nasa.gov): pełna treść artykułów NASA\n- NASA Eyes on Asteroids i Eyes on the Solar System: trójwymiarowe przeglądarki NASA wyświetlane w aplikacji. Aplikacja pozwala tym stronom łączyć się wyłącznie z serwerami NASA, co blokuje usługi analityczne i wideo, które w przeciwnym razie by wczytały. Pliki cookie i dane witryn z tych stron są przechowywane tylko w pamięci operacyjnej i nigdy nie są zapisywane na Twoim urządzeniu.\n\nArtykuły z innych serwisów informacyjnych otwierają się w Safari wewnątrz aplikacji, które wczytuje stronę wydawcy.\n\nDo serwerów każdego dostawcy ma zastosowanie jego własna polityka prywatności, w tym to, jak długo przechowuje logi zapytań. Apple, NASA, JPL, GitHub i Wikimedia Foundation mają siedzibę w USA, więc Twój adres IP może być tam przetwarzany, gdy aplikacja się z nimi łączy. Twórca aplikacji nie ma dostępu do tych logów ani wpływu na to, jak długo są przechowywane."
    ],
    [
     "Hosting w GitHub",
@@ -486,7 +486,7 @@
    ],
    [
     "Tłumaczenie",
-    "Część treści pochodzi ze źródeł anglojęzycznych: wiadomości, artykuły NASA, astronomiczne zdjęcie dnia oraz Wikipedia, gdy nie ma artykułu w Twoim języku. Jeśli dotkniesz „Przetłumacz”, tekst zostanie przetłumaczony na Twoim urządzeniu za pomocą wbudowanego tłumaczenia Apple (iOS 18 lub nowszy). Tekst nie jest wysyłany do dewelopera ani do dostawcy treści. Jeśli plików językowych nie ma jeszcze na urządzeniu, iOS najpierw zapyta, czy pobrać je od Apple; do tego pobierania ma zastosowanie polityka prywatności Apple."
+    "Część treści pochodzi ze źródeł anglojęzycznych: wiadomości, artykuły NASA, astronomiczne zdjęcie dnia oraz Wikipedia, gdy nie ma artykułu w Twoim języku. Gdy aplikacja działa w języku innym niż angielski, tekst jest automatycznie tłumaczony na Twoim urządzeniu za pomocą wbudowanego tłumaczenia Apple (iOS 18 lub nowszy); „Pokaż oryginał” przywraca tekst angielski. Tekst nie jest wysyłany do dewelopera ani do dostawcy treści. Jeśli plików językowych nie ma jeszcze na urządzeniu, iOS najpierw zapyta, czy pobrać je od Apple; do tego pobierania ma zastosowanie polityka prywatności Apple."
    ],
    [
     "Twoje prawa w UE i Wielkiej Brytanii",
@@ -533,7 +533,7 @@
    ]
   ],
   "no_tracking": "Bez kont, bez reklam, bez śledzenia.",
-  "app_languages": "Aplikacja jest dostępna po angielsku, niemiecku, hiszpańsku, francusku i włosku.",
+  "app_languages": "Aplikacja jest dostępna po angielsku, niemiecku, hiszpańsku, francusku, włosku, polsku, niderlandzku, portugalsku (Brazylia), japońsku i koreańsku.",
   "support_title": "Pomoc",
   "support_lead": "Pomoc dotycząca aplikacji NEO Tracker na iPhone'a.",
   "support_contact": "Błąd, pytanie albo pomysł? <a href=\"{issues}\">Zgłoś to na GitHubie</a>. Podaj model iPhone'a, wersję iOS i opisz, co się działo, gdy wystąpił problem. Nie masz konta GitHub? Napisz na <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
@@ -626,8 +626,8 @@
    [
     "Wiadomości kosmiczne",
     "Bądź na bieżąco",
-    "Najnowsze wiadomości o lotach kosmicznych z wyszukiwarką i filtrami dat. Artykuły NASA otwierają się w całości, prosto w aplikacji. Przycisk „Przetłumacz” tłumaczy je na urządzeniu (iOS 18 lub nowszy), gdy aplikacja działa w innym języku niż angielski.",
-    "Wiadomości kosmiczne z filtrami dat"
+    "Najnowsze wiadomości o lotach kosmicznych z wyszukiwarką i filtrem według serwisu informacyjnego. Artykuły NASA otwierają się w całości, prosto w aplikacji. Nagłówki i artykuły są automatycznie tłumaczone na urządzeniu (iOS 18 lub nowszy), gdy aplikacja działa w innym języku niż angielski.",
+    "Wiadomości kosmiczne z filtrem według serwisu"
    ]
   ],
   "data_kicker": "Otwarte dane",
@@ -679,7 +679,7 @@
  },
  "fr": {
   "name": "Français",
-  "updated": "Dernière mise à jour : 17 décembre 2026",
+  "updated": "Dernière mise à jour : 26 décembre 2026",
   "nav_privacy": "Confidentialité",
   "nav_support": "Assistance",
   "language": "Langue",
@@ -696,7 +696,7 @@
    ],
    [
     "Fournisseurs de données",
-    "Pour afficher des données en direct, l'app télécharge des informations publiques depuis les services suivants. Les requêtes ne contiennent que le nécessaire pour trouver les données (par exemple la désignation d'un astéroïde, une période ou le nom d'une étoile) et, comme toute requête sur Internet, l'adresse IP de votre appareil :\n\n- Site de NEO Tracker (max-1902.github.io, hébergé par GitHub) : une copie horaire des données de passages rapprochés de la NASA\n- NASA Science (science.nasa.gov) : Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov) : orbites, surveillance des risques d'impact, passages rapprochés, nouvelles découvertes, bolides, orbites de comètes et positions d'astéroïdes (Horizons)\n- Wikipédia et Wikimedia Commons : résumés et images des objets\n- Spaceflight News API : articles d'actualité\n- NASA (www.nasa.gov, science.nasa.gov) : texte intégral des articles de la NASA\n- NASA Eyes on Asteroids et Eyes on the Solar System : les visualiseurs 3D de la NASA, affichés dans l'app. L'app ne permet à ces pages de se connecter qu'aux serveurs de la NASA, ce qui bloque les services d'analyse et de vidéo qu'elles chargeraient sinon. Les cookies et données de site de ces pages sont conservés uniquement en mémoire et ne sont jamais enregistrés sur votre appareil.\n\nLes articles d'autres sites d'actualité s'ouvrent dans Safari, au sein de l'app, qui charge la page de l'éditeur.\n\nLa politique de confidentialité de chaque fournisseur s'applique à ses serveurs, y compris la durée de conservation de ses journaux de requêtes. Apple, la NASA, le JPL, GitHub et la Wikimedia Foundation sont établis aux États-Unis ; votre adresse IP peut donc y être traitée lorsque l'app les contacte. Le développeur n'a pas accès à ces journaux et n'a aucune influence sur leur durée de conservation."
+    "Pour afficher des données en direct, l'app télécharge des informations publiques depuis les services suivants. Les requêtes ne contiennent que le nécessaire pour trouver les données (par exemple la désignation d'un astéroïde, une période ou le nom d'une étoile) et, comme toute requête sur Internet, l'adresse IP de votre appareil :\n\n- Site de NEO Tracker (max-1902.github.io, hébergé par GitHub) : une copie horaire des données de passages rapprochés de la NASA\n- NASA Science (science.nasa.gov) : Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov) : orbites, surveillance des risques d'impact, passages rapprochés, nouvelles découvertes, bolides, orbites de comètes et positions d'astéroïdes (Horizons)\n- Wikipédia et Wikimedia Commons : résumés et images des objets\n- Spaceflight News API : articles d'actualité ; leurs images sont chargées directement depuis le serveur de chaque site d'actualité\n- NASA (www.nasa.gov, science.nasa.gov) : texte intégral des articles de la NASA\n- NASA Eyes on Asteroids et Eyes on the Solar System : les visualiseurs 3D de la NASA, affichés dans l'app. L'app ne permet à ces pages de se connecter qu'aux serveurs de la NASA, ce qui bloque les services d'analyse et de vidéo qu'elles chargeraient sinon. Les cookies et données de site de ces pages sont conservés uniquement en mémoire et ne sont jamais enregistrés sur votre appareil.\n\nLes articles d'autres sites d'actualité s'ouvrent dans Safari, au sein de l'app, qui charge la page de l'éditeur.\n\nLa politique de confidentialité de chaque fournisseur s'applique à ses serveurs, y compris la durée de conservation de ses journaux de requêtes. Apple, la NASA, le JPL, GitHub et la Wikimedia Foundation sont établis aux États-Unis ; votre adresse IP peut donc y être traitée lorsque l'app les contacte. Le développeur n'a pas accès à ces journaux et n'a aucune influence sur leur durée de conservation."
    ],
    [
     "Hébergement par GitHub",
@@ -712,7 +712,7 @@
    ],
    [
     "Traduction",
-    "Certains contenus proviennent de sources en anglais : actualités, articles de la NASA, image astronomique du jour, et Wikipédia lorsqu'il n'existe pas d'article dans votre langue. Si vous touchez Traduire, le texte est traduit sur votre appareil avec la traduction intégrée d'Apple (iOS 18 ou ultérieur). Le texte n'est envoyé ni au développeur ni au fournisseur du contenu. Si les fichiers de langue ne sont pas encore sur votre appareil, iOS vous propose d'abord de les télécharger depuis Apple ; la politique de confidentialité d'Apple s'applique à ce téléchargement."
+    "Certains contenus proviennent de sources en anglais : actualités, articles de la NASA, image astronomique du jour, et Wikipédia lorsqu'il n'existe pas d'article dans votre langue. Lorsque l'app est dans une autre langue que l'anglais, le texte est traduit automatiquement sur votre appareil avec la traduction intégrée d'Apple (iOS 18 ou ultérieur) ; Afficher l'original revient au texte anglais. Le texte n'est envoyé ni au développeur ni au fournisseur du contenu. Si les fichiers de langue ne sont pas encore sur votre appareil, iOS vous propose d'abord de les télécharger depuis Apple ; la politique de confidentialité d'Apple s'applique à ce téléchargement."
    ],
    [
     "Vos droits dans l'UE et au Royaume-Uni",
@@ -759,7 +759,7 @@
    ]
   ],
   "no_tracking": "Pas de compte, pas de publicité, pas de pistage.",
-  "app_languages": "L'app est disponible en français, anglais, allemand, espagnol et italien.",
+  "app_languages": "L'app est disponible en français, anglais, allemand, espagnol, italien, polonais, néerlandais, portugais (Brésil), japonais et coréen.",
   "support_title": "Assistance",
   "support_lead": "Aide pour l'app iPhone NEO Tracker.",
   "support_contact": "Un bug, une question ou une idée ? <a href=\"{issues}\">Ouvrez un ticket sur GitHub</a>. Indiquez votre modèle d'iPhone, votre version d'iOS et ce que vous faisiez quand le problème est survenu. Pas de compte GitHub ? Écrivez à <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
@@ -852,8 +852,8 @@
    [
     "Actualités spatiales",
     "Restez informé",
-    "Les dernières nouvelles du spatial, avec recherche et filtres par date. Les articles de la NASA s'ouvrent en entier, directement dans l'app. Le bouton Traduire les traduit sur votre appareil (iOS 18 ou ultérieur).",
-    "Fil d'actualités spatiales avec filtres par date"
+    "Les dernières nouvelles du spatial, avec recherche et filtre par site d'actualité. Les articles de la NASA s'ouvrent en entier, directement dans l'app. Les titres et les articles sont traduits automatiquement dans votre langue, sur votre appareil (iOS 18 ou ultérieur).",
+    "Fil d'actualités spatiales avec filtre par site"
    ]
   ],
   "data_kicker": "Données ouvertes",
@@ -905,7 +905,7 @@
  },
  "es": {
   "name": "Español",
-  "updated": "Última actualización: 17 de diciembre de 2026",
+  "updated": "Última actualización: 26 de diciembre de 2026",
   "nav_privacy": "Privacidad",
   "nav_support": "Ayuda",
   "language": "Idioma",
@@ -922,7 +922,7 @@
    ],
    [
     "Proveedores de datos",
-    "Para mostrar datos en directo, la app descarga información pública de estos servicios. Las solicitudes contienen solo lo necesario para consultar los datos (por ejemplo, la designación de un asteroide, un intervalo de fechas o el nombre de una estrella) y, como cualquier solicitud en internet, la dirección IP de tu dispositivo:\n\n- Sitio web de NEO Tracker (max-1902.github.io, alojado por GitHub): una copia cada hora de los datos de aproximaciones de la NASA\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): órbitas, vigilancia del riesgo de impacto, aproximaciones, nuevos descubrimientos, bólidos, órbitas de cometas y posiciones de asteroides (Horizons)\n- Wikipedia y Wikimedia Commons: resúmenes e imágenes de objetos\n- Spaceflight News API: artículos de noticias\n- NASA (www.nasa.gov, science.nasa.gov): texto completo de los artículos de la NASA\n- NASA Eyes on Asteroids y Eyes on the Solar System: los visores 3D de la NASA, mostrados dentro de la app. La app solo permite que estas páginas se conecten a los servidores de la propia NASA, lo que bloquea los servicios de analítica y de vídeo que de otro modo cargarían. Las cookies y los datos de sitios web de estas páginas se guardan solo en memoria y nunca se almacenan en tu dispositivo.\n\nLos artículos de otros sitios de noticias se abren en Safari dentro de la app, que carga la página del propio editor.\n\nA los servidores de cada proveedor se aplica su propia política de privacidad, incluido cuánto tiempo conserva los registros de solicitudes. Apple, la NASA, el JPL, GitHub y la Wikimedia Foundation tienen su sede en EE. UU., por lo que tu dirección IP puede tratarse allí cuando la app se conecta con ellos. El desarrollador no tiene acceso a estos registros ni influencia sobre cuánto tiempo se conservan."
+    "Para mostrar datos en directo, la app descarga información pública de estos servicios. Las solicitudes contienen solo lo necesario para consultar los datos (por ejemplo, la designación de un asteroide, un intervalo de fechas o el nombre de una estrella) y, como cualquier solicitud en internet, la dirección IP de tu dispositivo:\n\n- Sitio web de NEO Tracker (max-1902.github.io, alojado por GitHub): una copia cada hora de los datos de aproximaciones de la NASA\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): órbitas, vigilancia del riesgo de impacto, aproximaciones, nuevos descubrimientos, bólidos, órbitas de cometas y posiciones de asteroides (Horizons)\n- Wikipedia y Wikimedia Commons: resúmenes e imágenes de objetos\n- Spaceflight News API: artículos de noticias; sus imágenes se cargan directamente desde el servidor de cada sitio de noticias\n- NASA (www.nasa.gov, science.nasa.gov): texto completo de los artículos de la NASA\n- NASA Eyes on Asteroids y Eyes on the Solar System: los visores 3D de la NASA, mostrados dentro de la app. La app solo permite que estas páginas se conecten a los servidores de la propia NASA, lo que bloquea los servicios de analítica y de vídeo que de otro modo cargarían. Las cookies y los datos de sitios web de estas páginas se guardan solo en memoria y nunca se almacenan en tu dispositivo.\n\nLos artículos de otros sitios de noticias se abren en Safari dentro de la app, que carga la página del propio editor.\n\nA los servidores de cada proveedor se aplica su propia política de privacidad, incluido cuánto tiempo conserva los registros de solicitudes. Apple, la NASA, el JPL, GitHub y la Wikimedia Foundation tienen su sede en EE. UU., por lo que tu dirección IP puede tratarse allí cuando la app se conecta con ellos. El desarrollador no tiene acceso a estos registros ni influencia sobre cuánto tiempo se conservan."
    ],
    [
     "Alojamiento en GitHub",
@@ -938,7 +938,7 @@
    ],
    [
     "Traducción",
-    "Parte del contenido procede de fuentes en inglés: noticias, artículos de la NASA, la imagen astronómica del día y Wikipedia cuando no tiene un artículo en tu idioma. Si tocas Traducir, el texto se traduce en tu dispositivo con la traducción integrada de Apple (iOS 18 o posterior). El texto no se envía al desarrollador ni al proveedor del contenido. Si los archivos de idioma aún no están en tu dispositivo, iOS te pide primero descargarlos de Apple; a esta descarga se aplica la política de privacidad de Apple."
+    "Parte del contenido procede de fuentes en inglés: noticias, artículos de la NASA, la imagen astronómica del día y Wikipedia cuando no tiene un artículo en tu idioma. Cuando la app está en un idioma distinto del inglés, el texto se traduce automáticamente en tu dispositivo con la traducción integrada de Apple (iOS 18 o posterior); Ver original vuelve al texto en inglés. El texto no se envía al desarrollador ni al proveedor del contenido. Si los archivos de idioma aún no están en tu dispositivo, iOS te pide primero descargarlos de Apple; a esta descarga se aplica la política de privacidad de Apple."
    ],
    [
     "Tus derechos en la UE y el Reino Unido",
@@ -985,7 +985,7 @@
    ]
   ],
   "no_tracking": "Sin cuentas, sin anuncios, sin seguimiento.",
-  "app_languages": "La app está disponible en español, inglés, alemán, francés e italiano.",
+  "app_languages": "La app está disponible en español, inglés, alemán, francés, italiano, polaco, neerlandés, portugués (Brasil), japonés y coreano.",
   "support_title": "Ayuda",
   "support_lead": "Ayuda con la app NEO Tracker para iPhone.",
   "support_contact": "¿Un error, una pregunta o una idea? <a href=\"{issues}\">Abre una incidencia en GitHub</a>. Indica tu modelo de iPhone, la versión de iOS y qué estabas haciendo cuando ocurrió el problema. ¿No tienes cuenta de GitHub? Escribe a <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
@@ -1078,8 +1078,8 @@
    [
     "Noticias espaciales",
     "Mantente al día",
-    "Las últimas noticias de vuelos espaciales, con búsqueda y filtros por fecha. Los artículos de la NASA se abren completos, dentro de la app. El botón Traducir las traduce en tu dispositivo (iOS 18 o posterior).",
-    "Noticias espaciales con filtros por fecha"
+    "Las últimas noticias de vuelos espaciales, con búsqueda y filtro por sitio de noticias. Los artículos de la NASA se abren completos, dentro de la app. Los titulares y los artículos se traducen automáticamente a tu idioma, en tu dispositivo (iOS 18 o posterior).",
+    "Noticias espaciales con filtro por sitio de noticias"
    ]
   ],
   "data_kicker": "Datos abiertos",
@@ -1131,7 +1131,7 @@
  },
  "it": {
   "name": "Italiano",
-  "updated": "Ultimo aggiornamento: 17 dicembre 2026",
+  "updated": "Ultimo aggiornamento: 26 dicembre 2026",
   "nav_privacy": "Privacy",
   "nav_support": "Assistenza",
   "language": "Lingua",
@@ -1148,7 +1148,7 @@
    ],
    [
     "Fornitori di dati",
-    "Per mostrare dati in tempo reale, l'app scarica informazioni pubbliche da questi servizi. Le richieste contengono solo quanto serve per trovare i dati (ad esempio la designazione di un asteroide, un intervallo di date o il nome di una stella) e, come ogni richiesta su internet, l'indirizzo IP del tuo dispositivo:\n\n- Sito web di NEO Tracker (max-1902.github.io, ospitato da GitHub): una copia oraria dei dati della NASA sui passaggi ravvicinati\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbite, monitoraggio del rischio di impatto, passaggi ravvicinati, nuove scoperte, bolidi, orbite delle comete e posizioni degli asteroidi (Horizons)\n- Wikipedia e Wikimedia Commons: descrizioni e immagini degli oggetti\n- Spaceflight News API: articoli di notizie\n- NASA (www.nasa.gov, science.nasa.gov): testo completo degli articoli della NASA\n- NASA Eyes on Asteroids ed Eyes on the Solar System: i visualizzatori 3D della NASA, mostrati nell'app. L'app consente a queste pagine di collegarsi solo ai server della NASA, il che blocca i servizi di analisi e video che altrimenti caricherebbero. I cookie e i dati dei siti di queste pagine sono conservati solo in memoria e non vengono mai salvati sul tuo dispositivo.\n\nGli articoli di altri siti di notizie si aprono in Safari all'interno dell'app, che carica la pagina dell'editore.\n\nAi server di ciascun fornitore si applica la sua informativa sulla privacy, compreso per quanto tempo conserva i log delle richieste. Apple, la NASA, il JPL, GitHub e la Wikimedia Foundation hanno sede negli Stati Uniti, quindi il tuo indirizzo IP può essere trattato lì quando l'app li contatta. Lo sviluppatore non ha accesso a questi log né alcuna influenza su quanto a lungo vengono conservati."
+    "Per mostrare dati in tempo reale, l'app scarica informazioni pubbliche da questi servizi. Le richieste contengono solo quanto serve per trovare i dati (ad esempio la designazione di un asteroide, un intervallo di date o il nome di una stella) e, come ogni richiesta su internet, l'indirizzo IP del tuo dispositivo:\n\n- Sito web di NEO Tracker (max-1902.github.io, ospitato da GitHub): una copia oraria dei dati della NASA sui passaggi ravvicinati\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): orbite, monitoraggio del rischio di impatto, passaggi ravvicinati, nuove scoperte, bolidi, orbite delle comete e posizioni degli asteroidi (Horizons)\n- Wikipedia e Wikimedia Commons: descrizioni e immagini degli oggetti\n- Spaceflight News API: articoli di notizie; le loro immagini vengono caricate direttamente dal server di ciascun sito di notizie\n- NASA (www.nasa.gov, science.nasa.gov): testo completo degli articoli della NASA\n- NASA Eyes on Asteroids ed Eyes on the Solar System: i visualizzatori 3D della NASA, mostrati nell'app. L'app consente a queste pagine di collegarsi solo ai server della NASA, il che blocca i servizi di analisi e video che altrimenti caricherebbero. I cookie e i dati dei siti di queste pagine sono conservati solo in memoria e non vengono mai salvati sul tuo dispositivo.\n\nGli articoli di altri siti di notizie si aprono in Safari all'interno dell'app, che carica la pagina dell'editore.\n\nAi server di ciascun fornitore si applica la sua informativa sulla privacy, compreso per quanto tempo conserva i log delle richieste. Apple, la NASA, il JPL, GitHub e la Wikimedia Foundation hanno sede negli Stati Uniti, quindi il tuo indirizzo IP può essere trattato lì quando l'app li contatta. Lo sviluppatore non ha accesso a questi log né alcuna influenza su quanto a lungo vengono conservati."
    ],
    [
     "Hosting su GitHub",
@@ -1164,7 +1164,7 @@
    ],
    [
     "Traduzione",
-    "Alcuni contenuti provengono da fonti in inglese: notizie, articoli della NASA, l'immagine astronomica del giorno e Wikipedia quando non c'è un articolo nella tua lingua. Se tocchi Traduci, il testo viene tradotto sul tuo dispositivo con la traduzione integrata di Apple (iOS 18 o successivo). Il testo non viene inviato allo sviluppatore né al fornitore del contenuto. Se i file della lingua non sono ancora sul dispositivo, iOS chiede prima di scaricarli da Apple; a questo download si applica l'informativa sulla privacy di Apple."
+    "Alcuni contenuti provengono da fonti in inglese: notizie, articoli della NASA, l'immagine astronomica del giorno e Wikipedia quando non c'è un articolo nella tua lingua. Quando l'app è in una lingua diversa dall'inglese, il testo viene tradotto automaticamente sul tuo dispositivo con la traduzione integrata di Apple (iOS 18 o successivo); Mostra originale torna al testo inglese. Il testo non viene inviato allo sviluppatore né al fornitore del contenuto. Se i file della lingua non sono ancora sul dispositivo, iOS chiede prima di scaricarli da Apple; a questo download si applica l'informativa sulla privacy di Apple."
    ],
    [
     "I tuoi diritti nell'UE e nel Regno Unito",
@@ -1211,7 +1211,7 @@
    ]
   ],
   "no_tracking": "Nessun account, nessuna pubblicità, nessun tracciamento.",
-  "app_languages": "L'app è disponibile in italiano, inglese, tedesco, spagnolo e francese.",
+  "app_languages": "L'app è disponibile in italiano, inglese, tedesco, spagnolo, francese, polacco, olandese, portoghese (Brasile), giapponese e coreano.",
   "support_title": "Assistenza",
   "support_lead": "Aiuto per l'app NEO Tracker per iPhone.",
   "support_contact": "Un bug, una domanda o un'idea? <a href=\"{issues}\">Apri una segnalazione su GitHub</a>. Indica il modello di iPhone, la versione di iOS e cosa stavi facendo quando si è verificato il problema. Non hai un account GitHub? Scrivi a <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
@@ -1304,8 +1304,8 @@
    [
     "Notizie spaziali",
     "Resta aggiornato",
-    "Le ultime notizie sui voli spaziali, con ricerca e filtri per data. Gli articoli della NASA si aprono per intero, direttamente nell'app. Il pulsante Traduci le traduce sul tuo dispositivo (iOS 18 o successivo).",
-    "Notizie spaziali con filtri per data"
+    "Le ultime notizie sui voli spaziali, con ricerca e filtro per sito di notizie. Gli articoli della NASA si aprono per intero, direttamente nell'app. Titoli e articoli vengono tradotti automaticamente nella tua lingua, sul tuo dispositivo (iOS 18 o successivo).",
+    "Notizie spaziali con filtro per sito di notizie"
    ]
   ],
   "data_kicker": "Dati aperti",
