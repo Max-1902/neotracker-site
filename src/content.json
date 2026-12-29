@@ -116,7 +116,7 @@
   "theme": "Switch light or dark",
   "free_iphone": "Free · iPhone",
   "hero_cta": "See this week's flybys",
-  "hero_alt": "NEO Tracker's sky view showing this week's asteroid paths, with the list of close approaches behind it",
+  "hero_alt": "NEO Tracker's sky view tracing an asteroid's path across the sky, with the list of close approaches behind it",
   "week_kicker": "Live from NASA · refreshed hourly",
   "week_title": "This week's flybys",
   "week_lead": "Every asteroid NASA expects to pass Earth this week, placed by how close it comes. One lunar distance (LD) is the distance to the Moon, about 384,400 km.",
@@ -149,14 +149,15 @@
     "Sky view",
     "Point your phone at the sky",
     "Hold your iPhone up at night and NEO Tracker names what you're looking at: planets, bright stars, constellations and asteroids passing nearby. Positions are worked out on the phone from your location and the way it's pointing.",
-    "Sky view showing this week's closest asteroids as dated paths across the sky over Berlin",
-    "Sky view centred on the Sun in Ophiuchus, with constellation artwork and the Milky Way"
+    "Sky view tracing asteroid 2008 BX2's path across the sky over London, with dates along the way",
+    "Sky view pointed at Saturn, with its distance in light travel time and the Cetus constellation artwork"
    ],
    [
     "Close approaches",
     "Every flyby, sized up",
     "This week's close approaches and the next 60 days: distance, speed, size and brightness for each object, NASA's PHA category, and the official impact rating from JPL's Sentry system where it applies.",
-    "List of this week's close approaches with distance, speed and diameter"
+    "List of this week's close approaches with distance, speed and diameter",
+    "Asteroid 5693 (1993 EA) with its miss distance, size and the official impact assessment from NASA JPL's Sentry system"
    ],
    [
     "Science Lab",
@@ -169,7 +170,8 @@
     "Tonight's sky",
     "What's up tonight",
     "What's above you tonight, the constellations and their stories, NASA's picture of the day and 3D views of the solar system.",
-    "Explore Space menu with news, sky, constellations and 3D models"
+    "Tonight's Sky listing what's visible now from London, each with a viewing rating",
+    "Orion with its constellation artwork, star names and facts"
    ],
    [
     "Space news",
@@ -342,7 +344,7 @@
   "theme": "Hell oder dunkel",
   "free_iphone": "Kostenlos · iPhone",
   "hero_cta": "Die Vorbeiflüge dieser Woche",
-  "hero_alt": "Die Himmelsansicht von NEO Tracker mit den Asteroidenbahnen dieser Woche, dahinter die Liste der Annäherungen",
+  "hero_alt": "Die Himmelsansicht von NEO Tracker mit der Bahn eines Asteroiden über den Himmel, dahinter die Liste der Annäherungen",
   "week_kicker": "Live von der NASA · stündlich aktualisiert",
   "week_title": "Die Vorbeiflüge dieser Woche",
   "week_lead": "Jeder Asteroid, den die NASA diese Woche an der Erde erwartet, eingeordnet nach seinem Abstand. Eine Monddistanz (LD) ist die Entfernung zum Mond, etwa 384.400 km.",
@@ -375,14 +377,15 @@
     "Himmelsansicht",
     "Halte dein Handy in den Himmel",
     "Halte dein iPhone nachts nach oben und NEO Tracker sagt dir, was du siehst: Planeten, helle Sterne, Sternbilder und Asteroiden in der Nähe. Die Positionen berechnet das Handy selbst, aus deinem Standort und seiner Ausrichtung.",
-    "Himmelsansicht mit den Bahnen der nächsten Asteroiden dieser Woche über Berlin, mit Datum",
-    "Himmelsansicht auf die Sonne im Schlangenträger, mit Sternbildern und der Milchstraße"
+    "Himmelsansicht mit der Bahn des Asteroiden 2008 BX2 über London, mit Datum",
+    "Himmelsansicht auf Saturn, mit seiner Entfernung in Lichtlaufzeit und dem Sternbild Walfisch"
    ],
    [
     "Annäherungen",
     "Jeder Vorbeiflug, genau vermessen",
     "Die Nahvorbeiflüge dieser Woche und der nächsten 60 Tage: Abstand, Geschwindigkeit, Größe und Helligkeit jedes Objekts, die PHA-Kategorie der NASA und, wo es zutrifft, die offizielle Einschlagsbewertung des Sentry-Systems des JPL.",
-    "Liste der Nahvorbeiflüge dieser Woche mit Abstand, Geschwindigkeit und Durchmesser"
+    "Liste der Nahvorbeiflüge dieser Woche mit Abstand, Geschwindigkeit und Durchmesser",
+    "Asteroid 5693 (1993 EA) mit Vorbeiflugabstand, Größe und der offiziellen Einschlagsbewertung des Sentry-Systems der NASA JPL"
    ],
    [
     "Wissenschaftslabor",
@@ -395,7 +398,8 @@
     "Himmel heute Nacht",
     "Was heute Nacht zu sehen ist",
     "Was heute Nacht über dir steht, die Sternbilder und ihre Geschichten, das Bild des Tages der NASA und 3D-Ansichten des Sonnensystems.",
-    "Menü „Weltraum entdecken“ mit News, Himmel, Sternbildern und 3D-Modellen"
+    "„Himmel heute Nacht“ mit allem, was gerade von London aus sichtbar ist, jeweils mit Bewertung",
+    "Orion mit Sternbildgrafik, Sternnamen und Fakten"
    ],
    [
     "Raumfahrt-News",
@@ -568,7 +572,7 @@
   "theme": "Jasny lub ciemny motyw",
   "free_iphone": "Za darmo · iPhone",
   "hero_cta": "Przeloty w tym tygodniu",
-  "hero_alt": "Widok nieba w NEO Tracker z trasami planetoid z tego tygodnia, a za nim lista bliskich przelotów",
+  "hero_alt": "Widok nieba w NEO Tracker z trasą planetoidy na niebie, a za nim lista bliskich przelotów",
   "week_kicker": "Na żywo z NASA · co godzinę",
   "week_title": "Przeloty w tym tygodniu",
   "week_lead": "Każda planetoida, która według NASA minie Ziemię w tym tygodniu, ułożona według odległości. Jedna odległość księżycowa (LD) to dystans do Księżyca, około 384 400 km.",
@@ -601,14 +605,15 @@
     "Widok nieba",
     "Skieruj telefon w niebo",
     "Unieś iPhone’a nocą, a NEO Tracker powie Ci, na co patrzysz: planety, jasne gwiazdy, gwiazdozbiory i przelatujące w pobliżu planetoidy. Pozycje liczy sam telefon na podstawie Twojej lokalizacji i kierunku, w którym jest skierowany.",
-    "Widok nieba z trasami najbliższych planetoid tego tygodnia nad Berlinem, z datami",
-    "Widok nieba skierowany na Słońce w Wężowniku, z rysunkami gwiazdozbiorów i Drogą Mleczną"
+    "Widok nieba z trasą planetoidy 2008 BX2 nad Londynem, z datami",
+    "Widok nieba skierowany na Saturna, z jego odległością w czasie biegu światła i rysunkiem gwiazdozbioru Wieloryba"
    ],
    [
     "Bliskie przeloty",
     "Każdy przelot w liczbach",
     "Bliskie przeloty z tego tygodnia i kolejnych 60 dni: odległość, prędkość, rozmiar i jasność każdego obiektu, kategoria PHA NASA oraz, jeśli dotyczy, oficjalna ocena ryzyka zderzenia z systemu Sentry JPL.",
-    "Lista bliskich przelotów z tego tygodnia z odległością, prędkością i średnicą"
+    "Lista bliskich przelotów z tego tygodnia z odległością, prędkością i średnicą",
+    "Planetoida 5693 (1993 EA) z minimalną odległością, rozmiarem i oficjalną oceną ryzyka zderzenia z systemu Sentry NASA JPL"
    ],
    [
     "Laboratorium naukowe",
@@ -621,7 +626,8 @@
     "Niebo dziś wieczorem",
     "Co widać dziś na niebie",
     "Co jest nad Tobą dziś wieczorem, gwiazdozbiory i ich historie, zdjęcie dnia NASA oraz widoki 3D Układu Słonecznego.",
-    "Menu „Odkrywaj kosmos” z wiadomościami, niebem, gwiazdozbiorami i modelami 3D"
+    "„Niebo tej nocy” z obiektami widocznymi teraz z Londynu, każdy z oceną widoczności",
+    "Orion z rysunkiem gwiazdozbioru, nazwami gwiazd i faktami"
    ],
    [
     "Wiadomości kosmiczne",
@@ -794,7 +800,7 @@
   "theme": "Mode clair ou sombre",
   "free_iphone": "Gratuit · iPhone",
   "hero_cta": "Les passages de la semaine",
-  "hero_alt": "La vue du ciel de NEO Tracker avec les trajectoires des astéroïdes de la semaine, et derrière la liste des passages rapprochés",
+  "hero_alt": "La vue du ciel de NEO Tracker avec la trajectoire d'un astéroïde à travers le ciel, et derrière la liste des passages rapprochés",
   "week_kicker": "En direct de la NASA · mis à jour toutes les heures",
   "week_title": "Les passages de la semaine",
   "week_lead": "Chaque astéroïde que la NASA attend près de la Terre cette semaine, placé selon sa distance. Une distance lunaire (LD) correspond à la distance de la Lune, environ 384 400 km.",
@@ -827,14 +833,15 @@
     "Vue du ciel",
     "Pointez votre téléphone vers le ciel",
     "Levez votre iPhone la nuit et NEO Tracker vous dit ce que vous regardez : planètes, étoiles brillantes, constellations et astéroïdes qui passent à proximité. Les positions sont calculées sur le téléphone à partir de votre position et de son orientation.",
-    "Vue du ciel montrant les trajectoires datées des astéroïdes les plus proches de la semaine au-dessus de Berlin",
-    "Vue du ciel centrée sur le Soleil dans Ophiuchus, avec les figures des constellations et la Voie lactée"
+    "Vue du ciel montrant la trajectoire datée de l'astéroïde 2008 BX2 au-dessus de Londres",
+    "Vue du ciel centrée sur Saturne, avec sa distance en temps de lumière et la figure de la constellation de la Baleine"
    ],
    [
     "Passages rapprochés",
     "Chaque passage, en détail",
     "Les approches rapprochées de la semaine et des 60 prochains jours : distance, vitesse, taille et luminosité de chaque objet, la catégorie PHA de la NASA et, le cas échéant, l'évaluation officielle du risque d'impact du système Sentry du JPL.",
-    "Liste des approches rapprochées de la semaine avec distance, vitesse et diamètre"
+    "Liste des approches rapprochées de la semaine avec distance, vitesse et diamètre",
+    "L'astéroïde 5693 (1993 EA) avec sa distance de passage, sa taille et l'évaluation officielle du risque d'impact par le système Sentry de la NASA JPL"
    ],
    [
     "Labo scientifique",
@@ -847,7 +854,8 @@
     "Le ciel ce soir",
     "Ce qu'il y a là-haut ce soir",
     "Ce qui est au-dessus de vous ce soir, les constellations et leurs histoires, l'image du jour de la NASA et des vues 3D du système solaire.",
-    "Menu Explorer l'espace avec actualités, ciel, constellations et modèles 3D"
+    "« Le ciel ce soir » avec ce qui est visible maintenant depuis Londres, chaque objet avec une note de visibilité",
+    "Orion avec la figure de la constellation, les noms des étoiles et des faits"
    ],
    [
     "Actualités spatiales",
@@ -1020,7 +1028,7 @@
   "theme": "Modo claro u oscuro",
   "free_iphone": "Gratis · iPhone",
   "hero_cta": "Los pasos de esta semana",
-  "hero_alt": "La vista del cielo de NEO Tracker con las trayectorias de los asteroides de esta semana, con la lista de aproximaciones detrás",
+  "hero_alt": "La vista del cielo de NEO Tracker con la trayectoria de un asteroide por el cielo, con la lista de aproximaciones detrás",
   "week_kicker": "En directo de la NASA · cada hora",
   "week_title": "Los pasos de esta semana",
   "week_lead": "Cada asteroide que la NASA espera cerca de la Tierra esta semana, situado según lo cerca que pasa. Una distancia lunar (LD) es la distancia a la Luna, unos 384 400 km.",
@@ -1053,14 +1061,15 @@
     "Vista del cielo",
     "Apunta el móvil al cielo",
     "Levanta tu iPhone de noche y NEO Tracker te dice qué estás mirando: planetas, estrellas brillantes, constelaciones y asteroides que pasan cerca. Las posiciones se calculan en el propio teléfono a partir de tu ubicación y de hacia dónde apunta.",
-    "Vista del cielo con las trayectorias fechadas de los asteroides más cercanos de esta semana sobre Berlín",
-    "Vista del cielo centrada en el Sol en Ofiuco, con las figuras de las constelaciones y la Vía Láctea"
+    "Vista del cielo con la trayectoria fechada del asteroide 2008 BX2 sobre Londres",
+    "Vista del cielo centrada en Saturno, con su distancia en tiempo de luz y la figura de la constelación de la Ballena"
    ],
    [
     "Aproximaciones",
     "Cada paso, al detalle",
     "Las aproximaciones cercanas de esta semana y de los próximos 60 días: distancia, velocidad, tamaño y brillo de cada objeto, la categoría PHA de la NASA y, cuando corresponde, la valoración oficial del riesgo de impacto del sistema Sentry del JPL.",
-    "Lista de las aproximaciones cercanas de esta semana con distancia, velocidad y diámetro"
+    "Lista de las aproximaciones cercanas de esta semana con distancia, velocidad y diámetro",
+    "El asteroide 5693 (1993 EA) con su distancia de paso, su tamaño y la evaluación oficial de impacto del sistema Sentry de NASA JPL"
    ],
    [
     "Laboratorio científico",
@@ -1073,7 +1082,8 @@
     "El cielo esta noche",
     "Qué se ve esta noche",
     "Qué hay sobre ti esta noche, las constelaciones y sus historias, la imagen del día de la NASA y vistas 3D del sistema solar.",
-    "Menú Explorar el espacio con noticias, cielo, constelaciones y modelos 3D"
+    "«El cielo esta noche» con lo que se ve ahora desde Londres, cada objeto con una valoración de visibilidad",
+    "Orión con la figura de la constelación, los nombres de las estrellas y datos"
    ],
    [
     "Noticias espaciales",
@@ -1246,7 +1256,7 @@
   "theme": "Tema chiaro o scuro",
   "free_iphone": "Gratis · iPhone",
   "hero_cta": "I passaggi di questa settimana",
-  "hero_alt": "La vista del cielo di NEO Tracker con le traiettorie degli asteroidi della settimana, con dietro l'elenco dei passaggi ravvicinati",
+  "hero_alt": "La vista del cielo di NEO Tracker con la traiettoria di un asteroide nel cielo, con dietro l'elenco dei passaggi ravvicinati",
   "week_kicker": "In diretta dalla NASA · ogni ora",
   "week_title": "I passaggi di questa settimana",
   "week_lead": "Ogni asteroide che la NASA prevede vicino alla Terra questa settimana, disposto in base a quanto si avvicina. Una distanza lunare (LD) è la distanza dalla Luna, circa 384.400 km.",
@@ -1279,14 +1289,15 @@
     "Vista del cielo",
     "Punta il telefono verso il cielo",
     "Alza il tuo iPhone di notte e NEO Tracker ti dice cosa stai guardando: pianeti, stelle luminose, costellazioni e asteroidi che passano vicino. Le posizioni sono calcolate dal telefono stesso, in base alla tua posizione e a dove è puntato.",
-    "Vista del cielo con le traiettorie datate degli asteroidi più vicini della settimana sopra Berlino",
-    "Vista del cielo centrata sul Sole nell'Ofiuco, con le figure delle costellazioni e la Via Lattea"
+    "Vista del cielo con la traiettoria datata dell'asteroide 2008 BX2 sopra Londra",
+    "Vista del cielo centrata su Saturno, con la sua distanza in tempo luce e la figura della costellazione della Balena"
    ],
    [
     "Passaggi ravvicinati",
     "Ogni passaggio, nel dettaglio",
     "I passaggi ravvicinati di questa settimana e dei prossimi 60 giorni: distanza, velocità, dimensioni e luminosità di ogni oggetto, la categoria PHA della NASA e, quando previsto, la valutazione ufficiale del rischio di impatto del sistema Sentry del JPL.",
-    "Elenco dei passaggi ravvicinati di questa settimana con distanza, velocità e diametro"
+    "Elenco dei passaggi ravvicinati di questa settimana con distanza, velocità e diametro",
+    "L'asteroide 5693 (1993 EA) con distanza di passaggio, dimensioni e la valutazione ufficiale del rischio d'impatto del sistema Sentry della NASA JPL"
    ],
    [
     "Laboratorio scientifico",
@@ -1299,7 +1310,8 @@
     "Il cielo stasera",
     "Cosa c'è lassù stasera",
     "Cosa c'è sopra di te stasera, le costellazioni e le loro storie, l'immagine del giorno della NASA e viste 3D del sistema solare.",
-    "Menu Esplora lo spazio con notizie, cielo, costellazioni e modelli 3D"
+    "«Il cielo di stanotte» con ciò che è visibile ora da Londra, ogni oggetto con una valutazione di visibilità",
+    "Orione con la figura della costellazione, i nomi delle stelle e i dati"
    ],
    [
     "Notizie spaziali",

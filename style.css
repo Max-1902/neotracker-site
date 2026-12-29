@@ -214,7 +214,7 @@ td.name .hz { display: inline-block; width: 7px; height: 7px; border-radius: 50%
 .feature-copy .kicker { color: var(--accent); }
 .feature h3 { font-size: clamp(24px, 2.6vw, 30px); line-height: 1.15; }
 .feature p:not(.kicker) { margin: 14px 0 0; color: var(--text-2); }
-.shots { position: relative; isolation: isolate; display: flex; justify-content: center; gap: 20px; padding: 20px 0; }
+.shots { position: relative; isolation: isolate; display: flex; justify-content: center; align-items: flex-start; gap: 20px; padding: 20px 0; }
 .shots .phone { position: relative; width: min(240px, 44%); }
 .shots.n1 .phone { width: min(250px, 62%); }
 .shots.n2 .phone:last-child { margin-top: 48px; }

@@ -97,7 +97,9 @@ ICONS = {
     "track": '<path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M8.8 12.2l2.2 2.2 4.4-4.6"/>',
     "free": '<rect x="3.5" y="8.5" width="17" height="4" rx="1"/><path d="M5 12.5v8h14v-8M12 8.5v12M12 8.5c-1.5-3.5-5.5-4-5.5-1.5 0 1.6 2.6 1.5 5.5 1.5zM12 8.5c1.5-3.5 5.5-4 5.5-1.5 0 1.6-2.6 1.5-5.5 1.5z"/>',
 }
-SHOTS = [["neo-sky.webp", "neo-jupiter.webp"], ["neo-list.webp"], ["neo-orbit.webp", "neo-impact.webp"], ["neo-explore.webp"], ["neo-news.webp"]]
+# "{lang}/" pictures are the App Store screens in each page's language; the others have no App Store screen and stay English
+SHOTS = [["{lang}/neo-sky.webp", "{lang}/neo-saturn.webp"], ["{lang}/neo-list.webp", "{lang}/neo-detail.webp"],
+         ["neo-orbit.webp", "{lang}/neo-impact.webp"], ["{lang}/neo-tonight.webp", "{lang}/neo-orion.webp"], ["neo-news.webp"]]
 THEME_ICONS = ('<svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
                '<svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>')
 FEATURE_IDS = ["sky", "approaches", "lab", "tonight", "news"]
@@ -195,8 +197,8 @@ def home_band(lang):
       <ellipse cx="300" cy="300" rx="230" ry="88" transform="rotate(-24 300 300)" class="o2"/>
       <g class="spin"><circle cx="560" cy="185" r="6" class="rock"/></g>
     </svg>
-    {phone(up, "neo-list.webp", "", "phone back")}
-    {phone(up, "neo-sky.webp", t["hero_alt"], "phone front", eager=True)}
+    {phone(up, f"{lang}/neo-list.webp", "", "phone back")}
+    {phone(up, f"{lang}/neo-sky.webp", t["hero_alt"], "phone front", eager=True)}
   </div>
 </section>"""
 
@@ -210,7 +212,7 @@ def home(lang):
     features = []
     for i, (fid, f, shots) in enumerate(zip(FEATURE_IDS, t["features"], SHOTS)):
         kicker, title, text, *alts = f
-        phones = "".join(phone(up, img, alt) for img, alt in zip(shots, alts))
+        phones = "".join(phone(up, img.format(lang=lang), alt) for img, alt in zip(shots, alts))
         features.append(f"""<article class="feature{' flip' if i % 2 else ''}" id="f-{fid}">
   <div class="feature-copy">
     <p class="kicker">{html.escape(kicker)}</p>
