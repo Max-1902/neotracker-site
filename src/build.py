@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the site from src/content.json: English at the root (the App Store
-links point there), every other language in its own folder (/de/, /pl/, ...).
+links point there), every other language in its own folder (/de/, /pl/, /pt-br/, ...).
 
 Run from the repo root:  python3 src/build.py
 """
@@ -26,7 +26,7 @@ CSS_V, JS_V = version("style.css"), version("site.js")
 
 
 def folder(lang):
-    return "" if lang == "en" else f"{lang}/"
+    return "" if lang == "en" else f"{lang.lower()}/"
 
 
 def href(from_lang, to_lang, page):
@@ -79,7 +79,7 @@ REDIRECT = """<script>
   var wanted = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.slice(0, 2).toLowerCase(); });
   for (var i = 0; i < wanted.length; i++) {
     if (wanted[i] === "en") return;
-    if (langs.indexOf(wanted[i]) > 0) { location.replace(wanted[i] + "/" + page); return; }
+    if (langs[wanted[i]]) { location.replace(langs[wanted[i]] + page); return; }
   }
 })();
 </script>"""
@@ -115,7 +115,9 @@ def page(lang, name, title, description, main, head_band=""):
     on_home = name == "index.html"
     section = (lambda frag: f"#{frag}") if on_home else (lambda frag: f"{home_href}#{frag}")
     alternates = "\n".join(f'<link rel="alternate" hreflang="{o}" href="{href(lang, o, name)}">' for o in LANGS)
-    script = (REDIRECT % (json.dumps(LANGS), json.dumps("" if on_home else name))) if lang == "en" else REMEMBER
+    # browser language (first two letters) -> folder; Portuguese browsers get the Brazilian pages
+    folders = {o[:2].lower(): folder(o) for o in LANGS if o != "en"}
+    script = (REDIRECT % (json.dumps(folders), json.dumps("" if on_home else name))) if lang == "en" else REMEMBER
     current = lambda n: ' aria-current="page"' if n == name else ""
     return f"""<!doctype html>
 <html lang="{lang}">
@@ -197,8 +199,8 @@ def home_band(lang):
       <ellipse cx="300" cy="300" rx="230" ry="88" transform="rotate(-24 300 300)" class="o2"/>
       <g class="spin"><circle cx="560" cy="185" r="6" class="rock"/></g>
     </svg>
-    {phone(up, f"{lang}/neo-list.webp", "", "phone back")}
-    {phone(up, f"{lang}/neo-sky.webp", t["hero_alt"], "phone front", eager=True)}
+    {phone(up, f"{lang.lower()}/neo-list.webp", "", "phone back")}
+    {phone(up, f"{lang.lower()}/neo-sky.webp", t["hero_alt"], "phone front", eager=True)}
   </div>
 </section>"""
 
@@ -212,7 +214,7 @@ def home(lang):
     features = []
     for i, (fid, f, shots) in enumerate(zip(FEATURE_IDS, t["features"], SHOTS)):
         kicker, title, text, *alts = f
-        phones = "".join(phone(up, img.format(lang=lang), alt) for img, alt in zip(shots, alts))
+        phones = "".join(phone(up, img.format(lang=lang.lower()), alt) for img, alt in zip(shots, alts))
         features.append(f"""<article class="feature{' flip' if i % 2 else ''}" id="f-{fid}">
   <div class="feature-copy">
     <p class="kicker">{html.escape(kicker)}</p>

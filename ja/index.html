@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0D12" media="(prefers-color-scheme: dark)">
+<script>try { var th = localStorage.getItem("theme"); if (th) document.documentElement.dataset.theme = th; } catch (e) {}</script>
+<title>NEO Tracker</title>
+<meta name="description" content="NASAとJPLのライブデータで、地球に接近する小惑星や彗星を追える無料のiPhoneアプリ。">
+<meta property="og:title" content="NEO Tracker">
+<meta property="og:description" content="NASAとJPLのライブデータで、地球に接近する小惑星や彗星を追える無料のiPhoneアプリ。">
+<meta property="og:image" content="https://max-1902.github.io/neotracker-site/icon.png">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+<link rel="preload" href="../fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css?v=2b5ce62f15">
+<link rel="alternate" hreflang="en" href="../">
+<link rel="alternate" hreflang="de" href="../de/">
+<link rel="alternate" hreflang="pl" href="../pl/">
+<link rel="alternate" hreflang="fr" href="../fr/">
+<link rel="alternate" hreflang="es" href="../es/">
+<link rel="alternate" hreflang="it" href="../it/">
+<link rel="alternate" hreflang="nl" href="../nl/">
+<link rel="alternate" hreflang="pt-BR" href="../pt-br/">
+<link rel="alternate" hreflang="ja" href="../ja/">
+<link rel="alternate" hreflang="ko" href="../ko/">
+<link rel="alternate" hreflang="x-default" href="../">
+<script>
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[data-lang]");
+  if (a) { try { localStorage.setItem("lang", a.getAttribute("data-lang")); } catch (err) {} }
+});
+</script>
+</head>
+<body class="home">
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="top">
+  <a class="brand" href="../ja/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5.2" fill="currentColor"/><ellipse cx="16" cy="16" rx="14" ry="6.2" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".55"/><circle cx="27.6" cy="9.6" r="2.1" fill="var(--amber)"/></svg><span>NEO Tracker</span></a>
+  <nav aria-label="NEO Tracker">
+    <a class="opt" href="#features">機能</a>
+    <a class="opt" href="#week">今週</a>
+    <a href="../ja/privacy.html">プライバシー</a>
+    <a href="../ja/support.html">サポート</a>
+    <details class="languages"><summary aria-label="言語"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>JA</span></summary><ul><li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li><li><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li></ul></details>
+    <button class="theme-toggle" type="button" aria-label="ライト／ダークを切り替え" title="ライト／ダークを切り替え"><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+  </nav>
+</header>
+<div class="night">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>地球近傍天体をわかりやすく</p>
+    <h1>地球のそばを<wbr><em>通過する</em><wbr>天体を<wbr>知ろう。</h1>
+    <p class="lead">地球のそばを通過する小惑星や彗星を、NASAとJPLのライブデータで追いかけましょう。地球近傍天体について学べる、独立系の無料アプリです。</p>
+    <div class="cta">
+      <a class="store" href="https://apps.apple.com/app/id6843668552"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.8 1.3 10.3.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.2zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.5-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.4z" fill="currentColor"/></svg><span><small>無料 · iPhone</small>App Storeからダウンロード</span></a>
+      <a class="ghost" href="#week">今週のフライバイを見る <span aria-hidden="true">↓</span></a>
+    </div>
+    <p class="hero-live" data-live hidden></p>
+  </div>
+  <div class="hero-art" aria-hidden="false">
+    <svg class="orbit" viewBox="0 0 600 600" aria-hidden="true">
+      <ellipse cx="300" cy="300" rx="285" ry="118" transform="rotate(-24 300 300)"/>
+      <ellipse cx="300" cy="300" rx="230" ry="88" transform="rotate(-24 300 300)" class="o2"/>
+      <g class="spin"><circle cx="560" cy="185" r="6" class="rock"/></g>
+    </svg>
+    <figure class="phone back"><img src="../images/ja/neo-list.webp" alt="" width="600" height="1224" loading="lazy" decoding="async"></figure>
+    <figure class="phone front"><img src="../images/ja/neo-sky.webp" alt="空を横切る小惑星の軌道を表示したNEO Trackerのスカイビューと、その後ろの接近リスト" width="600" height="1224" fetchpriority="high" decoding="async"></figure>
+  </div>
+</section>
+</div>
+<main id="main">
+<section class="week" id="week" aria-labelledby="week-title">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker"><span class="pulse" aria-hidden="true"></span>NASAからライブ · 1時間ごとに更新</p>
+      <h2 id="week-title">今週のフライバイ</h2>
+      <p class="sec-lead">現在のNASAデータに含まれるすべての小惑星を、日付と地球からの距離で表示します。</p>
+    </header>
+    <div class="live" data-week="../data/v1/week.json">
+      <dl class="stats" hidden></dl>
+      <div class="chart-card">
+        <div class="chart-heading">
+          <h3>地球からの距離</h3>
+          <p data-chart-range></p>
+        </div>
+        <div class="chart"><p class="status">今週のデータを読み込み中…</p></div>
+        <p class="chart-help" id="chart-help">各行はUTCでの1日です。カーソルを合わせる、タップする、またはTabキーで天体の詳細を表示できます。</p>
+        <div class="chart-detail" hidden></div>
+        <ul class="legend">
+          <li><span class="sw haz"></span>潜在的に危険</li>
+          <li><span class="sw"></span>その他の小惑星</li>
+          <li><span class="sw size"></span>点が大きいほど大きな天体</li>
+        </ul>
+        <p class="chart-unit">1 LD = 384,400 km · 地球から月までの距離</p>
+      </div>
+      <div class="table-wrap" hidden>
+        <h3>これからの最接近</h3>
+        <div class="scroll"><table></table></div>
+      </div>
+      <p class="fine"><span data-updated></span> これらはNASAによる予測で、学習のために表示しています。ここにある情報は公式の警報ではありません。公式の情報はNASAのCNEOSとESAのNEO Coordination Centreをご覧ください。</p>
+    </div>
+  </div>
+  <script type="application/json" id="week-strings">{"week_loading": "今週のデータを読み込み中…", "week_error": "現在ライブデータを読み込めません。しばらくしてからもう一度お試しください。", "stat_count": "今週の天体", "stat_closest": "最接近", "stat_hazardous": "潜在的に危険", "stat_fastest": "最速", "earth": "地球", "moon": "月", "geo": "静止衛星", "axis": "通過距離（LD）", "col_object": "天体", "col_date": "最接近", "col_distance": "距離", "col_speed": "速度", "col_size": "大きさ", "data_updated": "NASAデータのコピー：{time}", "legend_hazard": "潜在的に危険", "chart_title": "地球からの距離", "chart_help": "各行はUTCでの1日です。カーソルを合わせる、タップする、またはTabキーで天体の詳細を表示できます。", "week_title": "今週のフライバイ"}</script>
+</section>
+
+<section class="features" id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">アプリの中身</p>
+      <h2 id="features-title">ポケットの中の天文台</h2>
+      <p class="sec-lead">実際のデータに基づき、わかりやすく解説された5つのコーナー。</p>
+    </header>
+    <article class="feature" id="f-sky">
+  <div class="feature-copy">
+    <p class="kicker">スカイビュー</p>
+    <h3>iPhoneを空にかざそう</h3>
+    <p>夜にiPhoneを空にかざすと、NEO Trackerが見ているものの名前を教えてくれます：惑星、明るい恒星、星座、近くを通過する小惑星。位置は、現在地とiPhoneの向きからiPhone上で計算されます。</p>
+  </div>
+  <div class="shots n2"><figure class="phone"><img src="../images/ja/neo-sky.webp" alt="ロンドン上空を横切る小惑星2008 BX2の軌道を日付付きで表示したスカイビュー" width="600" height="1224" loading="lazy" decoding="async"></figure><figure class="phone"><img src="../images/ja/neo-saturn.webp" alt="土星に向けたスカイビュー。光が届くまでの時間で表した距離と、くじら座の星座絵" width="600" height="1224" loading="lazy" decoding="async"></figure></div>
+</article>
+<article class="feature flip" id="f-approaches">
+  <div class="feature-copy">
+    <p class="kicker">接近</p>
+    <h3>すべてのフライバイを詳しく</h3>
+    <p>今週と今後60日間の接近：天体ごとの距離、速度、大きさ、明るさ、NASAのPHA分類、そして該当する場合はJPLのSentryシステムによる公式の衝突評価。</p>
+  </div>
+  <div class="shots n2"><figure class="phone"><img src="../images/ja/neo-list.webp" alt="距離、速度、直径付きの今週の接近リスト" width="600" height="1224" loading="lazy" decoding="async"></figure><figure class="phone"><img src="../images/ja/neo-detail.webp" alt="小惑星5693（1993 EA）の通過距離、大きさ、NASA JPLのSentryシステムによる公式の衝突評価" width="600" height="1224" loading="lazy" decoding="async"></figure></div>
+</article>
+<article class="feature" id="f-lab">
+  <div class="feature-copy">
+    <p class="kicker">サイエンスラボ</p>
+    <h3>物理を自分で計算しよう</h3>
+    <p>軌道プレイグラウンドで小惑星の軌道を変形させたり、大きさ・速度・材質を選んで、衝突計算機がエネルギーを一行ずつ計算するのを見たりできます。クイズ、用語集、授業用アクティビティもあります。</p>
+  </div>
+  <div class="shots n2"><figure class="phone"><img src="../images/neo-orbit.webp" alt="小惑星の軌道を調整するスライダー付きの軌道プレイグラウンド" width="600" height="1224" loading="lazy" decoding="async"></figure><figure class="phone"><img src="../images/ja/neo-impact.webp" alt="計算を順を追って表示する衝突エネルギー計算機" width="600" height="1224" loading="lazy" decoding="async"></figure></div>
+</article>
+<article class="feature flip" id="f-tonight">
+  <div class="feature-copy">
+    <p class="kicker">今夜の空</p>
+    <h3>今夜の空には何がある？</h3>
+    <p>今夜あなたの頭上にあるもの、星座とその物語、NASAの今日の天文写真、そして太陽系の3Dビュー。</p>
+  </div>
+  <div class="shots n2"><figure class="phone"><img src="../images/ja/neo-tonight.webp" alt="ロンドンから今見えるものを、見やすさの評価付きで一覧表示する「今夜の空」" width="600" height="1224" loading="lazy" decoding="async"></figure><figure class="phone"><img src="../images/ja/neo-orion.webp" alt="星座絵、恒星の名前、データ付きのオリオン座" width="600" height="1224" loading="lazy" decoding="async"></figure></div>
+</article>
+<article class="feature" id="f-news">
+  <div class="feature-copy">
+    <p class="kicker">宇宙ニュース</p>
+    <h3>最新情報をチェック</h3>
+    <p>最新の宇宙開発ニュースを、検索とニュースサイト別のフィルタ付きで。NASA自身の記事は、アプリ内で全文を読めます。英語以外の言語では、見出しと記事がデバイス上で自動的に翻訳されます（iOS 18以降）。</p>
+  </div>
+  <div class="shots n1"><figure class="phone"><img src="../images/neo-news.webp" alt="ニュースサイト別のフィルタ付きの宇宙ニュース" width="600" height="1224" loading="lazy" decoding="async"></figure></div>
+</article>
+  </div>
+</section>
+
+<section class="sources" aria-labelledby="data-title">
+  <div class="wrap split">
+    <header class="sec-head">
+      <p class="kicker">オープンデータ</p>
+      <h2 id="data-title">オープンサイエンスから生まれたアプリ</h2>
+      <p class="sec-lead">アプリの内容はすべて、無料の公開サービスから提供されています。接近データは1時間に1回NASAからコピーしてこのウェブサイトから配信しているため、アプリがNASAに問い合わせる回数が少なくて済みます。</p>
+    </header>
+    <ul class="log"><li><span class="mono">NASA NeoWs</span><span>接近、大きさ、危険性の分類</span></li>
+<li><span class="mono">NASA/JPL Solar System Dynamics</span><span>軌道と天体の詳細</span></li>
+<li><span class="mono">JPL Horizons</span><span>スカイビュー用の正確な位置</span></li>
+<li><span class="mono">NASA APOD</span><span>今日の天文写真</span></li>
+<li><span class="mono">Wikipedia</span><span>惑星や恒星の情報と写真</span></li>
+<li><span class="mono">Spaceflight News API</span><span>宇宙開発ニュース</span></li></ul>
+  </div>
+</section>
+
+<section class="promise" aria-labelledby="promise-title">
+  <div class="wrap">
+    <h2 id="promise-title">売るためではなく、学ぶためのアプリ</h2>
+    <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M4.5 20c1.3-3.4 4.1-5 7.5-5s6.2 1.6 7.5 5"/><path d="M4 4l16 16"/></svg><h3>アカウント不要</h3><p>アプリを開けばすぐに使えます。登録は一切不要です。</p></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M8.8 12.2l2.2 2.2 4.4-4.6"/></svg><h3>広告なし、トラッキングなし</h3><p>アプリでもこのウェブサイトでも、分析、広告、プロファイリングは一切ありません。</p></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="8.5" width="17" height="4" rx="1"/><path d="M5 12.5v8h14v-8M12 8.5v12M12 8.5c-1.5-3.5-5.5-4-5.5-1.5 0 1.6 2.6 1.5 5.5 1.5zM12 8.5c1.5-3.5 5.5-4 5.5-1.5 0 1.6-2.6 1.5-5.5 1.5z"/></svg><h3>無料</h3><p>すべての機能を無料で。</p></li></ul>
+    <p class="meta">アプリは日本語、英語、ドイツ語、スペイン語、フランス語、イタリア語、ポーランド語、オランダ語、ポルトガル語（ブラジル）、韓国語で利用できます。</p>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <a class="brand" href="../ja/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5.2" fill="currentColor"/><ellipse cx="16" cy="16" rx="14" ry="6.2" transform="rotate(-28 16 16)" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".55"/><circle cx="27.6" cy="9.6" r="2.1" fill="var(--amber)"/></svg><span>NEO Tracker</span></a>
+    <p class="foot-links"><a href="../ja/privacy.html">プライバシーポリシー</a><a href="../ja/support.html">サポート</a><a href="https://github.com/Max-1902/neotracker-site/issues">GitHubで問題を報告</a></p>
+    <p class="foot-note">NEO Trackerは独立した教育アプリであり、NASAやJPLと提携しておらず、その推奨も受けていません。</p>
+  </div>
+</footer>
+<script src="../site.js?v=f17b3ca9c2" defer></script>
+</body>
+</html>

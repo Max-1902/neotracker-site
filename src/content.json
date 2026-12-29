@@ -1384,5 +1384,929 @@
   "chart_title": "Distanza dalla Terra",
   "chart_help": "Ogni riga è un giorno in UTC. Passa il mouse, tocca o usa Tab per esplorare un oggetto.",
   "week_unit": "1 LD = 384.400 km · la distanza dalla Terra alla Luna"
+ },
+ "nl": {
+  "name": "Nederlands",
+  "updated": "Laatst bijgewerkt: 26 december 2026",
+  "nav_privacy": "Privacy",
+  "nav_support": "Support",
+  "language": "Taal",
+  "privacy_title": "Privacybeleid",
+  "privacy_intro": "Hoe de iPhone-app NEO Tracker en deze website met je gegevens omgaan.",
+  "privacy_sections": [
+   [
+    "Samenvatting",
+    "NEO Tracker heeft geen accounts, geen analyse, geen advertenties en geen tracking. De ontwikkelaar verzamelt of ontvangt geen gegevens over jou en verkoopt of deelt geen persoonsgegevens."
+   ],
+   [
+    "Jouw locatie",
+    "Met je toestemming wordt je locatie op je apparaat gebruikt om de hemel boven je te berekenen en te bepalen wanneer objecten opkomen en ondergaan. Om een plaatsnaam en tijdzone te tonen, worden je coördinaten (of die van een plaats die je hebt gekozen, en elke plaats die je in de locatiezoekfunctie typt) naar de kaartdienst van Apple gestuurd.\n\nZonder locatietoestemming toont de app in plaats daarvan een plaats bij benadering: de app leest de stad die in de tijdzone-instelling van je apparaat staat (bijvoorbeeld \"Berlin\") en stuurt alleen die plaatsnaam, niet je coördinaten, naar de kaartdienst van Apple om hem te vinden. Dit gebeurt alleen zolang je niet zelf een plaats hebt gekozen. Zodra je onder Locatie een plaats kiest, gebruikt de app die en vindt dit opzoeken niet meer plaats.\n\nVoor deze opzoekingen geldt het privacybeleid van Apple. Je locatie wordt nooit naar de ontwikkelaar of naar een van de hieronder genoemde gegevensleveranciers gestuurd."
+   ],
+   [
+    "Gegevensleveranciers",
+    "Om live gegevens te tonen, downloadt de app openbare informatie van deze diensten. De aanvragen bevatten alleen wat nodig is om de gegevens op te zoeken (bijvoorbeeld de aanduiding van een planetoïde, een periode of de naam van een ster) en, zoals elke internetaanvraag, het IP-adres van je apparaat:\n\n- Website van NEO Tracker (max-1902.github.io, gehost door GitHub): een kopie van de naderingsgegevens van NASA die elk uur wordt bijgewerkt\n- NASA Science (science.nasa.gov): Astronomy Picture of the Day\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): banen, inslagbewaking, naderingen, nieuwe ontdekkingen, vuurbollen, komeetbanen en planetoïdeposities (Horizons)\n- Wikipedia en Wikimedia Commons: samenvattingen en afbeeldingen van objecten\n- Spaceflight News API: nieuwsartikelen; de bijbehorende afbeeldingen worden rechtstreeks van de server van elke nieuwssite geladen\n- NASA (www.nasa.gov, science.nasa.gov): volledige tekst van nieuwsartikelen van NASA\n- NASA Eyes on Asteroids en Eyes on the Solar System: de 3D-viewers van NASA, getoond in de app. De app laat deze pagina's alleen verbinding maken met de eigen servers van NASA, waardoor de analyse- en videodiensten die ze anders zouden laden worden geblokkeerd. Cookies en websitedata van deze pagina's worden alleen in het geheugen bewaard en nooit op je apparaat opgeslagen.\n\nArtikelen van andere nieuwswebsites worden geopend in Safari binnen de app, dat de eigen pagina van de uitgever laadt.\n\nVoor de servers van elke aanbieder geldt het eigen privacybeleid van die aanbieder, ook voor hoe lang aanvraaglogs worden bewaard. Apple, NASA, JPL, GitHub en de Wikimedia Foundation zijn gevestigd in de VS, dus je IP-adres kan daar worden verwerkt wanneer de app contact met ze maakt. De ontwikkelaar heeft geen toegang tot deze logs en geen invloed op hoe lang ze worden bewaard."
+   ],
+   [
+    "Hosting door GitHub",
+    "De website van NEO Tracker en de kopie van de gegevens die elk uur wordt bijgewerkt, worden gehost op GitHub Pages door GitHub, Inc. in de VS. Wanneer de app of je browser ze laadt, verwerkt GitHub je IP-adres en technische aanvraaggegevens (zoals het tijdstip, het opgevraagde bestand en het type apparaat) om de bestanden te leveren en zijn dienst te beschermen, en kan GitHub deze gegevens in zijn logbestanden bewaren. De ontwikkelaar ontvangt deze logbestanden niet. De privacyverklaring van GitHub legt uit hoe lang GitHub gegevens bewaart en hoe het gegevens beschermt die van de EU naar de VS worden doorgegeven."
+   ],
+   [
+    "Bewaard op je apparaat",
+    "Instellingen, favorieten, quizvoortgang, je waarneemlogboek, bewaarde locaties en gecachete gegevens en afbeeldingen worden op je apparaat bewaard en nooit naar de ontwikkelaar verstuurd. Net als andere appgegevens zitten ze in je iCloud- of computerbackups als je die gebruikt. Als je iets exporteert, zoals je waarneemlogboek als CSV-bestand, kies je zelf waar het naartoe gaat. Wis de cache in Instellingen; als je de app verwijdert, worden de gegevens van je apparaat verwijderd."
+   ],
+   [
+    "Meldingen",
+    "Als je meldingen toestaat, worden ze lokaal op je apparaat ingepland. Er komt geen pushdienst of server aan te pas."
+   ],
+   [
+    "Vertaling",
+    "Sommige inhoud komt uit Engelstalige bronnen: nieuws, NASA-artikelen, de Astronomy Picture of the Day en Wikipedia als er geen artikel in jouw taal is. Als de app in een andere taal dan Engels staat, wordt de tekst automatisch op je apparaat vertaald met de ingebouwde vertaalfunctie van Apple (iOS 18 of nieuwer); met 'Toon origineel' ga je terug. De tekst wordt niet naar de ontwikkelaar of naar de aanbieder van de inhoud gestuurd. Als de taalbestanden nog niet op je apparaat staan, vraagt iOS je eerst om ze bij Apple te downloaden; voor deze download geldt het privacybeleid van Apple."
+   ],
+   [
+    "Je rechten in de EU en het VK",
+    "Waar de AVG of de UK GDPR van toepassing is: de locatie van je apparaat wordt alleen met je toestemming gebruikt (art. 6, lid 1, onder a, AVG). Je kunt die toestemming op elk moment intrekken in de iOS-instellingen; de app gebruikt de locatie van je apparaat dan niet meer. Het laden van gegevens van de bovengenoemde diensten is gebaseerd op het gerechtvaardigd belang om actuele gegevens betrouwbaar en efficiënt te tonen (art. 6, lid 1, onder f, AVG). De plaats bij benadering op basis van je tijdzone-instelling, die alleen wordt gebruikt als locatietoestemming uit staat, is gebaseerd op het gerechtvaardigd belang om een hemel te tonen die ongeveer past bij waar je bent (art. 6, lid 1, onder f, AVG). Bij het afwegen van deze belangen tegen die van jou hebben we meegewogen dat alleen zoekparameters of een plaatsnaam worden verstuurd, nooit coördinaten, identificatoren of iets wat je in de app invoert, en dat je het opzoeken via de tijdzone op elk moment kunt vermijden door zelf een plaats te kiezen. Je kunt op elk moment bezwaar maken tegen deze verwerking.\n\nDaarnaast regelt het Duitse recht (§ 25 TDDDG) de toegang tot informatie op je apparaat. De app leest je tijdzone-instelling en bewaart je instellingen op je apparaat alleen omdat dit strikt noodzakelijk is voor functies waar je om vraagt: de hemel en tijden voor jouw plaats tonen en je keuzes onthouden (§ 25, lid 2, nr. 2 TDDDG).\n\nJe hebt het recht op inzage, rectificatie en wissing van je gegevens, op beperking van of bezwaar tegen de verwerking ervan en op overdraagbaarheid van gegevens. Omdat de ontwikkelaar je gegevens niet ontvangt en er geen toegang toe heeft, ook niet tot wat op je apparaat is opgeslagen, kun je verzoeken over de serverlogs van een aanbieder het best aan die aanbieder richten; neem contact met ons op en we helpen je. Je kunt ook een klacht indienen bij een toezichthoudende autoriteit voor gegevensbescherming, met name in het land waar je woont."
+   ],
+   [
+    "Je rechten in de VS",
+    "De ontwikkelaar verkoopt of deelt geen persoonsgegevens en gebruikt ze niet voor gerichte advertenties, zoals deze begrippen zijn gedefinieerd in de California Consumer Privacy Act en andere privacywetten van Amerikaanse staten. Omdat de app je niet volgt, reageert hij niet anders op Do Not Track-signalen. NEO Tracker is gemaakt voor een algemeen publiek van mensen die geïnteresseerd zijn in astronomie, waaronder docenten, en is niet gericht op kinderen jonger dan 13 jaar. De lesactiviteiten zijn lesmateriaal voor docenten; de getoonde leeftijden zijn de schoolniveaus waarvoor ze geschikt zijn. De ontwikkelaar ontvangt van niemand persoonsgegevens, ook niet van kinderen: er zijn geen accounts en geen analyse, en wat je in de app invoert, blijft op je apparaat. Zoals hierboven beschreven, tonen de aanvragen van de app het IP-adres van je apparaat aan de diensten waarmee hij contact maakt, en worden coördinaten naar de kaartdienst van Apple gestuurd om een plaatsnaam te bepalen."
+   ],
+   [
+    "Contact en wijzigingen",
+    "Verantwoordelijk voor NEO Tracker (verwerkingsverantwoordelijke in de zin van de AVG): Maximilian Wojciechowski, Duitsland, contact.neotracker@gmail.com.\n\nAls dit beleid verandert, wordt de datum bovenaan bijgewerkt. Belangrijke wijzigingen worden ook vermeld in de release-opmerkingen van de app."
+   ],
+   [
+    "Niet verbonden aan NASA",
+    "NEO Tracker is een onafhankelijke educatieve app. De app gebruikt openbare gegevens van NASA, JPL en andere bronnen, maar is niet verbonden aan of goedgekeurd door NASA of JPL."
+   ]
+  ],
+  "website_title": "Deze website",
+  "website_text": "Deze website bestaat uit statische pagina's die op GitHub Pages worden gehost. Ze gebruikt geen cookies, analyse of tracking. GitHub kan bij het leveren van de pagina's technische gegevens vastleggen, zoals je IP-adres; zie de privacyverklaring van GitHub.",
+  "contact_title": "Contact",
+  "contact_text": "Vragen over privacy? <a href=\"{support}\">Neem contact op</a>.",
+  "translation_note": "Dit is een vertaling. Als de versies verschillen, geldt de Engelse versie.",
+  "footer": "NEO Tracker is een onafhankelijke educatieve app, niet verbonden aan of goedgekeurd door NASA of JPL.",
+  "home_title": "NEO Tracker",
+  "home_description": "Een gratis iPhone-app om planetoïden en kometen dicht bij de aarde te volgen, met live gegevens van NASA en JPL.",
+  "home_lead": "Volg de planetoïden en kometen die langs de aarde komen, met live gegevens van NASA en JPL. Een onafhankelijke, gratis app om meer te leren over aardscheerders.",
+  "cards": [
+   [
+    "Naderingen",
+    "Welke objecten deze week en in de komende 60 dagen langs de aarde komen, hoe groot ze zijn en hoe dichtbij."
+   ],
+   [
+    "Wetenschapslab",
+    "Inslagcalculator, baanspeeltuin, quiz, woordenlijst en lesactiviteiten."
+   ],
+   [
+    "Vannacht aan de hemel",
+    "Wat er vannacht boven je staat, sterrenbeelden en een 3D-weergave van het zonnestelsel."
+   ],
+   [
+    "Ruimtevaartnieuws",
+    "Het laatste ruimtevaartnieuws, met de eigen artikelen van NASA volledig te lezen."
+   ]
+  ],
+  "no_tracking": "Geen accounts, geen advertenties, geen tracking.",
+  "app_languages": "De app is beschikbaar in het Nederlands, Engels, Duits, Spaans, Frans, Italiaans, Pools, Portugees (Brazilië), Japans en Koreaans.",
+  "support_title": "Support",
+  "support_lead": "Hulp bij de iPhone-app NEO Tracker.",
+  "support_contact": "Een bug gevonden, een vraag of een idee? <a href=\"{issues}\">Open een issue op GitHub</a>. Vermeld je iPhone-model, je iOS-versie en wat je aan het doen was toen het probleem optrad. Geen GitHub-account? Mail naar <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+   [
+    "Is dit een officiële waarschuwing?",
+    "Nee. Een nadering is een scheervlucht: de planetoïde komt langs de aarde en vliegt verder. De app toont de feiten van NASA en, waar van toepassing, de officiële inslagbeoordeling van het Sentry-systeem van NASA. Voor echte inslagbeoordelingen kun je terecht bij CNEOS van NASA en het NEO Coordination Centre van ESA."
+   ],
+   [
+    "Waar komen de gegevens vandaan?",
+    "Van openbare diensten: NASA NeoWs en APOD, de Solar System Dynamics-API's van NASA/JPL, Wikipedia en de Spaceflight News API. Naderingsgegevens komen uit een kopie van NASA NeoWs op deze website die elk uur wordt bijgewerkt; de app neemt zelf geen contact op met NeoWs. Elke gegevensleverancier staat in het <a href=\"{privacy}\">privacybeleid</a>."
+   ],
+   [
+    "Waarom zegt een feed dat hij niet kon laden?",
+    "De live gegevens hebben een internetverbinding nodig, en leveranciers beperken soms hoe vaak ze bevraagd mogen worden. De app toont de laatst geladen gegevens; trek later omlaag om het opnieuw te proberen."
+   ],
+   [
+    "Kan ik hele nieuwsartikelen in de app lezen?",
+    "Artikelen van NASA openen volledig in de app. Artikelen van andere nieuwssites openen op de eigen website van de uitgever, in Safari binnen de app."
+   ],
+   [
+    "Verzamelt de app gegevens over mij?",
+    "Nee. Er zijn geen accounts, geen analyse, geen advertenties en geen tracking. Zie het <a href=\"{privacy}\">privacybeleid</a>."
+   ]
+  ],
+  "nav_features": "Functies",
+  "nav_week": "Deze week",
+  "hero_eyebrow": "Aardscheerders uitgelegd",
+  "hero_title": "Weet wat er <em>langs</em> de aarde komt.",
+  "soon": "Download in de App Store",
+  "theme": "Licht of donker",
+  "free_iphone": "Gratis · iPhone",
+  "hero_cta": "Bekijk de scheervluchten van deze week",
+  "hero_alt": "De hemelweergave van NEO Tracker met de baan van een planetoïde langs de hemel, met daarachter de lijst met naderingen",
+  "week_kicker": "Live van NASA · elk uur bijgewerkt",
+  "week_title": "De scheervluchten van deze week",
+  "week_lead": "Alle planetoïden in de huidige NASA-gegevens, naar datum en afstand tot de aarde.",
+  "week_loading": "Gegevens van deze week laden…",
+  "week_error": "De live gegevens kunnen nu niet worden geladen. Probeer het later opnieuw.",
+  "stat_count": "objecten deze week",
+  "stat_closest": "dichtste passage",
+  "stat_hazardous": "potentieel gevaarlijk",
+  "stat_fastest": "snelste",
+  "earth": "Aarde",
+  "moon": "Maan",
+  "geo": "Geostationaire satellieten",
+  "axis": "Passeerafstand (LD)",
+  "legend_hazard": "Potentieel gevaarlijk",
+  "legend_other": "Andere planetoïden",
+  "legend_size": "Grotere stip, groter object",
+  "table_title": "Dichtste passages die nog komen",
+  "col_object": "Object",
+  "col_date": "Dichtste nadering",
+  "col_distance": "Afstand",
+  "col_speed": "Snelheid",
+  "col_size": "Grootte",
+  "data_updated": "NASA-gegevens gekopieerd {time}",
+  "week_note": "Dit zijn voorspellingen van NASA, getoond om van te leren. Niets hiervan is een officiële waarschuwing; kijk daarvoor bij CNEOS van NASA en het NEO Coordination Centre van ESA.",
+  "features_kicker": "In de app",
+  "features_title": "Een sterrenwacht op zak",
+  "features_lead": "Vijf plekken om te ontdekken, allemaal gebouwd op echte gegevens en uitgelegd in gewone taal.",
+  "features": [
+   [
+    "Hemelweergave",
+    "Richt je telefoon op de hemel",
+    "Houd je iPhone 's nachts omhoog en NEO Tracker vertelt je waar je naar kijkt: planeten, heldere sterren, sterrenbeelden en planetoïden die in de buurt passeren. Posities worden op de telefoon berekend uit je locatie en de richting waarin hij wijst.",
+    "Hemelweergave met de gedateerde baan van planetoïde 2008 BX2 langs de hemel boven Londen",
+    "Hemelweergave gericht op Saturnus, met zijn afstand in lichtreistijd en de afbeelding van het sterrenbeeld Walvis"
+   ],
+   [
+    "Naderingen",
+    "Elke scheervlucht in maat en getal",
+    "De naderingen van deze week en de komende 60 dagen: afstand, snelheid, grootte en helderheid van elk object, de PHA-categorie van NASA en, waar van toepassing, de officiële inslagbeoordeling van het Sentry-systeem van JPL.",
+    "Lijst met de naderingen van deze week met afstand, snelheid en diameter",
+    "Planetoïde 5693 (1993 EA) met zijn passeerafstand, grootte en de officiële inslagbeoordeling van het Sentry-systeem van NASA JPL"
+   ],
+   [
+    "Wetenschapslab",
+    "Reken het zelf uit",
+    "Vervorm de baan van een planetoïde in de baanspeeltuin, of kies grootte, snelheid en materiaal en zie de inslagcalculator de energie regel voor regel uitrekenen. Plus een quiz, een woordenlijst en lesactiviteiten.",
+    "Baanspeeltuin met schuifregelaars voor de baan van een planetoïde",
+    "Inslagenergiecalculator met de berekening stap voor stap"
+   ],
+   [
+    "Vannacht aan de hemel",
+    "Wat staat er vannacht?",
+    "Wat er vannacht boven je staat, de sterrenbeelden en hun verhalen, de astronomiefoto van de dag van NASA en 3D-weergaven van het zonnestelsel.",
+    "Vannacht aan de hemel, met wat nu vanuit Londen zichtbaar is, elk met een beoordeling van de zichtbaarheid",
+    "Orion met de afbeelding van het sterrenbeeld, sternamen en feiten"
+   ],
+   [
+    "Ruimtevaartnieuws",
+    "Blijf op de hoogte",
+    "Het laatste ruimtevaartnieuws, met zoekfunctie en een filter op nieuwssite. De eigen artikelen van NASA openen volledig, gewoon in de app. In andere talen worden koppen en artikelen automatisch op je apparaat vertaald (iOS 18 of later).",
+    "Ruimtevaartnieuws met een filter op nieuwssite"
+   ]
+  ],
+  "data_kicker": "Open data",
+  "data_title": "Gebouwd op open wetenschap",
+  "data_lead": "Alles in de app komt van gratis openbare diensten. Naderingsgegevens worden elk uur van NASA gekopieerd en vanaf deze website geleverd, zodat de app NASA minder vaak hoeft te bevragen.",
+  "sources": [
+   [
+    "NASA NeoWs",
+    "Naderingen, groottes en gevarenlabels"
+   ],
+   [
+    "NASA/JPL Solar System Dynamics",
+    "Banen en objectgegevens"
+   ],
+   [
+    "JPL Horizons",
+    "Nauwkeurige posities voor de hemelweergave"
+   ],
+   [
+    "NASA APOD",
+    "Astronomiefoto van de dag"
+   ],
+   [
+    "Wikipedia",
+    "Feiten en foto's van planeten en sterren"
+   ],
+   [
+    "Spaceflight News API",
+    "Ruimtevaartnieuws"
+   ]
+  ],
+  "promise_title": "Gemaakt om van te leren, niet om te verkopen",
+  "promises": [
+   [
+    "Geen account",
+    "Open de app en begin. Je hoeft je nergens voor aan te melden."
+   ],
+   [
+    "Geen advertenties, geen tracking",
+    "Geen analyse, geen advertenties en geen profielen, in de app en op deze website."
+   ],
+   [
+    "Gratis",
+    "Alle functies, zonder kosten."
+   ]
+  ],
+  "footer_issues": "Meld een probleem op GitHub",
+  "skip": "Naar de inhoud",
+  "chart_title": "Afstand tot de aarde",
+  "chart_help": "Elke rij is één dag in UTC. Beweeg erover, tik of gebruik Tab om een object te bekijken.",
+  "week_unit": "1 LD = 384.400 km · de afstand van de aarde tot de maan"
+ },
+ "pt-BR": {
+  "name": "Português (Brasil)",
+  "updated": "Última atualização: 26 de dezembro de 2026",
+  "nav_privacy": "Privacidade",
+  "nav_support": "Suporte",
+  "language": "Idioma",
+  "privacy_title": "Política de Privacidade",
+  "privacy_intro": "Como o app NEO Tracker para iPhone e este site tratam os seus dados.",
+  "privacy_sections": [
+   [
+    "Resumo",
+    "O NEO Tracker não tem contas, análises, publicidade nem rastreamento. O desenvolvedor não coleta nem recebe nenhum dado sobre você e não vende nem compartilha informações pessoais."
+   ],
+   [
+    "Sua localização",
+    "Com a sua permissão, sua localização é usada no seu dispositivo para calcular o céu acima de você e quando os objetos nascem e se põem. Para mostrar o nome do local e o fuso horário, suas coordenadas (ou as de um local que você escolheu, e qualquer local que você digitar na busca de locais) são enviadas ao serviço de mapas da Apple.\n\nSem a permissão de localização, o app mostra um local aproximado: ele lê a cidade indicada no ajuste de fuso horário do seu dispositivo (por exemplo, “Berlim”) e envia apenas o nome dessa cidade, não suas coordenadas, ao serviço de mapas da Apple para encontrá-la. Isso só acontece enquanto você não tiver escolhido um local. Depois que você escolhe um local em Local, o app passa a usá-lo e deixa de fazer essa consulta.\n\nA política de privacidade da Apple se aplica a essas consultas. Sua localização nunca é enviada ao desenvolvedor nem a qualquer provedor de dados abaixo."
+   ],
+   [
+    "Provedores de dados",
+    "Para mostrar dados ao vivo, o app baixa informações públicas destes serviços. As solicitações contêm apenas o necessário para consultar os dados (por exemplo, a designação de um asteroide, um intervalo de datas ou o nome de uma estrela) e, como qualquer solicitação pela internet, o endereço IP do seu dispositivo:\n\n- Site do NEO Tracker (max-1902.github.io, hospedado pelo GitHub): uma cópia, atualizada a cada hora, dos dados de aproximação da NASA\n- NASA Science (science.nasa.gov): Imagem Astronômica do Dia\n- NASA/JPL Solar System Dynamics (ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): órbitas, monitoramento de impactos, aproximações, novas descobertas, bólidos, órbitas de cometas e posições de asteroides (Horizons)\n- Wikipédia e Wikimedia Commons: resumos e imagens de objetos\n- Spaceflight News API: artigos de notícias; as imagens deles são carregadas diretamente do servidor de cada site de notícias\n- NASA (www.nasa.gov, science.nasa.gov): texto completo das notícias da NASA\n- NASA Eyes on Asteroids e Eyes on the Solar System: os visualizadores 3D da NASA, exibidos dentro do app. O app permite que essas páginas se conectem apenas aos servidores da própria NASA, o que bloqueia os serviços de análise e de vídeo que elas carregariam de outra forma. Cookies e dados de sites dessas páginas são mantidos apenas na memória e nunca são salvos no seu dispositivo.\n\nArtigos de outros sites de notícias abrem no Safari dentro do app, que carrega a página do próprio editor.\n\nA política de privacidade de cada provedor se aplica aos seus servidores, inclusive o tempo que ele mantém os registros de solicitações. A Apple, a NASA, o JPL, o GitHub e a Wikimedia Foundation têm sede nos EUA, então o seu endereço IP pode ser processado lá quando o app os contata. O desenvolvedor não tem acesso a esses registros nem influência sobre o tempo que são mantidos."
+   ],
+   [
+    "Hospedagem pelo GitHub",
+    "O site do NEO Tracker e a cópia de dados atualizada a cada hora são hospedados no GitHub Pages pela GitHub, Inc., nos EUA. Quando o app ou o seu navegador os carrega, o GitHub processa o seu endereço IP e dados técnicos da solicitação (como o horário, o arquivo solicitado e o tipo do seu dispositivo) para entregar os arquivos e proteger o serviço, e pode manter esses dados em seus registros. O desenvolvedor não recebe esses registros. A declaração de privacidade do GitHub explica por quanto tempo o GitHub mantém os dados e como protege os dados transferidos da UE para os EUA."
+   ],
+   [
+    "Armazenado no seu dispositivo",
+    "Ajustes, favoritos, progresso nos quizzes, seu diário de observação, locais salvos e dados e imagens em cache são armazenados no seu dispositivo e nunca são enviados ao desenvolvedor. Como outros dados de apps, eles são incluídos nos seus backups do iCloud ou do computador, se você os usar. Quando você exporta algo, como seu diário de observação em um arquivo CSV, você escolhe para onde vai. Limpe o cache em Ajustes; apagar o app remove os dados dele do seu dispositivo."
+   ],
+   [
+    "Notificações",
+    "Se você permitir notificações, os alertas são agendados localmente no seu dispositivo. Nenhum serviço de push ou servidor está envolvido."
+   ],
+   [
+    "Tradução",
+    "Parte do conteúdo vem de fontes em inglês: notícias, artigos da NASA, a Imagem Astronômica do Dia e a Wikipédia, quando não há artigo no seu idioma. Quando o app está em um idioma diferente do inglês, o texto é traduzido automaticamente no seu dispositivo com a tradução integrada da Apple (iOS 18 ou posterior); Mostrar original volta ao texto em inglês. O texto não é enviado ao desenvolvedor nem ao provedor do conteúdo. Se os arquivos de idioma ainda não estiverem no seu dispositivo, o iOS pede primeiro que você os baixe da Apple; a política de privacidade da Apple se aplica a esse download."
+   ],
+   [
+    "Seus direitos na UE e no Reino Unido",
+    "Onde se aplicam o RGPD ou o RGPD do Reino Unido: a localização do seu dispositivo é usada somente com a sua permissão (art. 6.º, n.º 1, alínea a), do RGPD). Você pode retirá-la a qualquer momento nos Ajustes do iOS; o app então deixa de usar a localização do seu dispositivo. O carregamento de dados dos serviços acima se baseia no interesse legítimo de mostrar dados atuais de forma confiável e eficiente (art. 6.º, n.º 1, alínea f), do RGPD). O local aproximado obtido do seu ajuste de fuso horário, usado apenas quando a permissão de localização está desativada, se baseia no interesse legítimo de mostrar um céu que corresponda aproximadamente ao lugar onde você está (art. 6.º, n.º 1, alínea f), do RGPD). Ao ponderar esses interesses com os seus, consideramos que são enviados apenas parâmetros de consulta ou o nome de uma cidade, nunca coordenadas, identificadores ou qualquer coisa que você insira no app, e que você pode evitar a consulta pelo fuso horário a qualquer momento escolhendo você mesmo um local. Você pode se opor a esse tratamento a qualquer momento.\n\nSeparadamente, a lei alemã (§ 25 TDDDG) regula o acesso a informações no seu dispositivo. O app lê o seu ajuste de fuso horário e armazena seus ajustes no seu dispositivo apenas porque isso é estritamente necessário para recursos que você solicita: mostrar o céu e os horários para o seu local e lembrar suas escolhas (§ 25, n.º 2, item 2, TDDDG).\n\nVocê tem o direito de acessar, corrigir e excluir seus dados, de restringir ou se opor ao tratamento deles e à portabilidade dos dados. Como o desenvolvedor não recebe nem tem acesso aos seus dados, incluindo o que está armazenado no seu dispositivo, solicitações sobre os registros de servidor de um provedor devem ser enviadas de preferência a esse provedor; entre em contato conosco e nós ajudaremos. Você também pode apresentar uma reclamação a uma autoridade de proteção de dados, em particular no país onde você mora."
+   ],
+   [
+    "Seus direitos nos EUA",
+    "O desenvolvedor não vende nem compartilha informações pessoais e não as usa para publicidade direcionada, conforme esses termos são definidos na California Consumer Privacy Act e em outras leis estaduais de privacidade dos EUA. Como o app não rastreia você, ele não responde de forma diferente a sinais Do Not Track. O NEO Tracker foi feito para um público geral de pessoas interessadas em astronomia, incluindo professores, e não se destina a crianças menores de 13 anos. As atividades para a sala de aula são material didático para professores; as idades indicadas são os níveis escolares a que se adequam. O desenvolvedor não recebe informações pessoais de ninguém, incluindo crianças: não há contas nem análises, e o que você insere no app fica no seu dispositivo. Como descrito acima, as solicitações do app mostram o endereço IP do seu dispositivo aos serviços que ele contata, e as coordenadas são enviadas ao serviço de mapas da Apple para dar nome a um local."
+   ],
+   [
+    "Contato e alterações",
+    "Responsável pelo NEO Tracker (controlador nos termos do RGPD): Maximilian Wojciechowski, Alemanha, contact.neotracker@gmail.com.\n\nSe esta política mudar, a data no topo é atualizada. Mudanças importantes também são mencionadas nas notas da versão do app."
+   ],
+   [
+    "Sem afiliação com a NASA",
+    "O NEO Tracker é um app educativo independente. Ele usa dados públicos da NASA, do JPL e de outras fontes, mas não é afiliado à NASA nem ao JPL, nem endossado por eles."
+   ]
+  ],
+  "website_title": "Este site",
+  "website_text": "Este site é um conjunto de páginas estáticas hospedadas no GitHub Pages. Ele não usa cookies, análises nem rastreamento. O GitHub pode registrar dados técnicos, como o seu endereço IP, ao entregar as páginas; consulte a declaração de privacidade do GitHub.",
+  "contact_title": "Contato",
+  "contact_text": "Dúvidas sobre privacidade? <a href=\"{support}\">Fale conosco</a>.",
+  "translation_note": "Esta é uma tradução. Se as versões forem diferentes, vale a versão em inglês.",
+  "footer": "O NEO Tracker é um app educativo independente, não afiliado à NASA nem ao JPL, nem endossado por eles.",
+  "home_title": "NEO Tracker",
+  "home_description": "Um app gratuito para iPhone para acompanhar asteroides e cometas próximos da Terra com dados ao vivo da NASA e do JPL.",
+  "home_lead": "Acompanhe os asteroides e cometas que passam pela Terra, com dados ao vivo da NASA e do JPL. Um app independente e gratuito para aprender sobre objetos próximos da Terra.",
+  "cards": [
+   [
+    "Aproximações",
+    "Quais objetos passam pela Terra nesta semana e nos próximos 60 dias, qual é o tamanho deles e a que distância passam."
+   ],
+   [
+    "Laboratório de ciências",
+    "Calculadora de impacto, laboratório de órbitas, quiz, glossário e atividades para a sala de aula."
+   ],
+   [
+    "Céu de hoje",
+    "O que está acima de você esta noite, constelações e uma visão 3D do Sistema Solar."
+   ],
+   [
+    "Notícias espaciais",
+    "As últimas notícias de voos espaciais, com os artigos da própria NASA para ler na íntegra."
+   ]
+  ],
+  "no_tracking": "Sem contas, sem anúncios, sem rastreamento.",
+  "app_languages": "O app está disponível em português (Brasil), inglês, alemão, espanhol, francês, italiano, polonês, holandês, japonês e coreano.",
+  "support_title": "Suporte",
+  "support_lead": "Ajuda com o app NEO Tracker para iPhone.",
+  "support_contact": "Encontrou um bug, tem uma dúvida ou uma ideia? <a href=\"{issues}\">Abra uma issue no GitHub</a>. Informe o modelo do seu iPhone, a versão do iOS e o que você estava fazendo quando o problema aconteceu. Não tem conta no GitHub? Envie um e-mail para <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+   [
+    "Isto é um alerta oficial?",
+    "Não. Uma aproximação é um sobrevoo: o asteroide passa pela Terra e segue em frente. O app mostra os fatos da NASA e, quando se aplica, a classificação oficial de impacto do sistema Sentry da NASA. Para avaliações reais de impacto, confie no CNEOS da NASA e no NEO Coordination Centre da ESA."
+   ],
+   [
+    "De onde vêm os dados?",
+    "De serviços públicos: NASA NeoWs e APOD, as APIs Solar System Dynamics da NASA/JPL, a Wikipédia e a Spaceflight News API. Os dados de aproximação vêm de uma cópia da NASA NeoWs neste site, atualizada a cada hora; o app não acessa a NeoWs diretamente. Cada fornecedor de dados está listado na <a href=\"{privacy}\">política de privacidade</a>."
+   ],
+   [
+    "Por que um feed diz que não conseguiu carregar?",
+    "Os dados ao vivo precisam de conexão com a internet, e os fornecedores às vezes limitam a frequência das consultas. O app mostra os últimos dados carregados; puxe para baixo para tentar de novo mais tarde."
+   ],
+   [
+    "Posso ler as notícias completas no app?",
+    "Os artigos da NASA abrem completos dentro do app. Os artigos de outros sites de notícias abrem no próprio site da publicação, no Safari dentro do app."
+   ],
+   [
+    "O app coleta dados sobre mim?",
+    "Não. Não há contas, análises, anúncios nem rastreamento. Veja a <a href=\"{privacy}\">política de privacidade</a>."
+   ]
+  ],
+  "nav_features": "Recursos",
+  "nav_week": "Esta semana",
+  "hero_eyebrow": "Objetos próximos da Terra, explicados",
+  "hero_title": "Saiba o que está <em>passando</em> pela Terra.",
+  "soon": "Baixar na App Store",
+  "theme": "Alternar claro ou escuro",
+  "free_iphone": "Grátis · iPhone",
+  "hero_cta": "Ver os sobrevoos da semana",
+  "hero_alt": "A visão do céu do NEO Tracker com a trajetória de um asteroide pelo céu e, atrás, a lista de aproximações",
+  "week_kicker": "Ao vivo da NASA · atualizado a cada hora",
+  "week_title": "Os sobrevoos desta semana",
+  "week_lead": "Todos os asteroides dos dados atuais da NASA, por data e distância da Terra.",
+  "week_loading": "Carregando os dados desta semana…",
+  "week_error": "Não é possível carregar os dados ao vivo agora. Tente novamente mais tarde.",
+  "stat_count": "objetos nesta semana",
+  "stat_closest": "passagem mais próxima",
+  "stat_hazardous": "potencialmente perigosos",
+  "stat_fastest": "mais rápido",
+  "earth": "Terra",
+  "moon": "Lua",
+  "geo": "Satélites geoestacionários",
+  "axis": "Distância de passagem (LD)",
+  "legend_hazard": "Potencialmente perigoso",
+  "legend_other": "Outros asteroides",
+  "legend_size": "Ponto maior, objeto maior",
+  "table_title": "Passagens mais próximas que ainda vão acontecer",
+  "col_object": "Objeto",
+  "col_date": "Máxima aproximação",
+  "col_distance": "Distância",
+  "col_speed": "Velocidade",
+  "col_size": "Tamanho",
+  "data_updated": "Dados da NASA copiados {time}",
+  "week_note": "Estas são previsões da NASA, mostradas para aprendizado. Nada aqui é um alerta oficial; para isso, consulte o CNEOS da NASA e o NEO Coordination Centre da ESA.",
+  "features_kicker": "Dentro do app",
+  "features_title": "Um observatório de bolso",
+  "features_lead": "Cinco lugares para explorar, todos feitos com dados reais e explicados em linguagem simples.",
+  "features": [
+   [
+    "Visão do céu",
+    "Aponte o celular para o céu",
+    "Levante seu iPhone à noite e o NEO Tracker diz o que você está vendo: planetas, estrelas brilhantes, constelações e asteroides passando por perto. As posições são calculadas no celular a partir da sua localização e da direção para onde ele aponta.",
+    "Visão do céu com a trajetória datada do asteroide 2008 BX2 no céu de Londres",
+    "Visão do céu apontada para Saturno, com a distância dele em tempo de luz e a figura da constelação da Baleia"
+   ],
+   [
+    "Aproximações",
+    "Cada sobrevoo, em detalhes",
+    "As aproximações desta semana e dos próximos 60 dias: distância, velocidade, tamanho e brilho de cada objeto, a categoria PHA da NASA e, quando se aplica, a classificação oficial de impacto do sistema Sentry do JPL.",
+    "Lista das aproximações desta semana com distância, velocidade e diâmetro",
+    "O asteroide 5693 (1993 EA) com a distância de passagem, o tamanho e a avaliação oficial de impacto do sistema Sentry da NASA JPL"
+   ],
+   [
+    "Laboratório de ciências",
+    "Faça a física você mesmo",
+    "Mude a forma da órbita de um asteroide no laboratório de órbitas, ou escolha tamanho, velocidade e material e veja a calculadora de impacto calcular a energia linha por linha. E ainda um quiz, um glossário e atividades para a sala de aula.",
+    "Laboratório de órbitas com controles deslizantes para a órbita de um asteroide",
+    "Calculadora de energia de impacto mostrando as contas passo a passo"
+   ],
+   [
+    "Céu de hoje",
+    "O que tem no céu esta noite",
+    "O que está acima de você esta noite, as constelações e suas histórias, a imagem astronômica do dia da NASA e visões 3D do Sistema Solar.",
+    "Céu de hoje com o que está visível agora em Londres, cada objeto com uma avaliação de visibilidade",
+    "Órion com a figura da constelação, os nomes das estrelas e dados"
+   ],
+   [
+    "Notícias espaciais",
+    "Fique por dentro",
+    "As últimas notícias de voos espaciais, com busca e filtro por site de notícias. Os artigos da própria NASA abrem completos, dentro do app. Em outros idiomas, manchetes e artigos são traduzidos automaticamente no seu dispositivo (iOS 18 ou posterior).",
+    "Notícias espaciais com filtro por site de notícias"
+   ]
+  ],
+  "data_kicker": "Dados abertos",
+  "data_title": "Feito com ciência aberta",
+  "data_lead": "Tudo no app vem de serviços públicos e gratuitos. Os dados de aproximação são copiados da NASA uma vez por hora e servidos por este site, assim o app precisa consultar a NASA com menos frequência.",
+  "sources": [
+   [
+    "NASA NeoWs",
+    "Aproximações, tamanhos e indicação de perigo"
+   ],
+   [
+    "NASA/JPL Solar System Dynamics",
+    "Órbitas e detalhes dos objetos"
+   ],
+   [
+    "JPL Horizons",
+    "Posições precisas para a visão do céu"
+   ],
+   [
+    "NASA APOD",
+    "Imagem astronômica do dia"
+   ],
+   [
+    "Wikipedia",
+    "Fatos e fotos de planetas e estrelas"
+   ],
+   [
+    "Spaceflight News API",
+    "Notícias de voos espaciais"
+   ]
+  ],
+  "promise_title": "Feito para aprender, não para vender",
+  "promises": [
+   [
+    "Sem conta",
+    "Abra o app e comece. Não há cadastro."
+   ],
+   [
+    "Sem anúncios, sem rastreamento",
+    "Sem análises, sem publicidade e sem perfis, no app ou neste site."
+   ],
+   [
+    "Grátis",
+    "Todos os recursos, sem custo."
+   ]
+  ],
+  "footer_issues": "Relatar um problema no GitHub",
+  "skip": "Pular para o conteúdo",
+  "chart_title": "Distância da Terra",
+  "chart_help": "Cada linha é um dia em UTC. Passe o mouse, toque ou use Tab para ver um objeto.",
+  "week_unit": "1 LD = 384.400 km · a distância da Terra à Lua"
+ },
+ "ja": {
+  "name": "日本語",
+  "updated": "最終更新日：2026年12月26日",
+  "nav_privacy": "プライバシー",
+  "nav_support": "サポート",
+  "language": "言語",
+  "privacy_title": "プライバシーポリシー",
+  "privacy_intro": "NEO Tracker iPhoneアプリとこのウェブサイトでのデータの取り扱いについて。",
+  "privacy_sections": [
+   [
+    "概要",
+    "NEO Trackerにはアカウント、分析、広告、トラッキングは一切ありません。開発者はあなたに関するデータを収集も受信もせず、個人情報を販売または共有することもありません。"
+   ],
+   [
+    "現在地",
+    "あなたの許可がある場合、位置情報はデバイス上で、頭上の空や天体の出没時刻を計算するために使用されます。場所の名前とタイムゾーンを表示するため、あなたの座標（または選んだ場所の座標、および場所の検索に入力した場所）がAppleのマップサービスに送信されます。\n\n位置情報の許可がない場合、アプリは代わりにおおよその場所を表示します。デバイスのタイムゾーン設定にある都市名（例：「Berlin」）を読み取り、座標ではなくその都市名だけをAppleのマップサービスに送信して場所を探します。これは、あなたが自分で場所を選んでいない間に限って行われます。「場所」で場所を選ぶと、アプリはその場所を使用し、この検索は行わなくなります。\n\nこれらの検索にはAppleのプライバシーポリシーが適用されます。あなたの位置情報が開発者や下記のデータ提供元に送信されることは決してありません。"
+   ],
+   [
+    "データ提供元",
+    "ライブデータを表示するため、アプリはこれらのサービスから公開情報をダウンロードします。リクエストに含まれるのは、データの検索に必要な情報（小惑星の符号、期間、恒星の名前など）と、あらゆるインターネットリクエストと同様にデバイスのIPアドレスのみです：\n\n- NEO TrackerのWebサイト（max-1902.github.io、GitHubがホスト）：NASAの接近データの1時間ごとのコピー\n- NASA Science（science.nasa.gov）：今日の天文写真\n- NASA/JPL Solar System Dynamics（ssd-api.jpl.nasa.gov、ssd.jpl.nasa.gov）：軌道、衝突監視、接近、新発見、火球、彗星の軌道、小惑星の位置（Horizons）\n- WikipediaとWikimedia Commons：天体の説明と画像\n- Spaceflight News API：ニュース記事（記事の画像は各ニュースサイトのサーバーから直接読み込まれます）\n- NASA（www.nasa.gov、science.nasa.gov）：NASAのニュース記事の全文\n- NASA Eyes on AsteroidsとEyes on the Solar System：アプリ内に表示されるNASAの3Dビューア。アプリはこれらのページがNASA自身のサーバにのみ接続できるようにしているため、本来読み込まれる分析サービスや動画サービスはブロックされます。これらのページのCookieとWebサイトデータはメモリ内にのみ保持され、デバイスに保存されることはありません。\n\nほかのニュースサイトの記事はアプリ内のSafariで開き、発行元のページが読み込まれます。\n\n各提供元のサーバには、リクエストログの保存期間を含め、それぞれのプライバシーポリシーが適用されます。Apple、NASA、JPL、GitHub、Wikimedia Foundationは米国に拠点を置いているため、アプリがこれらに接続する際、あなたのIPアドレスが米国で処理されることがあります。開発者はこれらのログにアクセスできず、その保存期間に影響を及ぼすこともできません。"
+   ],
+   [
+    "ホスティング：GitHub",
+    "NEO TrackerのWebサイトと1時間ごとのデータコピーは、米国のGitHub, Inc.によりGitHub Pagesでホストされています。アプリやブラウザがこれらを読み込むと、GitHubはファイルを配信し、サービスを保護するために、あなたのIPアドレスと技術的なリクエストデータ（時刻、リクエストされたファイル、デバイスの種類など）を処理し、これらのデータをログに保存することがあります。開発者はこれらのログを受け取りません。GitHubがデータを保持する期間や、EUから米国に転送されるデータの保護方法については、GitHubのプライバシーに関する声明で説明されています。"
+   ],
+   [
+    "デバイスに保存",
+    "設定、お気に入り、クイズの進捗、観測記録、保存した場所、キャッシュされたデータと画像はデバイスに保存され、開発者に送信されることはありません。ほかのアプリのデータと同様に、iCloudやコンピュータのバックアップを使用している場合はそれに含まれます。観測記録をCSVファイルとして書き出す場合など、何かを書き出すときは、保存先をあなたが選びます。キャッシュは「設定」で消去できます。アプリを削除すると、そのデータはデバイスから削除されます。"
+   ],
+   [
+    "通知",
+    "通知を許可すると、アラートはデバイス上でローカルにスケジュールされます。プッシュサービスやサーバは一切使用しません。"
+   ],
+   [
+    "翻訳",
+    "一部のコンテンツは英語の情報源によるものです：ニュース、NASAの記事、今日の天文写真、そしてあなたの言語の記事がない場合のWikipediaです。アプリが英語以外の言語で使われている場合、Appleの内蔵翻訳機能（iOS 18以降）を使ってデバイス上でテキストが自動的に翻訳されます。「原文を表示」で元に戻せます。テキストが開発者やコンテンツの提供元に送信されることはありません。言語ファイルがまだデバイスにない場合は、まずAppleからダウンロードするようiOSが求めます。このダウンロードにはAppleのプライバシーポリシーが適用されます。"
+   ],
+   [
+    "EUおよび英国におけるあなたの権利",
+    "GDPRまたは英国GDPRが適用される場合：デバイスの位置情報は、あなたの許可がある場合にのみ使用します（GDPR第6条1項(a)）。この許可はiOSの「設定」でいつでも撤回でき、撤回するとアプリはデバイスの位置情報の使用を停止します。上記のサービスからのデータの読み込みは、最新のデータを確実かつ効率的に表示するという正当な利益に基づいています（GDPR第6条1項(f)）。位置情報の許可がオフの場合にのみ使用する、タイムゾーン設定から求めたおおよその場所は、あなたのいる場所におおむね合った空を表示するという正当な利益に基づいています（GDPR第6条1項(f)）。これらの利益とあなたの利益とを比較衡量するにあたり、送信されるのは検索用のパラメータまたは都市名のみであり、座標、識別子、アプリに入力した内容は一切送信されないこと、またご自身で場所を選べばタイムゾーンによる検索をいつでも避けられることを考慮しました。あなたはいつでもこの処理に異議を申し立てることができます。\n\nこれとは別に、デバイス上の情報へのアクセスについてはドイツの法律（TDDDG第25条）が適用されます。アプリがタイムゾーン設定を読み取り、設定をデバイスに保存するのは、あなたが求める機能、すなわちあなたの場所の空と時刻を表示し、あなたの選択を記憶するために厳密に必要な場合に限られます（TDDDG第25条2項2号）。\n\nあなたには、自分のデータへのアクセス、訂正、削除、処理の制限または処理への異議申し立て、データポータビリティの権利があります。開発者はデバイスに保存されているものを含め、あなたのデータを受け取らず、アクセスすることもできないため、提供元のサーバログに関するご請求は、その提供元に直接送るのが最善です。ご連絡いただければお手伝いします。また、データ保護当局、特にお住まいの国の当局に苦情を申し立てることもできます。"
+   ],
+   [
+    "米国におけるあなたの権利",
+    "開発者は、カリフォルニア州消費者プライバシー法（CCPA）およびその他の米国州プライバシー法で定義される意味において、個人情報を販売または共有せず、ターゲティング広告にも使用しません。本アプリはあなたを追跡しないため、Do Not Trackシグナルに対して異なる応答をすることはありません。NEO Trackerは、教師を含む天文学に関心のある一般の人々を対象としており、13歳未満の子どもを対象としたものではありません。授業用アクティビティは教師向けの授業教材であり、表示されている年齢はそれに適した学年を示しています。開発者は、子どもを含め誰からも個人情報を受け取りません。アカウントも分析もなく、アプリに入力した内容はデバイス上にとどまります。上記のとおり、アプリのリクエストにより、アプリが接続するサービスにはデバイスのIPアドレスが伝わり、場所の名前を調べるために座標がAppleのマップサービスに送信されます。"
+   ],
+   [
+    "お問い合わせと変更",
+    "NEO Trackerの責任者（GDPR上の管理者）：Maximilian Wojciechowski、ドイツ、contact.neotracker@gmail.com。\n\n本ポリシーが変更された場合は、冒頭の日付を更新します。重要な変更は、アプリのリリースノートでもお知らせします。"
+   ],
+   [
+    "NASAとは無関係です",
+    "NEO Trackerは独立した教育アプリです。NASA、JPLなどの公開データを使用していますが、NASAやJPLと提携しておらず、その推奨も受けていません。"
+   ]
+  ],
+  "website_title": "このウェブサイト",
+  "website_text": "このウェブサイトは、GitHub Pagesでホストされている静的なページで構成されています。Cookie、分析、トラッキングは使用していません。GitHubはページを配信する際に、IPアドレスなどの技術的なデータを記録することがあります。詳しくはGitHubのプライバシーに関する声明をご覧ください。",
+  "contact_title": "お問い合わせ",
+  "contact_text": "プライバシーについてのご質問は、<a href=\"{support}\">こちらからお問い合わせください</a>。",
+  "translation_note": "これは翻訳です。内容に相違がある場合は、英語版が優先されます。",
+  "footer": "NEO Trackerは独立した教育アプリであり、NASAやJPLと提携しておらず、その推奨も受けていません。",
+  "home_title": "NEO Tracker",
+  "home_description": "NASAとJPLのライブデータで、地球に接近する小惑星や彗星を追える無料のiPhoneアプリ。",
+  "home_lead": "地球のそばを通過する小惑星や彗星を、NASAとJPLのライブデータで追いかけましょう。地球近傍天体について学べる、独立系の無料アプリです。",
+  "cards": [
+   [
+    "接近",
+    "今週と今後60日間に地球のそばを通過する天体と、その大きさや近さ。"
+   ],
+   [
+    "サイエンスラボ",
+    "衝突計算機、軌道プレイグラウンド、クイズ、用語集、授業用アクティビティ。"
+   ],
+   [
+    "今夜の空",
+    "今夜あなたの頭上にあるもの、星座、太陽系の3Dビュー。"
+   ],
+   [
+    "宇宙ニュース",
+    "最新の宇宙開発ニュース。NASA自身の記事は全文を読めます。"
+   ]
+  ],
+  "no_tracking": "アカウント不要、広告なし、トラッキングなし。",
+  "app_languages": "アプリは日本語、英語、ドイツ語、スペイン語、フランス語、イタリア語、ポーランド語、オランダ語、ポルトガル語（ブラジル）、韓国語で利用できます。",
+  "support_title": "サポート",
+  "support_lead": "NEO Tracker iPhoneアプリのヘルプ。",
+  "support_contact": "バグを見つけた、質問やアイデアがあるという場合は、<a href=\"{issues}\">GitHubでIssueを作成してください</a>。お使いのiPhoneの機種、iOSのバージョン、問題が起きたときに何をしていたかを書き添えてください。GitHubのアカウントをお持ちでない場合は、<a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>までメールでご連絡ください。",
+  "faq_title": "よくある質問",
+  "faq": [
+   [
+    "これは公式の警報ですか？",
+    "いいえ。接近とはフライバイのことで、小惑星は地球のそばを通過してそのまま遠ざかります。アプリはNASAの事実情報と、該当する場合はNASAのSentryシステムによる公式の衝突評価を表示します。実際の衝突評価については、NASAのCNEOSとESAのNEO Coordination Centreの情報をご確認ください。"
+   ],
+   [
+    "データはどこから来ていますか？",
+    "公開サービスからです：NASA NeoWsとAPOD、NASA/JPLのSolar System Dynamics API、Wikipedia、Spaceflight News API。接近データは、このウェブサイト上で1時間ごとに更新されるNASA NeoWsのコピーから取得しており、アプリがNeoWsに直接アクセスすることはありません。各データ提供元は<a href=\"{privacy}\">プライバシーポリシー</a>に記載しています。"
+   ],
+   [
+    "フィードが読み込めなかったと表示されるのはなぜですか？",
+    "ライブデータにはインターネット接続が必要です。また、データ提供元が問い合わせの頻度を制限することがあります。アプリは最後に読み込んだデータを表示します。時間をおいてから、下に引っ張って再読み込みしてください。"
+   ],
+   [
+    "ニュース記事をアプリ内で全文読めますか？",
+    "NASAの記事はアプリ内で全文を読めます。ほかのニュースサイトの記事は、アプリ内のSafariで発行元のウェブサイトが開きます。"
+   ],
+   [
+    "アプリは私のデータを収集しますか？",
+    "いいえ。アカウント、分析、広告、トラッキングは一切ありません。<a href=\"{privacy}\">プライバシーポリシー</a>をご覧ください。"
+   ]
+  ],
+  "nav_features": "機能",
+  "nav_week": "今週",
+  "hero_eyebrow": "地球近傍天体をわかりやすく",
+  "hero_title": "地球のそばを<wbr><em>通過する</em><wbr>天体を<wbr>知ろう。",
+  "soon": "App Storeからダウンロード",
+  "theme": "ライト／ダークを切り替え",
+  "free_iphone": "無料 · iPhone",
+  "hero_cta": "今週のフライバイを見る",
+  "hero_alt": "空を横切る小惑星の軌道を表示したNEO Trackerのスカイビューと、その後ろの接近リスト",
+  "week_kicker": "NASAからライブ · 1時間ごとに更新",
+  "week_title": "今週のフライバイ",
+  "week_lead": "現在のNASAデータに含まれるすべての小惑星を、日付と地球からの距離で表示します。",
+  "week_loading": "今週のデータを読み込み中…",
+  "week_error": "現在ライブデータを読み込めません。しばらくしてからもう一度お試しください。",
+  "stat_count": "今週の天体",
+  "stat_closest": "最接近",
+  "stat_hazardous": "潜在的に危険",
+  "stat_fastest": "最速",
+  "earth": "地球",
+  "moon": "月",
+  "geo": "静止衛星",
+  "axis": "通過距離（LD）",
+  "legend_hazard": "潜在的に危険",
+  "legend_other": "その他の小惑星",
+  "legend_size": "点が大きいほど大きな天体",
+  "table_title": "これからの最接近",
+  "col_object": "天体",
+  "col_date": "最接近",
+  "col_distance": "距離",
+  "col_speed": "速度",
+  "col_size": "大きさ",
+  "data_updated": "NASAデータのコピー：{time}",
+  "week_note": "これらはNASAによる予測で、学習のために表示しています。ここにある情報は公式の警報ではありません。公式の情報はNASAのCNEOSとESAのNEO Coordination Centreをご覧ください。",
+  "features_kicker": "アプリの中身",
+  "features_title": "ポケットの中の天文台",
+  "features_lead": "実際のデータに基づき、わかりやすく解説された5つのコーナー。",
+  "features": [
+   [
+    "スカイビュー",
+    "iPhoneを空にかざそう",
+    "夜にiPhoneを空にかざすと、NEO Trackerが見ているものの名前を教えてくれます：惑星、明るい恒星、星座、近くを通過する小惑星。位置は、現在地とiPhoneの向きからiPhone上で計算されます。",
+    "ロンドン上空を横切る小惑星2008 BX2の軌道を日付付きで表示したスカイビュー",
+    "土星に向けたスカイビュー。光が届くまでの時間で表した距離と、くじら座の星座絵"
+   ],
+   [
+    "接近",
+    "すべてのフライバイを詳しく",
+    "今週と今後60日間の接近：天体ごとの距離、速度、大きさ、明るさ、NASAのPHA分類、そして該当する場合はJPLのSentryシステムによる公式の衝突評価。",
+    "距離、速度、直径付きの今週の接近リスト",
+    "小惑星5693（1993 EA）の通過距離、大きさ、NASA JPLのSentryシステムによる公式の衝突評価"
+   ],
+   [
+    "サイエンスラボ",
+    "物理を自分で計算しよう",
+    "軌道プレイグラウンドで小惑星の軌道を変形させたり、大きさ・速度・材質を選んで、衝突計算機がエネルギーを一行ずつ計算するのを見たりできます。クイズ、用語集、授業用アクティビティもあります。",
+    "小惑星の軌道を調整するスライダー付きの軌道プレイグラウンド",
+    "計算を順を追って表示する衝突エネルギー計算機"
+   ],
+   [
+    "今夜の空",
+    "今夜の空には何がある？",
+    "今夜あなたの頭上にあるもの、星座とその物語、NASAの今日の天文写真、そして太陽系の3Dビュー。",
+    "ロンドンから今見えるものを、見やすさの評価付きで一覧表示する「今夜の空」",
+    "星座絵、恒星の名前、データ付きのオリオン座"
+   ],
+   [
+    "宇宙ニュース",
+    "最新情報をチェック",
+    "最新の宇宙開発ニュースを、検索とニュースサイト別のフィルタ付きで。NASA自身の記事は、アプリ内で全文を読めます。英語以外の言語では、見出しと記事がデバイス上で自動的に翻訳されます（iOS 18以降）。",
+    "ニュースサイト別のフィルタ付きの宇宙ニュース"
+   ]
+  ],
+  "data_kicker": "オープンデータ",
+  "data_title": "オープンサイエンスから生まれたアプリ",
+  "data_lead": "アプリの内容はすべて、無料の公開サービスから提供されています。接近データは1時間に1回NASAからコピーしてこのウェブサイトから配信しているため、アプリがNASAに問い合わせる回数が少なくて済みます。",
+  "sources": [
+   [
+    "NASA NeoWs",
+    "接近、大きさ、危険性の分類"
+   ],
+   [
+    "NASA/JPL Solar System Dynamics",
+    "軌道と天体の詳細"
+   ],
+   [
+    "JPL Horizons",
+    "スカイビュー用の正確な位置"
+   ],
+   [
+    "NASA APOD",
+    "今日の天文写真"
+   ],
+   [
+    "Wikipedia",
+    "惑星や恒星の情報と写真"
+   ],
+   [
+    "Spaceflight News API",
+    "宇宙開発ニュース"
+   ]
+  ],
+  "promise_title": "売るためではなく、学ぶためのアプリ",
+  "promises": [
+   [
+    "アカウント不要",
+    "アプリを開けばすぐに使えます。登録は一切不要です。"
+   ],
+   [
+    "広告なし、トラッキングなし",
+    "アプリでもこのウェブサイトでも、分析、広告、プロファイリングは一切ありません。"
+   ],
+   [
+    "無料",
+    "すべての機能を無料で。"
+   ]
+  ],
+  "footer_issues": "GitHubで問題を報告",
+  "skip": "本文へスキップ",
+  "chart_title": "地球からの距離",
+  "chart_help": "各行はUTCでの1日です。カーソルを合わせる、タップする、またはTabキーで天体の詳細を表示できます。",
+  "week_unit": "1 LD = 384,400 km · 地球から月までの距離"
+ },
+ "ko": {
+  "name": "한국어",
+  "updated": "최종 업데이트: 2026년 12월 26일",
+  "nav_privacy": "개인정보 보호",
+  "nav_support": "지원",
+  "language": "언어",
+  "privacy_title": "개인정보 처리방침",
+  "privacy_intro": "NEO Tracker iPhone 앱과 이 웹사이트가 데이터를 처리하는 방법.",
+  "privacy_sections": [
+   [
+    "요약",
+    "NEO Tracker에는 계정, 분석, 광고, 추적이 없어요. 개발자는 사용자에 관한 어떠한 데이터도 수집하거나 받지 않으며, 개인 정보를 판매하거나 공유하지 않아요."
+   ],
+   [
+    "내 위치",
+    "허가하면 위치는 기기에서 머리 위의 하늘과 천체가 뜨고 지는 시각을 계산하는 데 사용돼요. 장소 이름과 시간대를 표시하기 위해 좌표(또는 직접 선택한 장소의 좌표, 그리고 위치 검색에 입력한 모든 장소)가 Apple의 지도 서비스로 전송돼요.\n\n위치 권한이 없으면 앱은 대신 대략적인 장소를 표시해요. 기기의 시간대 설정에 지정된 도시(예: \"Seoul\")를 읽고, 좌표가 아닌 그 도시 이름만 Apple의 지도 서비스로 보내 장소를 찾아요. 이는 직접 장소를 선택하지 않은 동안에만 이루어져요. 위치에서 장소를 선택하면 앱은 그 장소를 사용하며 더 이상 이 조회를 하지 않아요.\n\n이러한 조회에는 Apple의 개인정보 처리방침이 적용돼요. 위치는 개발자나 아래의 어떤 데이터 제공자에게도 전송되지 않아요."
+   ],
+   [
+    "데이터 제공자",
+    "실시간 데이터를 표시하기 위해 앱은 다음 서비스에서 공개 정보를 다운로드해요. 요청에는 데이터를 찾는 데 필요한 정보(예: 소행성의 임시 명칭, 날짜 범위, 별 이름)와, 모든 인터넷 요청과 마찬가지로 기기의 IP 주소만 포함돼요:\n\n- NEO Tracker 웹사이트(max-1902.github.io, GitHub에서 호스팅): 매시간 갱신되는 NASA 근접 통과 데이터 사본\n- NASA Science(science.nasa.gov): 오늘의 천체 사진\n- NASA/JPL Solar System Dynamics(ssd-api.jpl.nasa.gov, ssd.jpl.nasa.gov): 궤도, 충돌 감시, 근접 통과, 새로운 발견, 화구, 혜성 궤도, 소행성 위치(Horizons)\n- Wikipedia 및 Wikimedia Commons: 천체 요약과 사진\n- Spaceflight News API: 뉴스 기사(기사 사진은 각 뉴스 사이트의 서버에서 바로 불러와요)\n- NASA(www.nasa.gov, science.nasa.gov): NASA 뉴스 기사 전문\n- NASA Eyes on Asteroids 및 Eyes on the Solar System: 앱 안에 표시되는 NASA의 3D 뷰어. 앱은 이 페이지들이 NASA 자체 서버에만 연결되도록 허용하며, 이로써 이 페이지들이 원래 불러올 분석 및 동영상 서비스가 차단돼요. 이 페이지의 쿠키와 웹사이트 데이터는 메모리에만 보관되며 기기에 저장되지 않아요.\n\n다른 뉴스 사이트의 기사는 앱 안의 Safari에서 열리며, 발행처의 페이지를 직접 불러와요.\n\n각 제공업체의 서버에는 요청 로그 보관 기간을 포함해 해당 제공업체의 개인정보 처리방침이 적용돼요. Apple, NASA, JPL, GitHub, Wikimedia Foundation은 미국에 있으므로, 앱이 이들에 연결할 때 IP 주소가 미국에서 처리될 수 있어요. 개발자는 이 로그에 접근할 수 없으며 보관 기간에 어떠한 영향도 미치지 않아요."
+   ],
+   [
+    "호스팅: GitHub",
+    "NEO Tracker 웹사이트와 매시간 갱신되는 데이터 사본은 미국의 GitHub, Inc.가 GitHub Pages에서 호스팅해요. 앱이나 브라우저가 이를 불러올 때 GitHub는 파일을 전달하고 서비스를 보호하기 위해 IP 주소와 기술적 요청 데이터(시각, 요청한 파일, 기기 유형 등)를 처리하며, 이 데이터를 로그에 보관할 수 있어요. 개발자는 이 로그를 받지 않아요. GitHub가 데이터를 얼마나 오래 보관하는지, EU에서 미국으로 전송되는 데이터를 어떻게 보호하는지는 GitHub의 개인정보 처리방침에서 설명해요."
+   ],
+   [
+    "기기에 저장됨",
+    "설정, 즐겨찾기, 퀴즈 진행 상황, 관측 일지, 저장된 위치, 캐시된 데이터와 이미지는 기기에 저장되며 개발자에게 전송되지 않아요. 다른 앱 데이터와 마찬가지로 iCloud 또는 컴퓨터 백업을 사용하는 경우 백업에 포함돼요. 관측 일지를 CSV 파일로 내보내는 등 무언가를 내보낼 때는 저장 위치를 직접 선택해요. 캐시는 설정에서 지울 수 있으며, 앱을 삭제하면 기기에서 앱 데이터가 제거돼요."
+   ],
+   [
+    "알림",
+    "알림을 허용하면 알림은 기기에서 로컬로 예약돼요. 푸시 서비스나 서버는 관여하지 않아요."
+   ],
+   [
+    "번역",
+    "일부 콘텐츠는 영어 출처에서 가져와요: 뉴스, NASA 기사, 오늘의 천체 사진, 그리고 사용자의 언어로 된 문서가 없는 경우의 Wikipedia. 앱이 영어가 아닌 언어로 설정되어 있으면 Apple의 내장 번역(iOS 18 이상)을 사용해 기기에서 텍스트가 자동으로 번역돼요. '원문 보기'를 누르면 원래대로 돌아가요. 텍스트는 개발자나 콘텐츠 제공업체에 전송되지 않아요. 언어 파일이 아직 기기에 없으면 iOS가 먼저 Apple에서 다운로드하도록 요청하며, 이 다운로드에는 Apple의 개인정보 처리방침이 적용돼요."
+   ],
+   [
+    "EU 및 영국에서의 권리",
+    "GDPR 또는 영국 GDPR이 적용되는 경우: 기기 위치는 사용자의 허가가 있을 때만 사용돼요(GDPR 제6조 제1항 (a)호). 허가는 iOS 설정에서 언제든지 철회할 수 있으며, 철회하면 앱은 기기 위치 사용을 중단해요. 위 서비스에서 데이터를 불러오는 것은 최신 데이터를 안정적이고 효율적으로 표시하려는 정당한 이익에 근거해요(GDPR 제6조 제1항 (f)호). 위치 권한이 꺼져 있을 때만 사용되는, 시간대 설정에서 얻은 대략적인 장소는 사용자가 있는 곳과 대략 일치하는 하늘을 보여 주려는 정당한 이익에 근거해요(GDPR 제6조 제1항 (f)호). 이러한 이익을 사용자의 이익과 비교 형량할 때, 조회 매개변수나 도시 이름만 전송되고 좌표, 식별자 또는 앱에 입력한 내용은 절대 전송되지 않는다는 점, 그리고 직접 장소를 선택하면 언제든지 시간대 조회를 피할 수 있다는 점을 고려했어요. 사용자는 언제든지 이 처리에 반대할 수 있어요.\n\n이와 별도로, 기기의 정보에 대한 접근은 독일 법률(TDDDG 제25조)의 적용을 받아요. 앱은 사용자가 요청한 기능, 즉 사용자의 장소에 맞는 하늘과 시각을 표시하고 선택 사항을 기억하는 데 반드시 필요하기 때문에만 시간대 설정을 읽고 설정을 기기에 저장해요(TDDDG 제25조 제2항 제2호).\n\n사용자는 자신의 데이터에 대한 열람, 정정, 삭제 권리, 처리의 제한 또는 처리에 대한 반대 권리, 데이터 이동권을 가져요. 개발자는 기기에 저장된 데이터를 포함해 사용자의 데이터를 받지 않고 접근할 수도 없으므로, 제공업체의 서버 로그에 관한 요청은 해당 제공업체에 보내는 것이 가장 좋아요. 당사에 문의하면 도와드릴게요. 또한 데이터 보호 감독 기관, 특히 거주 국가의 감독 기관에 민원을 제기할 수 있어요."
+   ],
+   [
+    "미국에서의 권리",
+    "개발자는 캘리포니아 소비자 개인정보 보호법(CCPA) 및 기타 미국 주 개인정보 보호법에서 정의하는 의미로 개인 정보를 판매하거나 공유하지 않으며, 맞춤형 광고에 사용하지 않아요. 앱이 사용자를 추적하지 않으므로 추적 금지(Do Not Track) 신호에 다르게 반응하지 않아요. NEO Tracker는 교사를 포함해 천문학에 관심 있는 일반 대중을 위해 만들어졌으며, 13세 미만 아동을 대상으로 하지 않아요. 수업 활동은 교사를 위한 수업 자료이며, 표시된 연령은 적합한 학년 수준이에요. 개발자는 아동을 포함해 누구로부터도 개인 정보를 받지 않아요. 계정과 분석 기능이 없으며, 앱에 입력한 내용은 기기에만 남아요. 위에서 설명한 것처럼 앱의 요청은 앱이 연결하는 서비스에 기기의 IP 주소를 노출하며, 장소 이름을 찾기 위해 좌표가 Apple의 지도 서비스로 전송돼요."
+   ],
+   [
+    "연락처 및 변경 사항",
+    "NEO Tracker 책임자(GDPR에 따른 개인정보 처리 책임자): Maximilian Wojciechowski, 독일, contact.neotracker@gmail.com.\n\n이 방침이 변경되면 상단의 날짜가 업데이트돼요. 중요한 변경 사항은 앱 릴리스 노트에도 안내돼요."
+   ],
+   [
+    "NASA와 무관",
+    "NEO Tracker는 독립적인 교육용 앱이에요. NASA, JPL 및 기타 출처의 공개 데이터를 사용하지만 NASA 또는 JPL과 제휴 관계가 없으며 이들의 보증을 받지 않았어요."
+   ]
+  ],
+  "website_title": "이 웹사이트",
+  "website_text": "이 웹사이트는 GitHub Pages에서 호스팅되는 정적 페이지로 이루어져 있어요. 쿠키, 분석, 추적을 사용하지 않아요. GitHub는 페이지를 전송할 때 IP 주소 같은 기술 데이터를 기록할 수 있어요. 자세한 내용은 GitHub의 개인정보 보호정책을 참고하세요.",
+  "contact_title": "연락처",
+  "contact_text": "개인정보에 관해 궁금한 점이 있나요? <a href=\"{support}\">문의하기</a>.",
+  "translation_note": "이 문서는 번역본이에요. 내용이 다를 경우 영어 버전이 우선해요.",
+  "footer": "NEO Tracker는 독립적인 교육용 앱이며, NASA 또는 JPL과 제휴 관계가 없고 이들의 보증을 받지 않았어요.",
+  "home_title": "NEO Tracker",
+  "home_description": "NASA와 JPL의 실시간 데이터로 지구 근처의 소행성과 혜성을 따라가는 무료 iPhone 앱.",
+  "home_lead": "지구 곁을 지나가는 소행성과 혜성을 NASA와 JPL의 실시간 데이터로 따라가 보세요. 근지구천체에 대해 배울 수 있는 독립적인 무료 앱이에요.",
+  "cards": [
+   [
+    "근접 통과",
+    "이번 주와 향후 60일 동안 지구 곁을 지나가는 천체와 그 크기, 거리."
+   ],
+   [
+    "과학 실험실",
+    "충돌 계산기, 궤도 시뮬레이터, 퀴즈, 용어집, 수업 활동."
+   ],
+   [
+    "오늘 밤 하늘",
+    "오늘 밤 내 머리 위에 있는 것, 별자리, 태양계 3D 보기."
+   ],
+   [
+    "우주 뉴스",
+    "최신 우주 비행 뉴스. NASA의 기사는 전문을 읽을 수 있어요."
+   ]
+  ],
+  "no_tracking": "계정 없음, 광고 없음, 추적 없음.",
+  "app_languages": "앱은 한국어, 영어, 독일어, 스페인어, 프랑스어, 이탈리아어, 폴란드어, 네덜란드어, 포르투갈어(브라질), 일본어로 제공돼요.",
+  "support_title": "지원",
+  "support_lead": "NEO Tracker iPhone 앱 도움말.",
+  "support_contact": "버그를 발견했거나 질문이나 아이디어가 있나요? <a href=\"{issues}\">GitHub에 이슈를 등록해 주세요</a>. iPhone 모델, iOS 버전, 문제가 생겼을 때 무엇을 하고 있었는지 함께 적어 주세요. GitHub 계정이 없다면 <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>으로 이메일을 보내 주세요.",
+  "faq_title": "자주 묻는 질문",
+  "faq": [
+   [
+    "이게 공식 경보인가요?",
+    "아니요. 근접 통과는 플라이바이예요. 소행성은 지구 곁을 지나 계속 날아가요. 앱은 NASA의 사실 정보와, 해당되는 경우 NASA Sentry 시스템의 공식 충돌 등급을 보여 줘요. 실제 충돌 평가는 NASA의 CNEOS와 ESA의 NEO Coordination Centre를 참고하세요."
+   ],
+   [
+    "데이터는 어디에서 오나요?",
+    "공개 서비스에서 가져와요: NASA NeoWs와 APOD, NASA/JPL Solar System Dynamics API, Wikipedia, Spaceflight News API. 근접 통과 데이터는 이 웹사이트에 매시간 복사되는 NASA NeoWs 데이터에서 가져오며, 앱이 NeoWs에 직접 접속하지는 않아요. 모든 데이터 제공자는 <a href=\"{privacy}\">개인정보 처리방침</a>에 나와 있어요."
+   ],
+   [
+    "피드를 불러오지 못했다고 나오는 이유는 무엇인가요?",
+    "실시간 데이터에는 인터넷 연결이 필요하고, 제공자가 요청 횟수를 제한하기도 해요. 앱은 마지막으로 불러온 데이터를 보여 줘요. 나중에 아래로 당겨서 다시 시도해 보세요."
+   ],
+   [
+    "앱에서 뉴스 기사 전문을 읽을 수 있나요?",
+    "NASA의 기사는 앱 안에서 전문이 열려요. 다른 뉴스 사이트의 기사는 앱 안의 Safari에서 해당 언론사 웹사이트로 열려요."
+   ],
+   [
+    "앱이 내 데이터를 수집하나요?",
+    "아니요. 계정, 분석, 광고, 추적이 없어요. <a href=\"{privacy}\">개인정보 처리방침</a>을 참고하세요."
+   ]
+  ],
+  "nav_features": "기능",
+  "nav_week": "이번 주",
+  "hero_eyebrow": "근지구천체 알아보기",
+  "hero_title": "지구 곁을 <em>지나가는</em> 천체를 알아보세요.",
+  "soon": "App Store에서 다운로드",
+  "theme": "라이트 또는 다크 전환",
+  "free_iphone": "무료 · iPhone",
+  "hero_cta": "이번 주 근접 통과 보기",
+  "hero_alt": "하늘을 가로지르는 소행성 경로를 보여 주는 NEO Tracker의 하늘 보기와, 그 뒤의 근접 통과 목록",
+  "week_kicker": "NASA 실시간 · 매시간 업데이트",
+  "week_title": "이번 주 근접 통과",
+  "week_lead": "현재 NASA 데이터에 있는 모든 소행성을 날짜와 지구로부터의 거리에 따라 보여 줘요.",
+  "week_loading": "이번 주 데이터를 불러오는 중…",
+  "week_error": "지금은 실시간 데이터를 불러올 수 없어요. 나중에 다시 시도해 주세요.",
+  "stat_count": "이번 주 천체",
+  "stat_closest": "최근접 통과",
+  "stat_hazardous": "잠재적 위험",
+  "stat_fastest": "가장 빠름",
+  "earth": "지구",
+  "moon": "달",
+  "geo": "정지 궤도 위성",
+  "axis": "통과 거리(LD)",
+  "legend_hazard": "잠재적 위험",
+  "legend_other": "기타 소행성",
+  "legend_size": "점이 클수록 큰 천체",
+  "table_title": "앞으로 남은 최근접 통과",
+  "col_object": "천체",
+  "col_date": "최근접 시각",
+  "col_distance": "거리",
+  "col_speed": "속도",
+  "col_size": "크기",
+  "data_updated": "NASA 데이터 복사: {time}",
+  "week_note": "이 정보는 학습용으로 보여 주는 NASA의 예측이에요. 여기 있는 어떤 내용도 공식 경보가 아니에요. 공식 정보는 NASA CNEOS와 ESA의 NEO Coordination Centre를 참고하세요.",
+  "features_kicker": "앱 살펴보기",
+  "features_title": "주머니 속 천문대",
+  "features_lead": "실제 데이터를 바탕으로 알기 쉽게 설명한 다섯 가지 공간.",
+  "features": [
+   [
+    "하늘 보기",
+    "휴대폰을 하늘로 향해 보세요",
+    "밤에 iPhone을 하늘로 들면 NEO Tracker가 지금 보고 있는 것의 이름을 알려 줘요: 행성, 밝은 별, 별자리, 근처를 지나가는 소행성. 위치는 현재 위치와 기기가 향한 방향으로 iPhone에서 계산돼요.",
+    "런던 하늘을 가로지르는 소행성 2008 BX2의 경로를 날짜와 함께 보여 주는 하늘 보기",
+    "토성을 향한 하늘 보기. 빛이 도달하는 시간으로 나타낸 거리와 고래자리 그림"
+   ],
+   [
+    "근접 통과",
+    "모든 플라이바이를 한눈에",
+    "이번 주와 향후 60일간의 근접 통과: 각 천체의 거리, 속도, 크기, 밝기, NASA의 PHA 분류, 그리고 해당되는 경우 JPL Sentry 시스템의 공식 충돌 등급.",
+    "거리, 속도, 지름이 표시된 이번 주 근접 통과 목록",
+    "통과 거리, 크기, NASA JPL Sentry 시스템의 공식 충돌 평가가 표시된 소행성 5693(1993 EA)"
+   ],
+   [
+    "과학 실험실",
+    "물리를 직접 계산해 보세요",
+    "궤도 시뮬레이터에서 소행성의 궤도를 바꿔 보거나, 크기·속도·재질을 골라 충돌 계산기가 에너지를 한 줄씩 계산하는 과정을 확인해 보세요. 퀴즈, 용어집, 수업 활동도 있어요.",
+    "소행성 궤도를 조절하는 슬라이더가 있는 궤도 시뮬레이터",
+    "계산 과정을 단계별로 보여 주는 충돌 에너지 계산기"
+   ],
+   [
+    "오늘 밤 하늘",
+    "오늘 밤 하늘에는 무엇이 있을까요",
+    "오늘 밤 내 머리 위에 있는 것, 별자리와 그 이야기, NASA의 오늘의 천체 사진, 태양계 3D 보기.",
+    "런던에서 지금 보이는 천체를 관측 등급과 함께 보여 주는 '오늘 밤 하늘'",
+    "별자리 그림, 별 이름, 정보가 표시된 오리온자리"
+   ],
+   [
+    "우주 뉴스",
+    "최신 소식을 놓치지 마세요",
+    "검색과 뉴스 사이트별 필터를 갖춘 최신 우주 비행 뉴스. NASA의 기사는 앱 안에서 전문을 읽을 수 있어요. 영어가 아닌 언어에서는 헤드라인과 기사가 기기에서 자동으로 번역돼요(iOS 18 이상).",
+    "뉴스 사이트별 필터가 있는 우주 뉴스"
+   ]
+  ],
+  "data_kicker": "오픈 데이터",
+  "data_title": "열린 과학으로 만든 앱",
+  "data_lead": "앱의 모든 내용은 무료 공개 서비스에서 가져와요. 근접 통과 데이터는 한 시간에 한 번 NASA에서 복사해 이 웹사이트에서 제공하므로, 앱이 NASA에 요청하는 횟수가 줄어들어요.",
+  "sources": [
+   [
+    "NASA NeoWs",
+    "근접 통과, 크기, 위험 분류"
+   ],
+   [
+    "NASA/JPL Solar System Dynamics",
+    "궤도와 천체 정보"
+   ],
+   [
+    "JPL Horizons",
+    "하늘 보기를 위한 정밀한 위치"
+   ],
+   [
+    "NASA APOD",
+    "오늘의 천체 사진"
+   ],
+   [
+    "Wikipedia",
+    "행성과 별에 관한 정보와 사진"
+   ],
+   [
+    "Spaceflight News API",
+    "우주 비행 뉴스"
+   ]
+  ],
+  "promise_title": "팔기 위해서가 아니라 배우기 위해 만든 앱",
+  "promises": [
+   [
+    "계정 없음",
+    "앱을 열고 바로 시작하세요. 가입할 것이 없어요."
+   ],
+   [
+    "광고 없음, 추적 없음",
+    "앱에서도 이 웹사이트에서도 분석, 광고, 프로필이 없어요."
+   ],
+   [
+    "무료",
+    "모든 기능을 무료로."
+   ]
+  ],
+  "footer_issues": "GitHub에서 문제 신고",
+  "skip": "본문으로 건너뛰기",
+  "chart_title": "지구로부터의 거리",
+  "chart_help": "각 행은 UTC 기준 하루예요. 마우스를 올리거나, 탭하거나, Tab 키로 천체를 살펴보세요.",
+  "week_unit": "1 LD = 384,400 km · 지구에서 달까지의 거리"
  }
 }
