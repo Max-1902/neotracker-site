@@ -173,7 +173,7 @@ def page(lang, name, title, description, main, head_band=""):
 
 def phone(up, img, alt, cls="phone", eager=False):
     loading = 'fetchpriority="high"' if eager else 'loading="lazy"'
-    return (f'<figure class="{cls}"><img src="{up}images/{img}" alt="{html.escape(alt)}" width="540" height="1079" '
+    return (f'<figure class="{cls}"><img src="{up}images/{img}" alt="{html.escape(alt)}" width="600" height="1224" '
             f'{loading} decoding="async"></figure>')
 
 

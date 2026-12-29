@@ -16,7 +16,7 @@
   --bg: #0B0D12; --surface: #12151C; --text: #F3F4F6; --text-2: #A3A9B5; --text-3: #8A909C;
   --line: #232833; --line-2: #343B48;
   --btn-bg: #F3F4F6; --btn-text: #0B0D12; --accent: #34D399; --haz: #FBBF24;
-  --nav-bg: rgba(11,13,18,.85); --bezel: #1A2030;
+  --nav-bg: rgba(11,13,18,.85);
   color-scheme: dark;
 }
 @media (prefers-color-scheme: light) {
@@ -24,7 +24,7 @@
     --bg: #FAFAFA; --surface: #FFFFFF; --text: #111827; --text-2: #4B5563; --text-3: #6B7280;
     --line: #E5E7EB; --line-2: #D1D5DB;
     --btn-bg: #0F172A; --btn-text: #FFFFFF; --accent: #047857; --haz: #B45309;
-    --nav-bg: rgba(250,250,250,.88); --bezel: #0F172A;
+    --nav-bg: rgba(250,250,250,.88);
     color-scheme: light;
   }
 }
@@ -32,7 +32,7 @@
   --bg: #FAFAFA; --surface: #FFFFFF; --text: #111827; --text-2: #4B5563; --text-3: #6B7280;
   --line: #E5E7EB; --line-2: #D1D5DB;
   --btn-bg: #0F172A; --btn-text: #FFFFFF; --accent: #047857; --haz: #B45309;
-  --nav-bg: rgba(250,250,250,.88); --bezel: #0F172A;
+  --nav-bg: rgba(250,250,250,.88);
   color-scheme: light;
 }
 :root {
@@ -139,12 +139,9 @@ a.store:hover { opacity: .88; }
 .orbit .spin { display: none; }
 .orbit .rock { fill: var(--amber); }
 
-.phone {
-  margin: 0; position: absolute; width: clamp(190px, 21vw, 250px); aspect-ratio: 540 / 1079; padding: 7px; border-radius: 40px;
-  background: var(--bezel); box-shadow: 0 0 0 1px var(--line);
-}
-.phone img { width: 100%; height: 100%; object-fit: cover; border-radius: 33px; }
-.hero .phone { box-shadow: 0 0 0 1px var(--line), 0 32px 64px -24px rgba(0,0,0,.45); }
+.phone { margin: 0; position: absolute; width: clamp(190px, 21vw, 250px); aspect-ratio: 600 / 1224; }
+.phone img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.hero .phone { filter: drop-shadow(0 26px 30px rgba(0,0,0,.45)); }
 .hero .front { left: 46%; top: 2%; z-index: 2; }
 .hero .back { left: 10%; top: 12%; opacity: .5; }
 
@@ -286,8 +283,7 @@ td.name .hz { display: inline-block; width: 7px; height: 7px; border-radius: 50%
   .top nav > a { padding: 7px 8px; font-size: 13.5px; }
   .top .brand span { display: none; }
   .hero-art { height: 400px; }
-  .hero .phone { width: 172px; border-radius: 30px; padding: 5px; }
-  .hero .phone img { border-radius: 25px; }
+  .hero .phone { width: 172px; }
   .hero .front { left: auto; right: 2%; }
   .hero .back { left: 2%; }
   .store, .ghost { width: 100%; justify-content: center; }
@@ -295,8 +291,6 @@ td.name .hz { display: inline-block; width: 7px; height: 7px; border-radius: 50%
   .log li { grid-template-columns: 1fr; gap: 2px; }
   .foot-in { grid-template-columns: 1fr; }
   .foot-links { justify-content: flex-start; }
-  .shots .phone { border-radius: 30px; padding: 5px; }
-  .shots .phone img { border-radius: 25px; }
 }
 
 @media print {
