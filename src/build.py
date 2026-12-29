@@ -208,7 +208,7 @@ def home(lang):
     up = "" if lang == "en" else "../"
     strings = {k: t[k] for k in ("week_loading", "week_error", "stat_count", "stat_closest", "stat_hazardous", "stat_fastest",
                                  "earth", "moon", "geo", "axis", "col_object", "col_date", "col_distance", "col_speed",
-                                 "col_size", "data_updated", "legend_hazard")}
+                                 "col_size", "data_updated", "legend_hazard", "chart_title", "chart_help", "week_title")}
     features = []
     for i, (fid, f, shots) in enumerate(zip(FEATURE_IDS, t["features"], SHOTS)):
         kicker, title, text, *alts = f
@@ -234,12 +234,19 @@ def home(lang):
     <div class="live" data-week="{up}data/v1/week.json">
       <dl class="stats" hidden></dl>
       <div class="chart-card">
+        <div class="chart-heading">
+          <h3>{html.escape(t["chart_title"])}</h3>
+          <p data-chart-range></p>
+        </div>
         <div class="chart"><p class="status">{html.escape(t["week_loading"])}</p></div>
+        <p class="chart-help" id="chart-help">{html.escape(t["chart_help"])}</p>
+        <div class="chart-detail" hidden></div>
         <ul class="legend">
           <li><span class="sw haz"></span>{html.escape(t["legend_hazard"])}</li>
           <li><span class="sw"></span>{html.escape(t["legend_other"])}</li>
           <li><span class="sw size"></span>{html.escape(t["legend_size"])}</li>
         </ul>
+        <p class="chart-unit">{html.escape(t["week_unit"])}</p>
       </div>
       <div class="table-wrap" hidden>
         <h3>{html.escape(t["table_title"])}</h3>

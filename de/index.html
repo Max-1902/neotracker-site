@@ -15,7 +15,7 @@
 <link rel="icon" href="../icon.png">
 <link rel="apple-touch-icon" href="../icon.png">
 <link rel="preload" href="../fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css?v=1080481337">
+<link rel="stylesheet" href="../style.css?v=f036107f85">
 <link rel="alternate" hreflang="en" href="../">
 <link rel="alternate" hreflang="de" href="../de/">
 <link rel="alternate" hreflang="pl" href="../pl/">
@@ -72,17 +72,24 @@ document.addEventListener("click", function (e) {
     <header class="sec-head">
       <p class="kicker"><span class="pulse" aria-hidden="true"></span>Live von der NASA · stündlich aktualisiert</p>
       <h2 id="week-title">Die Vorbeiflüge dieser Woche</h2>
-      <p class="sec-lead">Jeder Asteroid, den die NASA diese Woche an der Erde erwartet, eingeordnet nach seinem Abstand. Eine Monddistanz (LD) ist die Entfernung zum Mond, etwa 384.400 km.</p>
+      <p class="sec-lead">Alle Asteroiden im aktuellen NASA-Datensatz, nach Datum und Abstand zur Erde.</p>
     </header>
     <div class="live" data-week="../data/v1/week.json">
       <dl class="stats" hidden></dl>
       <div class="chart-card">
+        <div class="chart-heading">
+          <h3>Abstand zur Erde</h3>
+          <p data-chart-range></p>
+        </div>
         <div class="chart"><p class="status">Daten dieser Woche werden geladen…</p></div>
+        <p class="chart-help" id="chart-help">Jede Zeile ist ein Tag in UTC. Mit Maus, Tippen oder Tab ein Objekt erkunden.</p>
+        <div class="chart-detail" hidden></div>
         <ul class="legend">
           <li><span class="sw haz"></span>Potenziell gefährlich</li>
           <li><span class="sw"></span>Andere Asteroiden</li>
           <li><span class="sw size"></span>Größerer Punkt, größeres Objekt</li>
         </ul>
+        <p class="chart-unit">1 LD = 384.400 km · der Abstand von der Erde zum Mond</p>
       </div>
       <div class="table-wrap" hidden>
         <h3>Die nächsten Vorbeiflüge, die noch kommen</h3>
@@ -91,7 +98,7 @@ document.addEventListener("click", function (e) {
       <p class="fine"><span data-updated></span> Das sind Vorhersagen der NASA, gezeigt zum Lernen. Nichts davon ist eine offizielle Warnung; dafür gibt es NASA CNEOS und das NEO Coordination Centre der ESA.</p>
     </div>
   </div>
-  <script type="application/json" id="week-strings">{"week_loading": "Daten dieser Woche werden geladen…", "week_error": "Die Live-Daten können gerade nicht geladen werden. Bitte versuche es später noch einmal.", "stat_count": "Objekte diese Woche", "stat_closest": "nächster Vorbeiflug", "stat_hazardous": "potenziell gefährlich", "stat_fastest": "am schnellsten", "earth": "Erde", "moon": "Mond", "geo": "Geostationäre Satelliten", "axis": "Abstand in Monddistanzen (logarithmisch)", "col_object": "Objekt", "col_date": "Größte Annäherung", "col_distance": "Abstand", "col_speed": "Tempo", "col_size": "Größe", "data_updated": "NASA-Daten kopiert {time}", "legend_hazard": "Potenziell gefährlich"}</script>
+  <script type="application/json" id="week-strings">{"week_loading": "Daten dieser Woche werden geladen…", "week_error": "Die Live-Daten können gerade nicht geladen werden. Bitte versuche es später noch einmal.", "stat_count": "Objekte diese Woche", "stat_closest": "nächster Vorbeiflug", "stat_hazardous": "potenziell gefährlich", "stat_fastest": "am schnellsten", "earth": "Erde", "moon": "Mond", "geo": "Geostationäre Satelliten", "axis": "Abstand (LD)", "col_object": "Objekt", "col_date": "Größte Annäherung", "col_distance": "Abstand", "col_speed": "Tempo", "col_size": "Größe", "data_updated": "NASA-Daten kopiert {time}", "legend_hazard": "Potenziell gefährlich", "chart_title": "Abstand zur Erde", "chart_help": "Jede Zeile ist ein Tag in UTC. Mit Maus, Tippen oder Tab ein Objekt erkunden.", "week_title": "Die Vorbeiflüge dieser Woche"}</script>
 </section>
 
 <section class="features" id="features" aria-labelledby="features-title">
@@ -177,6 +184,6 @@ document.addEventListener("click", function (e) {
     <p class="foot-note">NEO Tracker ist eine unabhängige Lern-App und nicht mit der NASA oder dem JPL verbunden oder von ihnen unterstützt.</p>
   </div>
 </footer>
-<script src="../site.js?v=e3308bf8c9" defer></script>
+<script src="../site.js?v=f17b3ca9c2" defer></script>
 </body>
 </html>

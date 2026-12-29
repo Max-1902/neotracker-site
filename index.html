@@ -15,7 +15,7 @@
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=1080481337">
+<link rel="stylesheet" href="style.css?v=f036107f85">
 <link rel="alternate" hreflang="en" href="./">
 <link rel="alternate" hreflang="de" href="de/">
 <link rel="alternate" hreflang="pl" href="pl/">
@@ -82,17 +82,24 @@
     <header class="sec-head">
       <p class="kicker"><span class="pulse" aria-hidden="true"></span>Live from NASA · refreshed hourly</p>
       <h2 id="week-title">This week&#x27;s flybys</h2>
-      <p class="sec-lead">Every asteroid NASA expects to pass Earth this week, placed by how close it comes. One lunar distance (LD) is the distance to the Moon, about 384,400 km.</p>
+      <p class="sec-lead">Every asteroid in the current NASA feed, mapped by date and distance from Earth.</p>
     </header>
     <div class="live" data-week="data/v1/week.json">
       <dl class="stats" hidden></dl>
       <div class="chart-card">
+        <div class="chart-heading">
+          <h3>Distance from Earth</h3>
+          <p data-chart-range></p>
+        </div>
         <div class="chart"><p class="status">Loading this week&#x27;s data…</p></div>
+        <p class="chart-help" id="chart-help">Each row is one day in UTC. Hover, tap or use Tab to inspect an object.</p>
+        <div class="chart-detail" hidden></div>
         <ul class="legend">
           <li><span class="sw haz"></span>Potentially hazardous</li>
           <li><span class="sw"></span>Other asteroids</li>
           <li><span class="sw size"></span>Bigger dot, bigger object</li>
         </ul>
+        <p class="chart-unit">1 LD = 384,400 km · the distance from Earth to the Moon</p>
       </div>
       <div class="table-wrap" hidden>
         <h3>Closest passes still to come</h3>
@@ -101,7 +108,7 @@
       <p class="fine"><span data-updated></span> These are NASA&#x27;s predictions, shown for learning. Nothing here is an official warning; for that, see NASA CNEOS and ESA&#x27;s NEO Coordination Centre.</p>
     </div>
   </div>
-  <script type="application/json" id="week-strings">{"week_loading": "Loading this week's data…", "week_error": "The live data can't be loaded right now. Please try again later.", "stat_count": "objects this week", "stat_closest": "closest pass", "stat_hazardous": "potentially hazardous", "stat_fastest": "fastest", "earth": "Earth", "moon": "Moon", "geo": "Geostationary satellites", "axis": "Miss distance in lunar distances (log scale)", "col_object": "Object", "col_date": "Closest approach", "col_distance": "Distance", "col_speed": "Speed", "col_size": "Size", "data_updated": "NASA data copied {time}", "legend_hazard": "Potentially hazardous"}</script>
+  <script type="application/json" id="week-strings">{"week_loading": "Loading this week's data…", "week_error": "The live data can't be loaded right now. Please try again later.", "stat_count": "objects this week", "stat_closest": "closest pass", "stat_hazardous": "potentially hazardous", "stat_fastest": "fastest", "earth": "Earth", "moon": "Moon", "geo": "Geostationary satellites", "axis": "Miss distance (LD)", "col_object": "Object", "col_date": "Closest approach", "col_distance": "Distance", "col_speed": "Speed", "col_size": "Size", "data_updated": "NASA data copied {time}", "legend_hazard": "Potentially hazardous", "chart_title": "Distance from Earth", "chart_help": "Each row is one day in UTC. Hover, tap or use Tab to inspect an object.", "week_title": "This week's flybys"}</script>
 </section>
 
 <section class="features" id="features" aria-labelledby="features-title">
@@ -187,6 +194,6 @@
     <p class="foot-note">NEO Tracker is an independent educational app, not affiliated with or endorsed by NASA or JPL.</p>
   </div>
 </footer>
-<script src="site.js?v=e3308bf8c9" defer></script>
+<script src="site.js?v=f17b3ca9c2" defer></script>
 </body>
 </html>

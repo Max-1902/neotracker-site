@@ -2,7 +2,7 @@
    Same look as maximilianwojciechowski.com: Inter, a plain background, rounded cards, pill buttons, green accent,
    light and dark themes (follows the device; the toggle choice is remembered like the language).
    Inter is self-hosted in fonts/ (SIL Open Font License), so no requests leave this site.
-   The flyby chart stays a dark "night" card in both themes. */
+   The flyby chart follows the page theme. */
 
 @font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap;
   src: url(fonts/inter-latin-wght-normal.woff2) format("woff2-variations");
@@ -36,9 +36,9 @@
   color-scheme: light;
 }
 :root {
-  /* The flyby chart: always a dark card */
+  /* Hero accents */
   --night: #0B0D12; --night-text: #F4F4F5; --night-2nd: #A1A1AA; --night-line: rgba(255,255,255,.1);
-  --amber: #FBBF24; --chart-bg: #0F172A;
+  --amber: #FBBF24;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
@@ -151,57 +151,93 @@ main > section { padding: clamp(72px, 10vw, 112px) 0; overflow-x: clip; border-t
 .sec-head h2, .promise h2 { font-size: clamp(28px, 3.6vw, 40px); line-height: 1.15; text-wrap: balance; }
 .sec-lead { margin: 16px 0 0; font-size: 16px; color: var(--text-2); max-width: 40em; }
 
-/* ---------- Live week ---------- */
-.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0 0 16px; }
-.stats div { background: var(--surface); padding: 16px 18px; min-width: 0; border: 1px solid var(--line); border-radius: 16px; }
-.stats dt { font-size: 13px; color: var(--text-2); }
-.stats dd { margin: 6px 0 0; font-size: clamp(24px, 2.6vw, 30px); font-weight: 700; line-height: 1.1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
-.stats dd small { display: block; margin-top: 6px; font-size: 13px; font-weight: 400; letter-spacing: 0; color: var(--text-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.stats .haz dd { color: var(--haz); }
-
-.chart-card { position: relative; background: var(--chart-bg); color: var(--night-text); border: 1px solid var(--line); border-radius: 18px; padding: 22px 22px 16px; }
+/* ---------- Live week: a dated observation chart ---------- */
+.week .sec-head { max-width: none; margin-bottom: 36px; }
+.week .kicker { letter-spacing: .09em; font-size: 11px; }
+.week .sec-lead { max-width: 42em; }
+.week .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 0 0 40px; padding: 24px 0 0; border-top: 1px solid var(--text); }
+.week .stats[hidden] { display: none; }
+.stats > div { min-width: 0; padding: 0 24px; border-left: 1px solid var(--line); }
+.stats > div:first-child { padding-left: 0; border-left: 0; }
+.stats > div:last-child { padding-right: 0; }
+.stats dt { color: var(--text-2); font-size: 12px; line-height: 1.5; }
+.stats dd { margin: 10px 0 0; font-size: clamp(26px, 3.2vw, 38px); font-weight: 500; line-height: 1.15; letter-spacing: -.055em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.stats dd small { display: block; min-height: 18px; margin-top: 8px; color: var(--text-3); font-size: 12px; font-weight: 400; letter-spacing: 0; white-space: normal; }
+.stats .stat-unit { font-size: 14px; letter-spacing: 0; color: var(--text-2); }
+.stats .haz dt::before { content: ''; display: inline-block; width: 5px; height: 5px; margin-right: 7px; background: var(--haz); transform: rotate(45deg); vertical-align: 2px; }
+.chart-card { position: relative; padding: 24px 28px 20px; border: 1px solid var(--line-2); border-radius: 4px; background: var(--surface); }
+.chart-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px 24px; margin-bottom: 20px; }
+.chart-heading h3 { font-size: 15px; font-weight: 600; letter-spacing: -.015em; }
+.chart-heading p { margin: 0; color: var(--text-3); font-size: 12px; font-variant-numeric: tabular-nums; }
 .chart { position: relative; min-height: 300px; }
 .chart svg { display: block; width: 100%; overflow: visible; }
-.chart .status { margin: 0; padding: 120px 0; text-align: center; font-size: 15px; color: var(--night-2nd); }
-.chart .tick { stroke: rgba(255,255,255,.08); }
-.chart .tick-l { fill: #83838C; font: 12px var(--sans); }
-.chart .axis-l { fill: #83838C; font: 600 10.5px var(--sans); letter-spacing: .1em; }
-.chart .ref { stroke: rgba(255,255,255,.35); stroke-dasharray: 3 5; }
-.chart .ref-l { fill: var(--night-text); font: 600 13px var(--sans); }
-.chart .dot { fill: #A1A1AA; fill-opacity: .85; stroke: #0B0C0E; stroke-width: 1; cursor: pointer; transition: fill-opacity .15s; }
-.chart .dot.haz { fill: var(--amber); fill-opacity: .95; }
-.chart .dot.past { fill-opacity: .3; }
-.chart .dot:hover, .chart .dot.on { fill-opacity: 1; stroke: #fff; stroke-width: 2; }
-.chart .earth { fill: url(#earthg); }
-.tip {
-  position: absolute; z-index: 3; pointer-events: none; min-width: 200px; max-width: 260px; padding: 12px 14px; border-radius: 14px;
-  background: rgba(29,31,37,.97); border: 1px solid rgba(255,255,255,.14); box-shadow: 0 16px 36px rgba(0,0,0,.5);
-  font-size: 13.5px; line-height: 1.5; color: var(--night-2nd);
-}
-.tip b { display: block; color: var(--night-text); font-size: 14px; font-weight: 600; margin-bottom: 4px; }
-.tip .tag { display: inline-block; margin-top: 6px; padding: 1px 8px; border-radius: 99px; background: rgba(251,191,36,.14); color: var(--amber); font-size: 12px; font-weight: 600; }
-.legend { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 14px 0 0; padding: 14px 0 0; list-style: none; border-top: 1px solid var(--night-line); font-size: 13.5px; color: var(--night-2nd); }
+.chart .status { margin: 0; padding: 120px 0; text-align: center; font-size: 14px; color: var(--text-2); }
+.chart .day-line, .chart .distance-line { stroke: var(--line); stroke-width: 1; }
+.chart .distance-line { stroke-dasharray: 2 4; }
+.chart .axis-line { stroke: var(--line-2); }
+.chart .today-band { fill: var(--text); fill-opacity: .035; }
+.chart .day-label, .chart .tick-l { fill: var(--text-3); font: 11px var(--sans); font-variant-numeric: tabular-nums; }
+.chart .day-label.is-today { fill: var(--text); font-weight: 600; }
+.chart .axis-l { fill: var(--text-2); font: 11px var(--sans); }
+.chart .moon-line { stroke: var(--text-3); stroke-dasharray: 3 4; stroke-opacity: .65; }
+.chart .ref-l { fill: var(--text-2); font: 11px var(--sans); }
+.chart .object { cursor: pointer; outline: none; }
+.chart .hit-area { fill: transparent; }
+.chart .dot { fill: var(--text-2); stroke: var(--surface); stroke-width: 1.5; }
+.chart .object.haz .dot { fill: var(--haz); }
+.chart .object.past .dot { fill-opacity: .45; }
+.chart .selection-ring { fill: none; stroke: var(--accent); stroke-width: 1.5; opacity: 0; pointer-events: none; }
+.chart .object.on .selection-ring, .chart .object:focus-visible .selection-ring { opacity: 1; }
+.chart .object.on .dot { fill-opacity: 1; }
+.chart-help { margin: 4px 0 20px; color: var(--text-3); font-size: 11px; }
+.chart-detail { display: grid; grid-template-columns: 1.15fr 1.5fr 1fr .8fr 1fr; gap: 16px; padding: 20px 0; min-height: 115px; border-block: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.chart-detail[hidden] { display: none; }
+.chart-detail > div { min-width: 0; }
+.chart-detail span, .chart-detail small { display: block; color: var(--text-3); font-size: 11px; }
+.chart-detail strong { display: block; margin-top: 5px; color: var(--text); font-size: 12px; font-weight: 500; }
+.chart-detail a { text-decoration: none; }
+.chart-detail a:hover { text-decoration: underline; }
+.chart-detail small { margin-top: 4px; }
+.chart-detail .detail-hazard { color: var(--haz); }
+.legend { display: flex; flex-wrap: wrap; gap: 10px 24px; margin: 18px 0 0; padding: 0; list-style: none; font-size: 11px; color: var(--text-2); }
 .legend li { display: inline-flex; align-items: center; gap: 8px; }
-.sw { width: 10px; height: 10px; border-radius: 50%; background: #A1A1AA; }
-.sw.haz { background: var(--amber); }
-.sw.size { width: 16px; height: 16px; background: none; border: 1.5px solid #A1A1AA; position: relative; margin-left: 10px; }
-.sw.size::after { content: ""; position: absolute; width: 6px; height: 6px; border-radius: 50%; background: #A1A1AA; left: -10px; top: 3.5px; }
-
-.table-wrap { margin-top: 32px; }
-.table-wrap h3 { font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--text-3); margin-bottom: 12px; }
-.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
-table { width: 100%; border-collapse: collapse; font-size: 14px; }
-th, td { padding: 13px 18px; text-align: left; white-space: nowrap; }
-th { font-size: 12px; font-weight: 600; color: var(--text-3); border-bottom: 1px solid var(--line); }
+.sw { flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--text-2); }
+.sw.haz { border-radius: 0; background: var(--haz); transform: rotate(45deg); }
+.sw.size { width: 11px; height: 11px; border: 1px solid var(--text-3); background: none; position: relative; margin-left: 6px; }
+.sw.size::after { content: ''; position: absolute; width: 4px; height: 4px; border-radius: 50%; background: var(--text-3); left: -7px; top: 3px; }
+.chart-unit { margin: 12px 0 0; color: var(--text-3); font-size: 11px; }
+.table-wrap { margin-top: 40px; }
+.table-wrap h3 { margin-bottom: 16px; font-size: 15px; font-weight: 600; letter-spacing: -.015em; }
+.scroll { overflow-x: auto; border-top: 1px solid var(--line-2); border-bottom: 1px solid var(--line-2); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { padding: 16px 18px; text-align: left; white-space: nowrap; }
+th:first-child, td:first-child { padding-left: 0; }
+th:last-child, td:last-child { padding-right: 0; }
+th { font-size: 11px; font-weight: 500; color: var(--text-3); border-bottom: 1px solid var(--line-2); }
 td { border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
 tr:last-child td { border-bottom: 0; }
-td.num { font-size: 14.5px; }
-td .sub { display: block; color: var(--text-3); font-size: 13px; }
-td.name a { color: var(--text); font-weight: 600; text-decoration: none; }
-td.name .hz { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--haz); margin-left: 8px; vertical-align: middle; }
-.bar { display: block; height: 3px; margin-top: 6px; border-radius: 2px; background: linear-gradient(90deg, var(--accent), transparent); }
-.fine { margin: 20px 0 0; font-size: 13.5px; color: var(--text-3); max-width: 62em; }
+tbody tr:hover { background: var(--surface); }
+td .sub { display: block; color: var(--text-3); font-size: 11px; margin-top: 2px; }
+td.name a { color: var(--text); font-weight: 500; text-decoration: none; }
+td.name a:hover { text-decoration: underline; }
+td.name .hz { display: inline-block; width: 5px; height: 5px; background: var(--haz); margin-left: 10px; transform: rotate(45deg); vertical-align: 2px; }
+.fine { margin: 20px 0 0; font-size: 12px; color: var(--text-3); max-width: 70em; }
 .fine [data-updated] { color: var(--text-2); }
+@media (max-width: 700px) {
+  .week .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 24px; margin-bottom: 32px; }
+  .stats > div { padding-inline: 20px; }
+  .stats > div:nth-child(3) { padding-left: 0; border-left: 0; }
+  .stats dd { font-size: 32px; }
+  .chart-card { padding: 20px 16px 16px; }
+  .chart-heading { flex-direction: column; gap: 5px; }
+  .chart-detail { grid-template-columns: repeat(3, minmax(0, 1fr)); min-height: 174px; gap: 16px 12px; }
+  .chart-detail .detail-object { grid-column: span 2; }
+  .chart-detail > div:nth-child(2) { grid-column: 3; grid-row: 1; }
+}
+@media (max-width: 380px) {
+  .chart-card { padding-inline: 10px; }
+  .chart-detail strong { font-size: 11px; }
+}
 
 /* ---------- Features ---------- */
 .feature { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: clamp(28px, 6vw, 80px); padding: clamp(28px, 4vw, 48px) 0; }
@@ -287,7 +323,6 @@ td.name .hz { display: inline-block; width: 7px; height: 7px; border-radius: 50%
   .hero .front { left: auto; right: 2%; }
   .hero .back { left: 2%; }
   .store, .ghost { width: 100%; justify-content: center; }
-  .chart-card { padding: 16px 14px 12px; border-radius: 14px; margin: 0 -6px; }
   .log li { grid-template-columns: 1fr; gap: 2px; }
   .foot-in { grid-template-columns: 1fr; }
   .foot-links { justify-content: flex-start; }

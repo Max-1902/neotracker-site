@@ -42,7 +42,6 @@
   var S = JSON.parse(stringsEl.textContent);
   var chartEl = live.querySelector(".chart");
   var NS = "http://www.w3.org/2000/svg";
-  var KM_PER_LD = 384400;
 
   function nf(v, digits) {
     return new Intl.NumberFormat(lang, { maximumFractionDigits: digits, minimumFractionDigits: digits }).format(v);
@@ -54,9 +53,10 @@
     return n;
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
-  function fmtDate(ms, withYear) {
+  function fmtDate(ms, withYear, utc) {
     var o = { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" };
     if (withYear) o.year = "numeric";
+    if (utc) { o.timeZone = "UTC"; o.timeZoneName = "short"; }
     try { return new Intl.DateTimeFormat(lang, o).format(new Date(ms)); } catch (e) { return new Date(ms).toISOString(); }
   }
   function sizeText(o) { return nf(o.dmin, 0) + "–" + nf(o.dmax, 0) + " m"; }
@@ -90,8 +90,6 @@
     return out;
   }
 
-  function hash(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0) / 4294967295; }
-
   function renderStats(list) {
     var closest = list.reduce(function (a, b) { return b.ld < a.ld ? b : a; });
     var fastest = list.reduce(function (a, b) { return b.v > a.v ? b : a; });
@@ -101,7 +99,7 @@
       "<div><dt>" + esc(S.stat_count) + "</dt><dd>" + nf(list.length, 0) + "</dd></div>" +
       "<div><dt>" + esc(S.stat_closest) + "</dt><dd>" + ldText(closest.ld) + "<small>" + esc(closest.name) + "</small></dd></div>" +
       '<div class="haz"><dt>' + esc(S.stat_hazardous) + "</dt><dd>" + nf(haz, 0) + "</dd></div>" +
-      "<div><dt>" + esc(S.stat_fastest) + "</dt><dd>" + nf(fastest.v, 1) + "<small>km/s · " + esc(fastest.name) + "</small></dd></div>";
+      "<div><dt>" + esc(S.stat_fastest) + "</dt><dd>" + nf(fastest.v, 1) + '<span class="stat-unit"> km/s</span><small>' + esc(fastest.name) + "</small></dd></div>";
     dl.hidden = false;
 
     var hl = document.querySelector("[data-live]");
@@ -114,105 +112,119 @@
   function renderChart(list) {
     var W = chartEl.clientWidth || 800;
     var narrow = W < 560;
-    var H = narrow ? 340 : 320;
-    var padL = narrow ? 38 : 70, padR = 14, top = 34, bottom = 46;
-    // Start just inside the closest pass, but always keep the Moon on the chart
-    var closestLD = Math.min.apply(null, list.map(function (o) { return o.ld; }));
-    var minLD = Math.min(0.5, closestLD / 1.6), maxLD = Math.max(200, Math.max.apply(null, list.map(function (o) { return o.ld; })) * 1.1);
-    var lx0 = Math.log10(minLD), lx1 = Math.log10(maxLD);
-    function x(ld) { return padL + (Math.log10(Math.max(ld, minLD)) - lx0) / (lx1 - lx0) * (W - padL - padR); }
-    var bandTop = top + 10, bandH = H - top - bottom - 20;
-    var maxD = Math.max.apply(null, list.map(function (o) { return o.dmax; })) || 1;
-    function r(o) { return 2.6 + Math.sqrt(((o.dmin + o.dmax) / 2) / maxD) * (narrow ? 9 : 13); }
-
-    var svg = el("svg", { viewBox: "0 0 " + W + " " + H, width: W, height: H, "aria-hidden": "true" });
-    var defs = el("defs", {}, svg);
-    var grad = el("radialGradient", { id: "earthg", cx: "35%", cy: "35%" }, defs);
-    el("stop", { offset: "0%", "stop-color": "#9fd0ff" }, grad);
-    el("stop", { offset: "60%", "stop-color": "#2c6fd6" }, grad);
-    el("stop", { offset: "100%", "stop-color": "#0c2a66" }, grad);
-
-    // ticks
-    [0.1, 1, 10, 100, 1000].forEach(function (v) {
-      if (v < minLD || v > maxLD) return;
-      var X = x(v);
-      el("line", { x1: X, x2: X, y1: top, y2: H - bottom, class: "tick" }, svg);
-      var tl = el("text", { x: X, y: H - bottom + 18, "text-anchor": "middle", class: "tick-l" }, svg);
-      tl.textContent = nf(v, v < 1 ? 1 : 0);
-    });
-    var ax = el("text", { x: W - padR, y: H - 8, "text-anchor": "end", class: "axis-l" }, svg);
-    ax.textContent = S.axis;
-
-    // Earth at the left edge
-    var ex = narrow ? 16 : 30;
-    el("circle", { cx: ex, cy: bandTop + bandH / 2, r: narrow ? 11 : 17, class: "earth" }, svg);
-    var et = el("text", { x: ex, y: bandTop + bandH / 2 + (narrow ? 28 : 36), "text-anchor": "middle", class: "tick-l" }, svg);
-    et.textContent = S.earth;
-
-    // References: geostationary orbit and the Moon
-    [[42164 / KM_PER_LD, narrow ? "GEO" : S.geo], [1, S.moon]].forEach(function (ref, i) {
-      if (ref[0] < minLD) return;
-      var X = x(ref[0]);
-      el("line", { x1: X, x2: X, y1: top - 8, y2: H - bottom, class: "ref" }, svg);
-      var lt = el("text", { x: X + (i ? 6 : -6), y: top - 14, "text-anchor": i ? "start" : "end", class: "ref-l" }, svg);
-      lt.textContent = ref[1];
-    });
-    el("circle", { cx: x(1), cy: top - 8, r: 4.5, fill: "#d9dde8" }, svg);
-
-    // Dots: biggest first so small ones stay on top
-    var now = Date.now();
-    var sorted = list.slice().sort(function (a, b) { return b.dmax - a.dmax; });
-    var dots = [];
-    sorted.forEach(function (o) {
-      var c = el("circle", {
-        cx: x(o.ld).toFixed(1), cy: (bandTop + 8 + hash(o.id) * (bandH - 16)).toFixed(1), r: r(o).toFixed(1),
-        class: "dot" + (o.haz ? " haz" : "") + (o.t < now ? " past" : "")
-      }, svg);
-      c.__o = o;
-      dots.push(c);
-    });
-
-    chartEl.innerHTML = "";
-    chartEl.appendChild(svg);
-    var tip = document.createElement("div");
-    tip.className = "tip"; tip.hidden = true;
-    chartEl.appendChild(tip);
-
-    var active = null;
-    function show(c) {
-      if (active) active.classList.remove("on");
-      active = c; c.classList.add("on");
-      var o = c.__o;
-      tip.innerHTML = "<b>" + esc(o.name) + "</b>" + esc(fmtDate(o.t)) + "<br>" +
-        esc(S.col_distance) + ": " + ldText(o.ld) + " · " + kmText(o.km) + "<br>" +
-        esc(S.col_speed) + ": " + nf(o.v, 1) + " km/s<br>" +
-        esc(S.col_size) + ": " + sizeText(o) +
-        (o.haz ? '<br><span class="tag">' + esc(S.legend_hazard) + "</span>" : "");
-      tip.hidden = false;
-      var cx = +c.getAttribute("cx"), cy = +c.getAttribute("cy"), tw = tip.offsetWidth, th = tip.offsetHeight;
-      var left = Math.min(Math.max(cx - tw / 2, 0), W - tw);
-      var topY = cy - th - 16 < 0 ? cy + 18 : cy - th - 16;
-      tip.style.left = left + "px"; tip.style.top = topY + "px";
+    var dayMS = 86400000;
+    var dates = list.map(function (o) { return o.t; });
+    var firstDay = Math.floor(Math.min.apply(null, dates) / dayMS) * dayMS;
+    var lastDay = Math.floor(Math.max.apply(null, dates) / dayMS) * dayMS;
+    var dayCount = Math.round((lastDay - firstDay) / dayMS) + 1;
+    var rowH = narrow ? 44 : 40;
+    var top = 38, left = narrow ? 62 : 92, right = 18, bottom = 64;
+    var plotBottom = top + dayCount * rowH;
+    var H = plotBottom + bottom;
+    var maxLD = Math.max.apply(null, list.map(function (o) { return o.ld; }));
+    var roughStep = Math.max(maxLD, 1) / (narrow ? 3 : 5);
+    var magnitude = Math.pow(10, Math.floor(Math.log10(roughStep)));
+    var step = [1, 2, 5, 10].filter(function (v) { return v * magnitude >= roughStep; })[0] * magnitude;
+    var limit = Math.ceil(Math.max(maxLD, 1) / step) * step;
+    function x(ld) { return left + ld / limit * (W - left - right); }
+    function y(o) {
+      var day = Math.floor((o.t - firstDay) / dayMS);
+      var fraction = (o.t - firstDay - day * dayMS) / dayMS;
+      return top + day * rowH + 10 + fraction * (rowH - 20);
     }
-    function hide() { tip.hidden = true; if (active) active.classList.remove("on"); active = null; }
-    svg.addEventListener("pointerover", function (e) { if (e.target.__o) show(e.target); });
-    svg.addEventListener("pointerout", function (e) { if (e.target.__o && e.pointerType === "mouse") hide(); });
-    svg.addEventListener("click", function (e) { if (e.target.__o) show(e.target); else hide(); });
-    document.addEventListener("click", function (e) { if (!chartEl.contains(e.target)) hide(); });
+    var maxD = Math.max.apply(null, list.map(function (o) { return (o.dmin + o.dmax) / 2; })) || 1;
+    function r(o) { return 3 + Math.sqrt((o.dmin + o.dmax) / 2 / maxD) * (narrow ? 6 : 8); }
+    var closest = list.reduce(function (a, b) { return b.ld < a.ld ? b : a; });
+    var dayFormat = new Intl.DateTimeFormat(lang, { month: 'short', day: 'numeric', timeZone: 'UTC' });
+    var rangeFormat = new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+    live.querySelector('[data-chart-range]').textContent =
+      (rangeFormat.formatRange ? rangeFormat.formatRange(new Date(firstDay), new Date(lastDay)) :
+        rangeFormat.format(new Date(firstDay)) + ' – ' + rangeFormat.format(new Date(lastDay))) + ' · UTC';
+
+    var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H, width: W, height: H,
+      role: 'group', 'aria-label': S.chart_title, 'aria-describedby': 'chart-help' });
+    var now = Date.now();
+    var today = Math.floor(now / dayMS) * dayMS;
+    for (var i = 0; i < dayCount; i++) {
+      var time = firstDay + i * dayMS;
+      var rowTop = top + i * rowH;
+      if (time === today) el('rect', { x: left, y: rowTop, width: W - left - right, height: rowH, class: 'today-band' }, svg);
+      el('line', { x1: left, x2: W - right, y1: rowTop, y2: rowTop, class: 'day-line' }, svg);
+      var label = el('text', { x: left - 14, y: rowTop + rowH / 2 + 4, 'text-anchor': 'end', class: 'day-label' + (time === today ? ' is-today' : '') }, svg);
+      label.textContent = dayFormat.format(new Date(time));
+    }
+    el('line', { x1: left, x2: W - right, y1: plotBottom, y2: plotBottom, class: 'axis-line' }, svg);
+    for (var tick = 0; tick <= limit + step / 100; tick += step) {
+      var X = x(tick);
+      el('line', { x1: X, x2: X, y1: top, y2: plotBottom, class: 'distance-line' }, svg);
+      var tickLabel = el('text', { x: X, y: plotBottom + 22, 'text-anchor': 'middle', class: 'tick-l' }, svg);
+      tickLabel.textContent = nf(tick, step < 1 ? Math.ceil(-Math.log10(step)) : 0);
+    }
+    var axis = el('text', { x: W - right, y: H - 10, 'text-anchor': 'end', class: 'axis-l' }, svg);
+    axis.textContent = S.axis;
+    var earth = el('text', { x: left, y: H - 10, class: 'axis-l' }, svg);
+    earth.textContent = S.earth;
+    var moonX = x(1);
+    el('line', { x1: moonX, x2: moonX, y1: top - 8, y2: plotBottom, class: 'moon-line' }, svg);
+    var moon = el('text', { x: moonX + 8, y: top - 15, class: 'ref-l' }, svg);
+    moon.textContent = S.moon + ' · 1 LD';
+
+    var detail = live.querySelector('.chart-detail');
+    var active = null;
+    var selected = null;
+    function show(group) {
+      if (active) { active.classList.remove('on'); active.setAttribute('aria-pressed', 'false'); }
+      active = group;
+      group.classList.add('on');
+      group.setAttribute('aria-pressed', 'true');
+      var o = group.__o;
+      var name = o.url ? '<a href="' + esc(o.url) + '" rel="noopener">' + esc(o.name) + ' ↗</a>' : esc(o.name);
+      detail.innerHTML = '<div class="detail-object"><span>' + esc(S.col_object) + '</span><strong>' + name + '</strong>' +
+        (o.haz ? '<small class="detail-hazard">' + esc(S.legend_hazard) + '</small>' : '') + '</div>' +
+        '<div><span>' + esc(S.col_date) + '</span><strong>' + esc(fmtDate(o.t, false, true)) + '</strong></div>' +
+        '<div><span>' + esc(S.col_distance) + '</span><strong>' + ldText(o.ld) + '</strong><small>' + kmText(o.km) + '</small></div>' +
+        '<div><span>' + esc(S.col_speed) + '</span><strong>' + nf(o.v, 1) + ' km/s</strong></div>' +
+        '<div><span>' + esc(S.col_size) + '</span><strong>' + sizeText(o) + '</strong></div>';
+      detail.hidden = false;
+    }
+
+    // Both axes encode feed values. Marker area increases with estimated diameter.
+    list.slice().sort(function (a, b) { return a.t - b.t || a.ld - b.ld; }).forEach(function (o) {
+      var X = x(o.ld), Y = y(o), R = r(o);
+      var group = el('g', { class: 'object' + (o.haz ? ' haz' : '') + (o.t < now ? ' past' : ''),
+        tabindex: '0', role: 'button', 'aria-pressed': 'false',
+        'aria-label': o.name + ', ' + fmtDate(o.t, false, true) + ', ' + ldText(o.ld) + (o.haz ? ', ' + S.legend_hazard : '') }, svg);
+      group.__o = o;
+      el('circle', { cx: X, cy: Y, r: Math.max(12, R + 4), class: 'hit-area' }, group);
+      el('circle', { cx: X, cy: Y, r: R + 5, class: 'selection-ring' }, group);
+      if (o.haz) {
+        el('path', { d: 'M' + X + ',' + (Y - R) + 'L' + (X + R) + ',' + Y + 'L' + X + ',' + (Y + R) + 'L' + (X - R) + ',' + Y + 'Z', class: 'dot' }, group);
+      } else {
+        el('circle', { cx: X, cy: Y, r: R, class: 'dot' }, group);
+      }
+      group.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') show(group); });
+      group.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse' && selected) show(selected); });
+      group.addEventListener('focus', function () { selected = group; show(group); });
+      group.addEventListener('click', function () { selected = group; show(group); });
+      group.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selected = group; show(group); }
+      });
+      if (o === closest) selected = group;
+    });
+    chartEl.replaceChildren(svg);
+    show(selected);
   }
 
   function renderTable(list) {
     var now = Date.now();
     var upcoming = list.filter(function (o) { return o.t >= now; }).sort(function (a, b) { return a.ld - b.ld; }).slice(0, 8);
     if (!upcoming.length) return;
-    var maxLog = Math.log10(Math.max.apply(null, upcoming.map(function (o) { return o.ld; })) + 1);
     var rows = upcoming.map(function (o) {
       var name = o.url ? '<a href="' + esc(o.url) + '" rel="noopener">' + esc(o.name) + "</a>" : esc(o.name);
-      var w = Math.max(6, 100 - Math.log10(o.ld + 1) / maxLog * 85);
       return "<tr>" +
         '<td class="name">' + name + (o.haz ? '<span class="hz" title="' + esc(S.legend_hazard) + '"></span>' : "") + "</td>" +
         "<td>" + esc(fmtDate(o.t)) + "</td>" +
-        '<td class="num">' + ldText(o.ld) + '<span class="sub">' + kmText(o.km) + '</span><span class="bar" style="width:' + w.toFixed(0) + '%"></span></td>' +
+        '<td class="num">' + ldText(o.ld) + '<span class="sub">' + kmText(o.km) + '</span></td>' +
         '<td class="num">' + nf(o.v, 1) + " km/s</td>" +
         '<td class="num">' + sizeText(o) + "</td></tr>";
     }).join("");
@@ -235,10 +247,12 @@
         live.querySelector("[data-updated]").textContent = S.data_updated.replace("{time}", fmtDate(Date.parse(data.generated_at), true)) + ".";
       }
       var lastW = chartEl.clientWidth, rt;
-      window.addEventListener("resize", function () {
+      function resizeChart() {
         clearTimeout(rt);
-        rt = setTimeout(function () { if (Math.abs(chartEl.clientWidth - lastW) > 30) { lastW = chartEl.clientWidth; renderChart(list); } }, 200);
-      });
+        rt = setTimeout(function () { if (chartEl.clientWidth > 0 && Math.abs(chartEl.clientWidth - lastW) > 1) { lastW = chartEl.clientWidth; renderChart(list); } }, 200);
+      }
+      if ("ResizeObserver" in window) new ResizeObserver(resizeChart).observe(chartEl);
+      else window.addEventListener("resize", resizeChart);
     })
     .catch(fail);
 })();

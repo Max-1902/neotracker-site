@@ -119,7 +119,7 @@
   "hero_alt": "NEO Tracker's sky view tracing an asteroid's path across the sky, with the list of close approaches behind it",
   "week_kicker": "Live from NASA · refreshed hourly",
   "week_title": "This week's flybys",
-  "week_lead": "Every asteroid NASA expects to pass Earth this week, placed by how close it comes. One lunar distance (LD) is the distance to the Moon, about 384,400 km.",
+  "week_lead": "Every asteroid in the current NASA feed, mapped by date and distance from Earth.",
   "week_loading": "Loading this week's data…",
   "week_error": "The live data can't be loaded right now. Please try again later.",
   "stat_count": "objects this week",
@@ -129,7 +129,7 @@
   "earth": "Earth",
   "moon": "Moon",
   "geo": "Geostationary satellites",
-  "axis": "Miss distance in lunar distances (log scale)",
+  "axis": "Miss distance (LD)",
   "legend_hazard": "Potentially hazardous",
   "legend_other": "Other asteroids",
   "legend_size": "Bigger dot, bigger object",
@@ -225,7 +225,10 @@
    ]
   ],
   "footer_issues": "Report a problem on GitHub",
-  "skip": "Skip to content"
+  "skip": "Skip to content",
+  "chart_title": "Distance from Earth",
+  "chart_help": "Each row is one day in UTC. Hover, tap or use Tab to inspect an object.",
+  "week_unit": "1 LD = 384,400 km · the distance from Earth to the Moon"
  },
  "de": {
   "name": "Deutsch",
@@ -347,7 +350,7 @@
   "hero_alt": "Die Himmelsansicht von NEO Tracker mit der Bahn eines Asteroiden über den Himmel, dahinter die Liste der Annäherungen",
   "week_kicker": "Live von der NASA · stündlich aktualisiert",
   "week_title": "Die Vorbeiflüge dieser Woche",
-  "week_lead": "Jeder Asteroid, den die NASA diese Woche an der Erde erwartet, eingeordnet nach seinem Abstand. Eine Monddistanz (LD) ist die Entfernung zum Mond, etwa 384.400 km.",
+  "week_lead": "Alle Asteroiden im aktuellen NASA-Datensatz, nach Datum und Abstand zur Erde.",
   "week_loading": "Daten dieser Woche werden geladen…",
   "week_error": "Die Live-Daten können gerade nicht geladen werden. Bitte versuche es später noch einmal.",
   "stat_count": "Objekte diese Woche",
@@ -357,7 +360,7 @@
   "earth": "Erde",
   "moon": "Mond",
   "geo": "Geostationäre Satelliten",
-  "axis": "Abstand in Monddistanzen (logarithmisch)",
+  "axis": "Abstand (LD)",
   "legend_hazard": "Potenziell gefährlich",
   "legend_other": "Andere Asteroiden",
   "legend_size": "Größerer Punkt, größeres Objekt",
@@ -453,7 +456,10 @@
    ]
   ],
   "footer_issues": "Ein Problem auf GitHub melden",
-  "skip": "Zum Inhalt springen"
+  "skip": "Zum Inhalt springen",
+  "chart_title": "Abstand zur Erde",
+  "chart_help": "Jede Zeile ist ein Tag in UTC. Mit Maus, Tippen oder Tab ein Objekt erkunden.",
+  "week_unit": "1 LD = 384.400 km · der Abstand von der Erde zum Mond"
  },
  "pl": {
   "name": "Polski",
@@ -575,7 +581,7 @@
   "hero_alt": "Widok nieba w NEO Tracker z trasą planetoidy na niebie, a za nim lista bliskich przelotów",
   "week_kicker": "Na żywo z NASA · co godzinę",
   "week_title": "Przeloty w tym tygodniu",
-  "week_lead": "Każda planetoida, która według NASA minie Ziemię w tym tygodniu, ułożona według odległości. Jedna odległość księżycowa (LD) to dystans do Księżyca, około 384 400 km.",
+  "week_lead": "Wszystkie planetoidy w aktualnych danych NASA, według daty i odległości od Ziemi.",
   "week_loading": "Wczytywanie danych z tego tygodnia…",
   "week_error": "Nie udało się teraz wczytać aktualnych danych. Spróbuj ponownie później.",
   "stat_count": "obiektów w tym tygodniu",
@@ -585,7 +591,7 @@
   "earth": "Ziemia",
   "moon": "Księżyc",
   "geo": "Satelity geostacjonarne",
-  "axis": "Odległość w odległościach księżycowych (skala logarytmiczna)",
+  "axis": "Odległość (LD)",
   "legend_hazard": "Potencjalnie groźne",
   "legend_other": "Inne planetoidy",
   "legend_size": "Większa kropka, większy obiekt",
@@ -681,7 +687,10 @@
    ]
   ],
   "footer_issues": "Zgłoś problem na GitHubie",
-  "skip": "Przejdź do treści"
+  "skip": "Przejdź do treści",
+  "chart_title": "Odległość od Ziemi",
+  "chart_help": "Każdy wiersz to jeden dzień w UTC. Najedź, dotknij lub użyj Tab, aby zbadać obiekt.",
+  "week_unit": "1 LD = 384 400 km · odległość od Ziemi do Księżyca"
  },
  "fr": {
   "name": "Français",
@@ -803,7 +812,7 @@
   "hero_alt": "La vue du ciel de NEO Tracker avec la trajectoire d'un astéroïde à travers le ciel, et derrière la liste des passages rapprochés",
   "week_kicker": "En direct de la NASA · mis à jour toutes les heures",
   "week_title": "Les passages de la semaine",
-  "week_lead": "Chaque astéroïde que la NASA attend près de la Terre cette semaine, placé selon sa distance. Une distance lunaire (LD) correspond à la distance de la Lune, environ 384 400 km.",
+  "week_lead": "Tous les astéroïdes des données actuelles de la NASA, par date et distance de la Terre.",
   "week_loading": "Chargement des données de la semaine…",
   "week_error": "Les données en direct ne peuvent pas être chargées pour le moment. Réessayez plus tard.",
   "stat_count": "objets cette semaine",
@@ -813,7 +822,7 @@
   "earth": "Terre",
   "moon": "Lune",
   "geo": "Satellites géostationnaires",
-  "axis": "Distance en distances lunaires (échelle logarithmique)",
+  "axis": "Distance de passage (LD)",
   "legend_hazard": "Potentiellement dangereux",
   "legend_other": "Autres astéroïdes",
   "legend_size": "Plus le point est gros, plus l'objet l'est",
@@ -909,7 +918,10 @@
    ]
   ],
   "footer_issues": "Signaler un problème sur GitHub",
-  "skip": "Aller au contenu"
+  "skip": "Aller au contenu",
+  "chart_title": "Distance de la Terre",
+  "chart_help": "Chaque ligne correspond à un jour en UTC. Survolez, touchez ou utilisez Tab pour explorer un objet.",
+  "week_unit": "1 LD = 384 400 km · la distance de la Terre à la Lune"
  },
  "es": {
   "name": "Español",
@@ -1031,7 +1043,7 @@
   "hero_alt": "La vista del cielo de NEO Tracker con la trayectoria de un asteroide por el cielo, con la lista de aproximaciones detrás",
   "week_kicker": "En directo de la NASA · cada hora",
   "week_title": "Los pasos de esta semana",
-  "week_lead": "Cada asteroide que la NASA espera cerca de la Tierra esta semana, situado según lo cerca que pasa. Una distancia lunar (LD) es la distancia a la Luna, unos 384 400 km.",
+  "week_lead": "Todos los asteroides de los datos actuales de la NASA, por fecha y distancia a la Tierra.",
   "week_loading": "Cargando los datos de esta semana…",
   "week_error": "Ahora mismo no se pueden cargar los datos en directo. Vuelve a intentarlo más tarde.",
   "stat_count": "objetos esta semana",
@@ -1041,7 +1053,7 @@
   "earth": "Tierra",
   "moon": "Luna",
   "geo": "Satélites geoestacionarios",
-  "axis": "Distancia en distancias lunares (escala logarítmica)",
+  "axis": "Distancia de paso (LD)",
   "legend_hazard": "Potencialmente peligroso",
   "legend_other": "Otros asteroides",
   "legend_size": "Punto más grande, objeto más grande",
@@ -1137,7 +1149,10 @@
    ]
   ],
   "footer_issues": "Informar de un problema en GitHub",
-  "skip": "Saltar al contenido"
+  "skip": "Saltar al contenido",
+  "chart_title": "Distancia a la Tierra",
+  "chart_help": "Cada fila es un día en UTC. Pasa el cursor, toca o usa Tab para explorar un objeto.",
+  "week_unit": "1 LD = 384.400 km · la distancia de la Tierra a la Luna"
  },
  "it": {
   "name": "Italiano",
@@ -1259,7 +1274,7 @@
   "hero_alt": "La vista del cielo di NEO Tracker con la traiettoria di un asteroide nel cielo, con dietro l'elenco dei passaggi ravvicinati",
   "week_kicker": "In diretta dalla NASA · ogni ora",
   "week_title": "I passaggi di questa settimana",
-  "week_lead": "Ogni asteroide che la NASA prevede vicino alla Terra questa settimana, disposto in base a quanto si avvicina. Una distanza lunare (LD) è la distanza dalla Luna, circa 384.400 km.",
+  "week_lead": "Tutti gli asteroidi nei dati attuali della NASA, per data e distanza dalla Terra.",
   "week_loading": "Caricamento dei dati della settimana…",
   "week_error": "Al momento non è possibile caricare i dati in tempo reale. Riprova più tardi.",
   "stat_count": "oggetti questa settimana",
@@ -1269,7 +1284,7 @@
   "earth": "Terra",
   "moon": "Luna",
   "geo": "Satelliti geostazionari",
-  "axis": "Distanza in distanze lunari (scala logaritmica)",
+  "axis": "Distanza di passaggio (LD)",
   "legend_hazard": "Potenzialmente pericoloso",
   "legend_other": "Altri asteroidi",
   "legend_size": "Punto più grande, oggetto più grande",
@@ -1365,6 +1380,9 @@
    ]
   ],
   "footer_issues": "Segnala un problema su GitHub",
-  "skip": "Vai al contenuto"
+  "skip": "Vai al contenuto",
+  "chart_title": "Distanza dalla Terra",
+  "chart_help": "Ogni riga è un giorno in UTC. Passa il mouse, tocca o usa Tab per esplorare un oggetto.",
+  "week_unit": "1 LD = 384.400 km · la distanza dalla Terra alla Luna"
  }
 }

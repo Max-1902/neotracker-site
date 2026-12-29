@@ -24,7 +24,7 @@ To add a language, add its block to `src/content.json` (same keys as English) an
 - Same look as maximilianwojciechowski.com: Inter, a plain background, rounded cards, pill buttons and a green accent
 - `style.css`: light and dark themes; the page follows the device, and the toggle in the top bar is remembered (like the language)
 - `site.js`: the theme toggle, scroll reveals and the homepage's live "This week's flybys" chart and table,
-  drawn from `data/v1/week.json` on this same site (no other requests). The chart is a dark card in both themes
+  drawn from `data/v1/week.json` on this same site (no other requests). The chart plots UTC dates against a linear lunar-distance scale, supports keyboard and touch inspection, and follows the page theme
 - `fonts/`: Inter only, self-hosted (SIL Open Font License, licence included)
 - `images/`: app screenshots used on the homepage
 - The App Store button links to `APP_STORE` in `src/build.py`; its text is the `soon` key in `src/content.json`

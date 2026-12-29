@@ -15,7 +15,7 @@
 <link rel="icon" href="../icon.png">
 <link rel="apple-touch-icon" href="../icon.png">
 <link rel="preload" href="../fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css?v=1080481337">
+<link rel="stylesheet" href="../style.css?v=f036107f85">
 <link rel="alternate" hreflang="en" href="../">
 <link rel="alternate" hreflang="de" href="../de/">
 <link rel="alternate" hreflang="pl" href="../pl/">
@@ -72,17 +72,24 @@ document.addEventListener("click", function (e) {
     <header class="sec-head">
       <p class="kicker"><span class="pulse" aria-hidden="true"></span>Na żywo z NASA · co godzinę</p>
       <h2 id="week-title">Przeloty w tym tygodniu</h2>
-      <p class="sec-lead">Każda planetoida, która według NASA minie Ziemię w tym tygodniu, ułożona według odległości. Jedna odległość księżycowa (LD) to dystans do Księżyca, około 384 400 km.</p>
+      <p class="sec-lead">Wszystkie planetoidy w aktualnych danych NASA, według daty i odległości od Ziemi.</p>
     </header>
     <div class="live" data-week="../data/v1/week.json">
       <dl class="stats" hidden></dl>
       <div class="chart-card">
+        <div class="chart-heading">
+          <h3>Odległość od Ziemi</h3>
+          <p data-chart-range></p>
+        </div>
         <div class="chart"><p class="status">Wczytywanie danych z tego tygodnia…</p></div>
+        <p class="chart-help" id="chart-help">Każdy wiersz to jeden dzień w UTC. Najedź, dotknij lub użyj Tab, aby zbadać obiekt.</p>
+        <div class="chart-detail" hidden></div>
         <ul class="legend">
           <li><span class="sw haz"></span>Potencjalnie groźne</li>
           <li><span class="sw"></span>Inne planetoidy</li>
           <li><span class="sw size"></span>Większa kropka, większy obiekt</li>
         </ul>
+        <p class="chart-unit">1 LD = 384 400 km · odległość od Ziemi do Księżyca</p>
       </div>
       <div class="table-wrap" hidden>
         <h3>Najbliższe nadchodzące przeloty</h3>
@@ -91,7 +98,7 @@ document.addEventListener("click", function (e) {
       <p class="fine"><span data-updated></span> To prognozy NASA, pokazane w celach edukacyjnych. Nic tutaj nie jest oficjalnym ostrzeżeniem; takie znajdziesz w NASA CNEOS i NEO Coordination Centre ESA.</p>
     </div>
   </div>
-  <script type="application/json" id="week-strings">{"week_loading": "Wczytywanie danych z tego tygodnia…", "week_error": "Nie udało się teraz wczytać aktualnych danych. Spróbuj ponownie później.", "stat_count": "obiektów w tym tygodniu", "stat_closest": "najbliższy przelot", "stat_hazardous": "potencjalnie groźne", "stat_fastest": "najszybszy", "earth": "Ziemia", "moon": "Księżyc", "geo": "Satelity geostacjonarne", "axis": "Odległość w odległościach księżycowych (skala logarytmiczna)", "col_object": "Obiekt", "col_date": "Największe zbliżenie", "col_distance": "Odległość", "col_speed": "Prędkość", "col_size": "Rozmiar", "data_updated": "Dane NASA skopiowane {time}", "legend_hazard": "Potencjalnie groźne"}</script>
+  <script type="application/json" id="week-strings">{"week_loading": "Wczytywanie danych z tego tygodnia…", "week_error": "Nie udało się teraz wczytać aktualnych danych. Spróbuj ponownie później.", "stat_count": "obiektów w tym tygodniu", "stat_closest": "najbliższy przelot", "stat_hazardous": "potencjalnie groźne", "stat_fastest": "najszybszy", "earth": "Ziemia", "moon": "Księżyc", "geo": "Satelity geostacjonarne", "axis": "Odległość (LD)", "col_object": "Obiekt", "col_date": "Największe zbliżenie", "col_distance": "Odległość", "col_speed": "Prędkość", "col_size": "Rozmiar", "data_updated": "Dane NASA skopiowane {time}", "legend_hazard": "Potencjalnie groźne", "chart_title": "Odległość od Ziemi", "chart_help": "Każdy wiersz to jeden dzień w UTC. Najedź, dotknij lub użyj Tab, aby zbadać obiekt.", "week_title": "Przeloty w tym tygodniu"}</script>
 </section>
 
 <section class="features" id="features" aria-labelledby="features-title">
@@ -177,6 +184,6 @@ document.addEventListener("click", function (e) {
     <p class="foot-note">NEO Tracker to niezależna aplikacja edukacyjna, niepowiązana z NASA ani JPL i przez nie niepopierana.</p>
   </div>
 </footer>
-<script src="../site.js?v=e3308bf8c9" defer></script>
+<script src="../site.js?v=f17b3ca9c2" defer></script>
 </body>
 </html>
