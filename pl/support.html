@@ -61,17 +61,27 @@ document.addEventListener("click", function (e) {
 <p>Błąd, pytanie albo pomysł? <a href="https://github.com/Max-1902/neotracker-site/issues">Zgłoś to na GitHubie</a>. Podaj model iPhone'a, wersję iOS i opisz, co się działo, gdy wystąpił problem. Nie masz konta GitHub? Napisz na <a href="mailto:contact.neotracker@gmail.com">contact.neotracker@gmail.com</a>.</p>
 </section>
 <section>
-<h2>Częste pytania</h2>
-<h3>Czy to oficjalne ostrzeżenie?</h3>
-<p>Nie. Bliskie zbliżenie to przelot: planetoida mija Ziemię i leci dalej. Aplikacja pokazuje dane NASA oraz, jeśli dotyczy, oficjalną ocenę ryzyka zderzenia z systemu Sentry NASA. W sprawie rzeczywistych ocen ryzyka zderzeń polegaj na CNEOS NASA i Centrum Koordynacji NEO ESA.</p>
-<h3>Skąd pochodzą dane?</h3>
-<p>Z publicznych usług: NASA NeoWs i APOD, interfejsów NASA/JPL Solar System Dynamics, Wikipedii i Spaceflight News API. Dane o bliskich przelotach pochodzą z cogodzinnej kopii NASA NeoWs na tej stronie; aplikacja nie łączy się z NeoWs bezpośrednio. Wszyscy dostawcy danych są wymienieni w <a href="../pl/privacy.html">polityce prywatności</a>.</p>
-<h3>Dlaczego widzę komunikat, że nie udało się wczytać danych?</h3>
-<p>Aktualne dane wymagają połączenia z internetem, a dostawcy czasem ograniczają liczbę zapytań. Aplikacja pokazuje ostatnio wczytane dane; spróbuj ponownie później, przeciągając w dół.</p>
-<h3>Czy mogę czytać całe artykuły w aplikacji?</h3>
-<p>Artykuły NASA otwierają się w całości w aplikacji. Artykuły z innych serwisów otwierają się na stronie wydawcy, w Safari wewnątrz aplikacji.</p>
-<h3>Czy aplikacja zbiera dane o mnie?</h3>
-<p>Nie. Nie ma kont, analityki, reklam ani śledzenia. Zobacz <a href="../pl/privacy.html">politykę prywatności</a>.</p>
+<h2>Częste pytania o planetoidy i tę aplikację</h2>
+<h3>Czym jest obiekt bliski Ziemi (NEO)?</h3>
+<p>NEO to planetoida lub kometa, której orbita zbliża się do Słońca na mniej niż 1,3 au (195 mln km), przez co może podejść blisko Ziemi. Większość NEO to planetoidy o rozmiarach od kilku metrów do kilkudziesięciu kilometrów.</p>
+<h3>Co oznacza „potencjalnie niebezpieczna”?</h3>
+<p>NASA klasyfikuje planetoidę jako potencjalnie niebezpieczną (PHA), jeśli ma ponad ~140 m i zbliża się do orbity Ziemi na mniej niż 0,05 au (7,5 mln km). Nie oznacza to, że uderzy w Ziemię – to klasyfikacja zapobiegawcza na potrzeby monitorowania.</p>
+<h3>Czy zbliżenie oznacza, że Ziemia jest w niebezpieczeństwie?</h3>
+<p>Nie. Zbliżenie to przelot: planetoida mija Ziemię i leci dalej. Rzeczywiste ryzyko zderzenia oblicza system Sentry NASA i jest ono pokazywane na stronie planetoidy, jeśli dotyczy; niemal każdy obiekt ma 0 w skali Turyńskiej. Ta aplikacja służy do nauki, a nie do oficjalnych ostrzeżeń.</p>
+<h3>Czym jest odległość księżycowa (LD)?</h3>
+<p>Odległość księżycowa to średnia odległość od Ziemi do Księżyca (384 400 km, czyli 238 855 mil). To wygodna jednostka do opisu, jak blisko Ziemi przelatują planetoidy. Jednostki możesz zmienić w Ustawieniach.</p>
+<h3>Skąd pochodzą dane o planetoidach?</h3>
+<p>Dane o zbliżeniach pochodzą z NeoWs NASA, z cogodzinnej kopii na stronie NEO Tracker; aplikacja nie łączy się bezpośrednio z NeoWs. Orbity, ryzyko zderzenia i inne szczegóły pochodzą z usług Solar System Dynamics NASA/JPL, zdjęcia astronomiczne z APOD NASA, wiadomości z kosmosu ze Spaceflight News API, a krótkie streszczenia o obiektach na niebie z Wikipedii. Aplikacja zawiera też lokalne katalogi gwiazd (jasne gwiazdy i obiekty Messiera).</p>
+<h3>Jak działają powiadomienia?</h3>
+<p>Otrzymasz alert 6 godzin przed największym zbliżeniem planetoidy albo 1 godzinę przed nim, jeśli zostało mniej niż 6 godzin. W Ustawieniach możesz ograniczyć alerty do planetoid przelatujących bliżej niż 10 odległości księżycowych lub bliżej niż Księżyc. Po zaplanowaniu powiadomienia działają na całym świecie i offline.</p>
+<h3>Jak dokładne są dane?</h3>
+<p>Dane orbitalne są bardzo dokładne i pochodzą z NASA i JPL. Przewidywania orbit mogą jednak być precyzowane w miarę nowych obserwacji. Najbardziej aktualnych i wiarygodnych informacji zawsze szukaj w oficjalnych źródłach NASA (cneos.jpl.nasa.gov).</p>
+<h3>Czy mogę używać aplikacji offline?</h3>
+<p>Tak, większość widoków pokazuje offline ostatnio wczytane dane, w tym wizualizacje orbit i szczegóły NEO. Pobieranie nowych danych o planetoidach, wiadomości z kosmosu i zdjęć na żywo wymaga jednak połączenia z internetem.</p>
+<h3>Co zrobić, jeśli widzę planetoidę wysokiego ryzyka?</h3>
+<p>Pamiętaj, że ta aplikacja ma wyłącznie charakter edukacyjny. Jeśli niepokoi cię konkretny obiekt, oficjalne informacje znajdziesz na stronie CNEOS NASA (cneos.jpl.nasa.gov). NASA śledzi wszystkie potencjalnie niebezpieczne obiekty i w razie potrzeby wydałaby ostrzeżenia oficjalnymi kanałami.</p>
+<h3>Jak często dane są aktualizowane?</h3>
+<p>Główna lista 7 dni odświeża się automatycznie po otwarciu aplikacji. Pociągnij listę w dół, aby ją odświeżyć; rozszerzona lista 60 dni wczytuje kolejne dni w miarę przewijania. NASA aktualizuje swoje bazy danych w miarę nowych obserwacji, zwykle kilka razy dziennie.</p>
 </section>
 </div>
 </main>

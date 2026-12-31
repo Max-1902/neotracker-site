@@ -85,27 +85,47 @@
   "support_title": "Support",
   "support_lead": "Help with the NEO Tracker iPhone app.",
   "support_contact": "Found a bug, have a question or an idea? <a href=\"{issues}\">Open an issue on GitHub</a>. Please include your iPhone model, iOS version and what you were doing when the problem happened. No GitHub account? Email <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
-  "faq_title": "Common questions",
+  "faq_title": "Common questions about asteroids and this app",
   "faq": [
    [
-    "Is any of this an official warning?",
-    "No. A close approach is a flyby: the asteroid passes Earth and keeps going. The app shows NASA's facts and, where it applies, the official impact rating from NASA's Sentry system. For real impact assessments, rely on NASA's CNEOS and ESA's NEO Coordination Centre."
+    "What is a Near-Earth Object (NEO)?",
+    "A NEO is an asteroid or comet whose orbit brings it within 1.3 AU (195 million km) of the Sun, potentially bringing it close to Earth. Most NEOs are asteroids ranging from a few meters to tens of kilometers in size."
    ],
    [
-    "Where does the data come from?",
-    "From public services: NASA NeoWs and APOD, the NASA/JPL Solar System Dynamics APIs, Wikipedia and the Spaceflight News API. Close-approach data comes from an hourly copy of NASA NeoWs on this website; the app doesn't contact NeoWs itself. Each data provider is listed in the <a href=\"{privacy}\">privacy policy</a>."
+    "What does 'Potentially Hazardous' mean?",
+    "NASA classifies an asteroid as Potentially Hazardous (PHA) if it's larger than ~140 meters and passes within 0.05 AU (7.5 million km) of Earth's orbit. This doesn't mean it will impact Earth - it's a precautionary classification for monitoring."
    ],
    [
-    "Why does a feed say it couldn't load?",
-    "The live data needs an internet connection, and providers sometimes limit how often they can be asked. The app shows the last data it loaded; pull down to try again later."
+    "Does a close approach mean Earth is in danger?",
+    "No. A close approach is a flyby: the asteroid passes and keeps going. Real impact risk is calculated by NASA's Sentry system and shown on an asteroid's page when it applies; almost every object is rated 0 on the Torino scale. This app is for education, not official warnings."
    ],
    [
-    "Can I read whole news articles in the app?",
-    "Articles by NASA open in full inside the app. Articles from other news sites open on the publisher's own website, in Safari inside the app."
+    "What is Lunar Distance (LD)?",
+    "Lunar Distance is the average distance from Earth to the Moon (384,400 km or 238,855 miles). It's used as a convenient unit to describe how close asteroids pass to Earth. You can change units in Settings."
    ],
    [
-    "Does the app collect data about me?",
-    "No. There are no accounts, analytics, ads or tracking. See the <a href=\"{privacy}\">privacy policy</a>."
+    "Where does the asteroid data come from?",
+    "Close-approach data comes from NASA's NeoWs, through an hourly copy on the NEO Tracker website; the app doesn't contact NeoWs itself. Orbits, impact risk and other details come from the NASA/JPL Solar System Dynamics services, astronomy images from NASA's APOD, space news from the Spaceflight News API and short summaries of sky objects from Wikipedia. The app also includes local star catalogs (Bright Stars and Messier objects)."
+   ],
+   [
+    "How do notifications work?",
+    "You'll receive alerts 6 hours before an asteroid's closest approach, or 1 hour before if it's less than 6 hours away. In Settings you can limit alerts to asteroids that pass within 10 lunar distances or closer than the Moon. Notifications work globally and offline after scheduling."
+   ],
+   [
+    "How accurate is the data?",
+    "The orbital data is highly accurate and comes from NASA and JPL. However, orbital predictions can be refined as new observations are made. Always check official NASA sources (cneos.jpl.nasa.gov) for the most current authoritative information."
+   ],
+   [
+    "Can I use the app offline?",
+    "Yes, most views will show your last loaded data offline, including the orbit visualizations and NEO details. However, fetching new asteroid data, space news, and live imagery requires an internet connection."
+   ],
+   [
+    "What should I do if I see a high-risk asteroid?",
+    "Remember this app is educational only. If you're concerned about a specific object, visit NASA's CNEOS website (cneos.jpl.nasa.gov) for official information. NASA tracks all potentially hazardous objects and would issue warnings through official channels if needed."
+   ],
+   [
+    "How often is the data updated?",
+    "The main 7-day feed refreshes automatically when you open the app. Pull down on the feed to refresh it; the Extended 60-Day feed loads more days as you go. NASA updates their databases as new observations are made, typically multiple times per day."
    ]
   ],
   "nav_features": "Features",
@@ -316,27 +336,47 @@
   "support_title": "Support",
   "support_lead": "Hilfe zur iPhone-App NEO Tracker.",
   "support_contact": "Fehler gefunden, eine Frage oder eine Idee? <a href=\"{issues}\">Eröffne ein Issue auf GitHub</a>. Nenne bitte dein iPhone-Modell, die iOS-Version und was du gerade gemacht hast, als das Problem auftrat. Kein GitHub-Konto? Schreib an <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
-  "faq_title": "Häufige Fragen",
+  "faq_title": "Häufige Fragen zu Asteroiden und dieser App",
   "faq": [
    [
-    "Ist das eine offizielle Warnung?",
-    "Nein. Ein Nahvorbeiflug ist ein Vorbeiflug: Der Asteroid zieht an der Erde vorbei und fliegt weiter. Die App zeigt die Fakten der NASA und, wo es zutrifft, die offizielle Einschlagsbewertung des Sentry-Systems der NASA. Für echte Einschlagsbewertungen verlass dich auf CNEOS der NASA und das NEO Coordination Centre der ESA."
+    "Was ist ein erdnahes Objekt (NEO)?",
+    "Ein NEO ist ein Asteroid oder Komet, dessen Bahn ihn bis auf 1,3 AE (195 Millionen km) an die Sonne heranführt und damit möglicherweise in die Nähe der Erde. Die meisten NEOs sind Asteroiden mit einer Größe von wenigen Metern bis zu einigen Dutzend Kilometern."
    ],
    [
-    "Woher kommen die Daten?",
-    "Von öffentlichen Diensten: NASA NeoWs und APOD, den Solar-System-Dynamics-Schnittstellen von NASA/JPL, Wikipedia und der Spaceflight News API. Die Annäherungsdaten kommen aus einer stündlichen Kopie von NASA NeoWs auf dieser Website; die App fragt NeoWs nicht selbst ab. Alle Datenanbieter stehen in der <a href=\"{privacy}\">Datenschutzerklärung</a>."
+    "Was bedeutet „potenziell gefährlich“?",
+    "Die NASA stuft einen Asteroiden als potenziell gefährlich (PHA) ein, wenn er größer als etwa 140 Meter ist und der Erdbahn auf 0,05 AE (7,5 Millionen km) oder näher kommt. Das heißt nicht, dass er auf der Erde einschlagen wird – es ist eine vorsorgliche Einstufung zur Beobachtung."
    ],
    [
-    "Warum meldet ein Bereich, dass er nicht laden konnte?",
-    "Die Live-Daten brauchen eine Internetverbindung, und Anbieter begrenzen manchmal, wie oft man sie abfragen darf. Die App zeigt die zuletzt geladenen Daten; zieh später nach unten, um es erneut zu versuchen."
+    "Bedeutet ein Nahvorbeiflug, dass die Erde in Gefahr ist?",
+    "Nein. Ein Nahvorbeiflug ist ein Vorbeiflug: Der Asteroid zieht vorbei und fliegt weiter. Das echte Einschlagsrisiko berechnet das Sentry-System der NASA, und es steht, wo es zutrifft, auf der Seite des Asteroiden; fast jedes Objekt hat auf der Turiner Skala den Wert 0. Diese App dient dem Lernen, nicht offiziellen Warnungen."
    ],
    [
-    "Kann ich ganze Artikel in der App lesen?",
-    "Artikel der NASA öffnen sich vollständig in der App. Artikel anderer News-Seiten öffnen sich auf der Website des Verlags, in Safari innerhalb der App."
+    "Was ist der Mondabstand (LD)?",
+    "Der Mondabstand ist die mittlere Entfernung von der Erde zum Mond (384.400 km). Er ist eine praktische Einheit, um zu beschreiben, wie nah Asteroiden an der Erde vorbeiziehen. Die Einheit kannst du in den Einstellungen ändern."
    ],
    [
-    "Sammelt die App Daten über mich?",
-    "Nein. Es gibt keine Konten, keine Analyse, keine Werbung und kein Tracking. Siehe <a href=\"{privacy}\">Datenschutzerklärung</a>."
+    "Woher stammen die Asteroidendaten?",
+    "Die Annäherungsdaten stammen aus NeoWs der NASA, über eine stündliche Kopie auf der NEO-Tracker-Website; die App ruft NeoWs nicht selbst ab. Bahnen, Einschlagsrisiko und weitere Details kommen von den Solar-System-Dynamics-Diensten von NASA/JPL, Astronomiebilder von APOD der NASA, Raumfahrt-News von der Spaceflight News API und kurze Zusammenfassungen zu Himmelsobjekten von Wikipedia. Außerdem enthält die App lokale Sternkataloge (helle Sterne und Messier-Objekte)."
+   ],
+   [
+    "Wie funktionieren Mitteilungen?",
+    "Du bekommst 6 Stunden vor der größten Annäherung eines Asteroiden einen Hinweis, oder 1 Stunde vorher, wenn es bis dahin weniger als 6 Stunden sind. In den Einstellungen kannst du festlegen, dass nur Asteroiden gemeldet werden, die innerhalb von 10 Mondabständen oder näher als der Mond vorbeiziehen. Einmal geplant, funktionieren Mitteilungen weltweit und offline."
+   ],
+   [
+    "Wie genau sind die Daten?",
+    "Die Bahndaten sind sehr genau und stammen von NASA und JPL. Bahnvorhersagen können aber durch neue Beobachtungen verfeinert werden. Die aktuellsten verlässlichen Informationen findest du immer bei offiziellen NASA-Quellen (cneos.jpl.nasa.gov)."
+   ],
+   [
+    "Kann ich die App offline nutzen?",
+    "Ja, die meisten Ansichten zeigen offline die zuletzt geladenen Daten, auch die Bahndarstellungen und NEO-Details. Für neue Asteroidendaten, Raumfahrt-News und aktuelle Bilder brauchst du aber eine Internetverbindung."
+   ],
+   [
+    "Was soll ich tun, wenn ich einen Asteroiden mit hohem Risiko sehe?",
+    "Denk daran: Diese App dient nur dem Lernen. Wenn dich ein bestimmtes Objekt beunruhigt, findest du offizielle Informationen auf der CNEOS-Website der NASA (cneos.jpl.nasa.gov). Die NASA verfolgt alle potenziell gefährlichen Objekte und würde bei Bedarf über offizielle Kanäle warnen."
+   ],
+   [
+    "Wie oft werden die Daten aktualisiert?",
+    "Der 7-Tage-Feed wird beim Öffnen der App automatisch aktualisiert. Zieh den Feed nach unten, um ihn zu aktualisieren; der erweiterte 60-Tage-Feed lädt beim Scrollen weitere Tage nach. Die NASA aktualisiert ihre Datenbanken, sobald neue Beobachtungen vorliegen, meist mehrmals am Tag."
    ]
   ],
   "nav_features": "Funktionen",
@@ -547,27 +587,47 @@
   "support_title": "Pomoc",
   "support_lead": "Pomoc dotycząca aplikacji NEO Tracker na iPhone'a.",
   "support_contact": "Błąd, pytanie albo pomysł? <a href=\"{issues}\">Zgłoś to na GitHubie</a>. Podaj model iPhone'a, wersję iOS i opisz, co się działo, gdy wystąpił problem. Nie masz konta GitHub? Napisz na <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
-  "faq_title": "Częste pytania",
+  "faq_title": "Częste pytania o planetoidy i tę aplikację",
   "faq": [
    [
-    "Czy to oficjalne ostrzeżenie?",
-    "Nie. Bliskie zbliżenie to przelot: planetoida mija Ziemię i leci dalej. Aplikacja pokazuje dane NASA oraz, jeśli dotyczy, oficjalną ocenę ryzyka zderzenia z systemu Sentry NASA. W sprawie rzeczywistych ocen ryzyka zderzeń polegaj na CNEOS NASA i Centrum Koordynacji NEO ESA."
+    "Czym jest obiekt bliski Ziemi (NEO)?",
+    "NEO to planetoida lub kometa, której orbita zbliża się do Słońca na mniej niż 1,3 au (195 mln km), przez co może podejść blisko Ziemi. Większość NEO to planetoidy o rozmiarach od kilku metrów do kilkudziesięciu kilometrów."
    ],
    [
-    "Skąd pochodzą dane?",
-    "Z publicznych usług: NASA NeoWs i APOD, interfejsów NASA/JPL Solar System Dynamics, Wikipedii i Spaceflight News API. Dane o bliskich przelotach pochodzą z cogodzinnej kopii NASA NeoWs na tej stronie; aplikacja nie łączy się z NeoWs bezpośrednio. Wszyscy dostawcy danych są wymienieni w <a href=\"{privacy}\">polityce prywatności</a>."
+    "Co oznacza „potencjalnie niebezpieczna”?",
+    "NASA klasyfikuje planetoidę jako potencjalnie niebezpieczną (PHA), jeśli ma ponad ~140 m i zbliża się do orbity Ziemi na mniej niż 0,05 au (7,5 mln km). Nie oznacza to, że uderzy w Ziemię – to klasyfikacja zapobiegawcza na potrzeby monitorowania."
    ],
    [
-    "Dlaczego widzę komunikat, że nie udało się wczytać danych?",
-    "Aktualne dane wymagają połączenia z internetem, a dostawcy czasem ograniczają liczbę zapytań. Aplikacja pokazuje ostatnio wczytane dane; spróbuj ponownie później, przeciągając w dół."
+    "Czy zbliżenie oznacza, że Ziemia jest w niebezpieczeństwie?",
+    "Nie. Zbliżenie to przelot: planetoida mija Ziemię i leci dalej. Rzeczywiste ryzyko zderzenia oblicza system Sentry NASA i jest ono pokazywane na stronie planetoidy, jeśli dotyczy; niemal każdy obiekt ma 0 w skali Turyńskiej. Ta aplikacja służy do nauki, a nie do oficjalnych ostrzeżeń."
    ],
    [
-    "Czy mogę czytać całe artykuły w aplikacji?",
-    "Artykuły NASA otwierają się w całości w aplikacji. Artykuły z innych serwisów otwierają się na stronie wydawcy, w Safari wewnątrz aplikacji."
+    "Czym jest odległość księżycowa (LD)?",
+    "Odległość księżycowa to średnia odległość od Ziemi do Księżyca (384 400 km, czyli 238 855 mil). To wygodna jednostka do opisu, jak blisko Ziemi przelatują planetoidy. Jednostki możesz zmienić w Ustawieniach."
    ],
    [
-    "Czy aplikacja zbiera dane o mnie?",
-    "Nie. Nie ma kont, analityki, reklam ani śledzenia. Zobacz <a href=\"{privacy}\">politykę prywatności</a>."
+    "Skąd pochodzą dane o planetoidach?",
+    "Dane o zbliżeniach pochodzą z NeoWs NASA, z cogodzinnej kopii na stronie NEO Tracker; aplikacja nie łączy się bezpośrednio z NeoWs. Orbity, ryzyko zderzenia i inne szczegóły pochodzą z usług Solar System Dynamics NASA/JPL, zdjęcia astronomiczne z APOD NASA, wiadomości z kosmosu ze Spaceflight News API, a krótkie streszczenia o obiektach na niebie z Wikipedii. Aplikacja zawiera też lokalne katalogi gwiazd (jasne gwiazdy i obiekty Messiera)."
+   ],
+   [
+    "Jak działają powiadomienia?",
+    "Otrzymasz alert 6 godzin przed największym zbliżeniem planetoidy albo 1 godzinę przed nim, jeśli zostało mniej niż 6 godzin. W Ustawieniach możesz ograniczyć alerty do planetoid przelatujących bliżej niż 10 odległości księżycowych lub bliżej niż Księżyc. Po zaplanowaniu powiadomienia działają na całym świecie i offline."
+   ],
+   [
+    "Jak dokładne są dane?",
+    "Dane orbitalne są bardzo dokładne i pochodzą z NASA i JPL. Przewidywania orbit mogą jednak być precyzowane w miarę nowych obserwacji. Najbardziej aktualnych i wiarygodnych informacji zawsze szukaj w oficjalnych źródłach NASA (cneos.jpl.nasa.gov)."
+   ],
+   [
+    "Czy mogę używać aplikacji offline?",
+    "Tak, większość widoków pokazuje offline ostatnio wczytane dane, w tym wizualizacje orbit i szczegóły NEO. Pobieranie nowych danych o planetoidach, wiadomości z kosmosu i zdjęć na żywo wymaga jednak połączenia z internetem."
+   ],
+   [
+    "Co zrobić, jeśli widzę planetoidę wysokiego ryzyka?",
+    "Pamiętaj, że ta aplikacja ma wyłącznie charakter edukacyjny. Jeśli niepokoi cię konkretny obiekt, oficjalne informacje znajdziesz na stronie CNEOS NASA (cneos.jpl.nasa.gov). NASA śledzi wszystkie potencjalnie niebezpieczne obiekty i w razie potrzeby wydałaby ostrzeżenia oficjalnymi kanałami."
+   ],
+   [
+    "Jak często dane są aktualizowane?",
+    "Główna lista 7 dni odświeża się automatycznie po otwarciu aplikacji. Pociągnij listę w dół, aby ją odświeżyć; rozszerzona lista 60 dni wczytuje kolejne dni w miarę przewijania. NASA aktualizuje swoje bazy danych w miarę nowych obserwacji, zwykle kilka razy dziennie."
    ]
   ],
   "nav_features": "Funkcje",
@@ -778,27 +838,47 @@
   "support_title": "Assistance",
   "support_lead": "Aide pour l'app iPhone NEO Tracker.",
   "support_contact": "Un bug, une question ou une idée ? <a href=\"{issues}\">Ouvrez un ticket sur GitHub</a>. Indiquez votre modèle d'iPhone, votre version d'iOS et ce que vous faisiez quand le problème est survenu. Pas de compte GitHub ? Écrivez à <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
-  "faq_title": "Questions fréquentes",
+  "faq_title": "Questions fréquentes sur les astéroïdes et cette app",
   "faq": [
    [
-    "S'agit-il d'une alerte officielle ?",
-    "Non. Une approche rapprochée est un survol : l'astéroïde passe près de la Terre et poursuit sa route. L'application affiche les données de la NASA et, le cas échéant, l'évaluation officielle du risque d'impact du système Sentry de la NASA. Pour les vraies évaluations d'impact, fiez-vous au CNEOS de la NASA et au NEO Coordination Centre de l'ESA."
+    "Qu'est-ce qu'un objet géocroiseur (NEO) ?",
+    "Un NEO est un astéroïde ou une comète dont l'orbite l'amène à moins de 1,3 ua (195 millions de km) du Soleil, et donc potentiellement près de la Terre. La plupart des NEO sont des astéroïdes mesurant de quelques mètres à des dizaines de kilomètres."
    ],
    [
-    "D'où viennent les données ?",
-    "De services publics : NASA NeoWs et APOD, les API NASA/JPL Solar System Dynamics, Wikipédia et Spaceflight News API. Les données de passages rapprochés proviennent d'une copie horaire de NASA NeoWs sur ce site ; l'app n'interroge pas NeoWs elle-même. Chaque fournisseur de données est indiqué dans la <a href=\"{privacy}\">politique de confidentialité</a>."
+    "Que signifie « potentiellement dangereux » ?",
+    "La NASA classe un astéroïde comme potentiellement dangereux (PHA) s'il mesure plus de ~140 mètres et passe à moins de 0,05 ua (7,5 millions de km) de l'orbite terrestre. Cela ne signifie pas qu'il percutera la Terre : c'est une classification de précaution pour la surveillance."
    ],
    [
-    "Pourquoi un flux indique-t-il qu'il n'a pas pu se charger ?",
-    "Les données en direct nécessitent une connexion Internet, et les fournisseurs limitent parfois le nombre de requêtes. L'app affiche les dernières données chargées ; tirez vers le bas pour réessayer plus tard."
+    "Une approche signifie-t-elle que la Terre est en danger ?",
+    "Non. Une approche est un survol : l'astéroïde passe et poursuit sa route. Le risque d'impact réel est calculé par le système Sentry de la NASA et affiché sur la page de l'astéroïde le cas échéant ; presque tous les objets sont à 0 sur l'échelle de Turin. Cette app est éducative et n'émet pas d'alertes officielles."
    ],
    [
-    "Puis-je lire des articles entiers dans l'app ?",
-    "Les articles de la NASA s'ouvrent en entier dans l'app. Ceux des autres sites s'ouvrent sur le site de l'éditeur, dans Safari au sein de l'app."
+    "Qu'est-ce que la distance lunaire (DL) ?",
+    "La distance lunaire est la distance moyenne de la Terre à la Lune (384 400 km ou 238 855 miles). C'est une unité pratique pour décrire à quelle distance de la Terre passent les astéroïdes. Vous pouvez changer les unités dans les Réglages."
    ],
    [
-    "L'app collecte-t-elle des données sur moi ?",
-    "Non. Pas de compte, d'outils d'analyse, de publicité ni de pistage. Consultez la <a href=\"{privacy}\">politique de confidentialité</a>."
+    "D'où viennent les données sur les astéroïdes ?",
+    "Les données d'approche proviennent de NeoWs de la NASA, via une copie horaire sur le site web de NEO Tracker ; l'app ne contacte pas NeoWs elle-même. Les orbites, le risque d'impact et d'autres détails proviennent des services Solar System Dynamics de la NASA/JPL, les images astronomiques d'APOD de la NASA, l'actualité spatiale de la Spaceflight News API et les courts résumés d'objets du ciel de Wikipédia. L'app inclut aussi des catalogues d'étoiles locaux (étoiles brillantes et objets de Messier)."
+   ],
+   [
+    "Comment fonctionnent les notifications ?",
+    "Vous recevrez des alertes 6 heures avant l'approche au plus près d'un astéroïde, ou 1 heure avant s'il reste moins de 6 heures. Dans les Réglages, vous pouvez limiter les alertes aux astéroïdes qui passent à moins de 10 distances lunaires ou plus près que la Lune. Une fois programmées, les notifications fonctionnent partout et hors ligne."
+   ],
+   [
+    "Quelle est la précision des données ?",
+    "Les données orbitales sont très précises et proviennent de la NASA et du JPL. Cependant, les prédictions orbitales peuvent être affinées grâce à de nouvelles observations. Consultez toujours les sources officielles de la NASA (cneos.jpl.nasa.gov) pour les informations officielles les plus récentes."
+   ],
+   [
+    "Puis-je utiliser l'app hors ligne ?",
+    "Oui, la plupart des vues affichent hors ligne les dernières données chargées, y compris les visualisations orbitales et les détails des NEO. En revanche, récupérer de nouvelles données d'astéroïdes, l'actualité spatiale et les images en direct nécessite une connexion internet."
+   ],
+   [
+    "Que faire si je vois un astéroïde à risque élevé ?",
+    "N'oubliez pas que cette app est uniquement éducative. Si un objet particulier vous inquiète, consultez le site du CNEOS de la NASA (cneos.jpl.nasa.gov) pour des informations officielles. La NASA suit tous les objets potentiellement dangereux et émettrait des alertes par les canaux officiels si nécessaire."
+   ],
+   [
+    "À quelle fréquence les données sont-elles mises à jour ?",
+    "Le flux principal sur 7 jours s'actualise automatiquement à l'ouverture de l'app. Tirez le flux vers le bas pour l'actualiser ; le flux étendu sur 60 jours charge d'autres jours au fur et à mesure. La NASA met à jour ses bases de données au fil des nouvelles observations, généralement plusieurs fois par jour."
    ]
   ],
   "nav_features": "Fonctionnalités",
@@ -1009,27 +1089,47 @@
   "support_title": "Ayuda",
   "support_lead": "Ayuda con la app NEO Tracker para iPhone.",
   "support_contact": "¿Un error, una pregunta o una idea? <a href=\"{issues}\">Abre una incidencia en GitHub</a>. Indica tu modelo de iPhone, la versión de iOS y qué estabas haciendo cuando ocurrió el problema. ¿No tienes cuenta de GitHub? Escribe a <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
-  "faq_title": "Preguntas frecuentes",
+  "faq_title": "Preguntas frecuentes sobre asteroides y esta app",
   "faq": [
    [
-    "¿Es esto un aviso oficial?",
-    "No. Una aproximación cercana es un sobrevuelo: el asteroide pasa junto a la Tierra y sigue su camino. La app muestra los datos de la NASA y, cuando corresponde, la valoración oficial del riesgo de impacto del sistema Sentry de la NASA. Para evaluaciones reales de impacto, confía en el CNEOS de la NASA y el NEO Coordination Centre de la ESA."
+    "¿Qué es un objeto cercano a la Tierra (NEO)?",
+    "Un NEO es un asteroide o cometa cuya órbita lo acerca a menos de 1,3 UA (195 millones de km) del Sol, lo que puede acercarlo a la Tierra. La mayoría de los NEO son asteroides de entre unos pocos metros y decenas de kilómetros."
    ],
    [
-    "¿De dónde vienen los datos?",
-    "De servicios públicos: NASA NeoWs y APOD, las API NASA/JPL Solar System Dynamics, Wikipedia y Spaceflight News API. Los datos de aproximaciones vienen de una copia horaria de NASA NeoWs en este sitio web; la app no consulta NeoWs directamente. Cada proveedor de datos aparece en la <a href=\"{privacy}\">política de privacidad</a>."
+    "¿Qué significa «potencialmente peligroso»?",
+    "La NASA clasifica un asteroide como potencialmente peligroso (PHA) si mide más de ~140 metros y pasa a menos de 0,05 UA (7,5 millones de km) de la órbita terrestre. No significa que vaya a impactar contra la Tierra: es una clasificación de precaución para su seguimiento."
    ],
    [
-    "¿Por qué una sección dice que no se pudo cargar?",
-    "Los datos en directo necesitan conexión a internet, y a veces los proveedores limitan el número de solicitudes. La app muestra los últimos datos cargados; desliza hacia abajo para volver a intentarlo más tarde."
+    "¿Una aproximación significa que la Tierra está en peligro?",
+    "No. Una aproximación es un sobrevuelo: el asteroide pasa y sigue su camino. El riesgo real de impacto lo calcula el sistema Sentry de la NASA y se muestra en la página del asteroide cuando corresponde; casi todos los objetos tienen 0 en la escala de Turín. Esta app es educativa, no emite avisos oficiales."
    ],
    [
-    "¿Puedo leer artículos completos en la app?",
-    "Los artículos de la NASA se abren completos dentro de la app. Los de otros sitios se abren en la web del editor, en Safari dentro de la app."
+    "¿Qué es la distancia lunar (DL)?",
+    "La distancia lunar es la distancia media de la Tierra a la Luna (384.400 km o 238.855 millas). Se usa como unidad práctica para describir lo cerca que pasan los asteroides de la Tierra. Puedes cambiar las unidades en Ajustes."
    ],
    [
-    "¿La app recopila datos sobre mí?",
-    "No. No hay cuentas, analítica, anuncios ni seguimiento. Consulta la <a href=\"{privacy}\">política de privacidad</a>."
+    "¿De dónde proceden los datos de asteroides?",
+    "Los datos de aproximaciones proceden de NeoWs de la NASA, a través de una copia horaria en el sitio web de NEO Tracker; la app no contacta directamente con NeoWs. Las órbitas, el riesgo de impacto y otros detalles proceden de los servicios Solar System Dynamics de la NASA/JPL; las imágenes astronómicas, de APOD de la NASA; las noticias espaciales, de la Spaceflight News API, y los resúmenes breves de objetos del cielo, de Wikipedia. La app también incluye catálogos estelares locales (estrellas brillantes y objetos Messier)."
+   ],
+   [
+    "¿Cómo funcionan las notificaciones?",
+    "Recibirás alertas 6 horas antes de la máxima aproximación de un asteroide, o 1 hora antes si faltan menos de 6 horas. En Ajustes puedes limitar las alertas a los asteroides que pasan a menos de 10 distancias lunares o más cerca que la Luna. Las notificaciones funcionan en todo el mundo y sin conexión una vez programadas."
+   ],
+   [
+    "¿Qué precisión tienen los datos?",
+    "Los datos orbitales son muy precisos y proceden de la NASA y del JPL. Sin embargo, las predicciones orbitales pueden afinarse con nuevas observaciones. Consulta siempre las fuentes oficiales de la NASA (cneos.jpl.nasa.gov) para obtener la información oficial más actual."
+   ],
+   [
+    "¿Puedo usar la app sin conexión?",
+    "Sí, la mayoría de las vistas muestran sin conexión los últimos datos cargados, incluidas las visualizaciones orbitales y los detalles de los NEO. Sin embargo, obtener nuevos datos de asteroides, noticias espaciales e imágenes en vivo requiere conexión a internet."
+   ],
+   [
+    "¿Qué debo hacer si veo un asteroide de alto riesgo?",
+    "Recuerda que esta app es solo educativa. Si te preocupa un objeto concreto, visita el sitio web del CNEOS de la NASA (cneos.jpl.nasa.gov) para obtener información oficial. La NASA sigue todos los objetos potencialmente peligrosos y emitiría avisos por los canales oficiales si fuera necesario."
+   ],
+   [
+    "¿Con qué frecuencia se actualizan los datos?",
+    "El feed principal de 7 días se actualiza automáticamente al abrir la app. Desliza hacia abajo en el feed para actualizarlo; el feed ampliado de 60 días carga más días a medida que avanzas. La NASA actualiza sus bases de datos a medida que se hacen nuevas observaciones, normalmente varias veces al día."
    ]
   ],
   "nav_features": "Funciones",
@@ -1240,27 +1340,47 @@
   "support_title": "Assistenza",
   "support_lead": "Aiuto per l'app NEO Tracker per iPhone.",
   "support_contact": "Un bug, una domanda o un'idea? <a href=\"{issues}\">Apri una segnalazione su GitHub</a>. Indica il modello di iPhone, la versione di iOS e cosa stavi facendo quando si è verificato il problema. Non hai un account GitHub? Scrivi a <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
-  "faq_title": "Domande frequenti",
+  "faq_title": "Domande frequenti sugli asteroidi e su questa app",
   "faq": [
    [
-    "È un allarme ufficiale?",
-    "No. Un passaggio ravvicinato è un sorvolo: l'asteroide passa vicino alla Terra e prosegue. L'app mostra i dati della NASA e, quando previsto, la valutazione ufficiale del rischio di impatto del sistema Sentry della NASA. Per valutazioni reali degli impatti, affidati al CNEOS della NASA e al NEO Coordination Centre dell'ESA."
+    "Cos'è un oggetto vicino alla Terra (NEO)?",
+    "Un NEO è un asteroide o una cometa la cui orbita lo porta entro 1,3 UA (195 milioni di km) dal Sole, potenzialmente vicino alla Terra. La maggior parte dei NEO sono asteroidi grandi da pochi metri a decine di chilometri."
    ],
    [
-    "Da dove vengono i dati?",
-    "Da servizi pubblici: NASA NeoWs e APOD, le API NASA/JPL Solar System Dynamics, Wikipedia e Spaceflight News API. I dati sui passaggi ravvicinati provengono da una copia oraria di NASA NeoWs su questo sito; l'app non interroga NeoWs direttamente. Ogni fornitore di dati è elencato nell'<a href=\"{privacy}\">informativa sulla privacy</a>."
+    "Cosa significa «potenzialmente pericoloso»?",
+    "La NASA classifica un asteroide come potenzialmente pericoloso (PHA) se è più grande di ~140 metri e passa entro 0,05 UA (7,5 milioni di km) dall'orbita terrestre. Non significa che colpirà la Terra: è una classificazione precauzionale per il monitoraggio."
    ],
    [
-    "Perché una sezione dice che non è stato possibile caricare i dati?",
-    "I dati in tempo reale richiedono una connessione a internet e a volte i fornitori limitano il numero di richieste. L'app mostra gli ultimi dati caricati; trascina verso il basso per riprovare più tardi."
+    "Un avvicinamento significa che la Terra è in pericolo?",
+    "No. Un avvicinamento è un sorvolo: l'asteroide passa e prosegue. Il rischio d'impatto reale è calcolato dal sistema Sentry della NASA e mostrato nella pagina dell'asteroide quando applicabile; quasi tutti gli oggetti hanno 0 sulla scala Torino. Questa app è didattica, non emette allerte ufficiali."
    ],
    [
-    "Posso leggere articoli completi nell'app?",
-    "Gli articoli della NASA si aprono per intero nell'app. Quelli di altri siti si aprono sul sito dell'editore, in Safari all'interno dell'app."
+    "Cos'è la distanza lunare (DL)?",
+    "La distanza lunare è la distanza media tra la Terra e la Luna (384.400 km o 238.855 miglia). È usata come unità pratica per descrivere quanto vicino alla Terra passano gli asteroidi. Puoi cambiare le unità in Impostazioni."
    ],
    [
-    "L'app raccoglie dati su di me?",
-    "No. Nessun account, analisi, pubblicità o tracciamento. Consulta l'<a href=\"{privacy}\">informativa sulla privacy</a>."
+    "Da dove provengono i dati sugli asteroidi?",
+    "I dati di avvicinamento provengono da NeoWs della NASA, tramite una copia oraria sul sito web di NEO Tracker; l'app non contatta direttamente NeoWs. Orbite, rischio di impatto e altri dettagli provengono dai servizi Solar System Dynamics della NASA/JPL, le immagini astronomiche da APOD della NASA, le notizie spaziali dalla Spaceflight News API e i brevi riassunti degli oggetti del cielo da Wikipedia. L'app include anche cataloghi stellari locali (stelle luminose e oggetti di Messier)."
+   ],
+   [
+    "Come funzionano le notifiche?",
+    "Riceverai avvisi 6 ore prima del massimo avvicinamento di un asteroide, oppure 1 ora prima se mancano meno di 6 ore. In Impostazioni puoi limitare gli avvisi agli asteroidi che passano entro 10 distanze lunari o più vicini della Luna. Le notifiche funzionano ovunque e offline una volta programmate."
+   ],
+   [
+    "Quanto sono precisi i dati?",
+    "I dati orbitali sono molto precisi e provengono da NASA e JPL. Tuttavia, le previsioni orbitali possono essere affinate con nuove osservazioni. Consulta sempre le fonti ufficiali della NASA (cneos.jpl.nasa.gov) per le informazioni ufficiali più aggiornate."
+   ],
+   [
+    "Posso usare l'app offline?",
+    "Sì, la maggior parte delle viste mostra offline gli ultimi dati caricati, comprese le visualizzazioni orbitali e i dettagli dei NEO. Tuttavia, scaricare nuovi dati sugli asteroidi, notizie spaziali e immagini in tempo reale richiede una connessione a internet."
+   ],
+   [
+    "Cosa devo fare se vedo un asteroide ad alto rischio?",
+    "Ricorda che questa app è solo didattica. Se sei preoccupato per un oggetto specifico, visita il sito del CNEOS della NASA (cneos.jpl.nasa.gov) per informazioni ufficiali. La NASA segue tutti gli oggetti potenzialmente pericolosi e diramerebbe avvisi attraverso i canali ufficiali se necessario."
+   ],
+   [
+    "Ogni quanto vengono aggiornati i dati?",
+    "Il feed principale di 7 giorni si aggiorna automaticamente quando apri l'app. Trascina verso il basso il feed per aggiornarlo; il feed esteso di 60 giorni carica altri giorni man mano che scorri. La NASA aggiorna i suoi database man mano che arrivano nuove osservazioni, di solito più volte al giorno."
    ]
   ],
   "nav_features": "Funzioni",
@@ -1471,27 +1591,47 @@
   "support_title": "Support",
   "support_lead": "Hulp bij de iPhone-app NEO Tracker.",
   "support_contact": "Een bug gevonden, een vraag of een idee? <a href=\"{issues}\">Open een issue op GitHub</a>. Vermeld je iPhone-model, je iOS-versie en wat je aan het doen was toen het probleem optrad. Geen GitHub-account? Mail naar <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
-  "faq_title": "Veelgestelde vragen",
+  "faq_title": "Veelgestelde vragen over planetoïden en deze app",
   "faq": [
    [
-    "Is dit een officiële waarschuwing?",
-    "Nee. Een nadering is een scheervlucht: de planetoïde komt langs de aarde en vliegt verder. De app toont de feiten van NASA en, waar van toepassing, de officiële inslagbeoordeling van het Sentry-systeem van NASA. Voor echte inslagbeoordelingen kun je terecht bij CNEOS van NASA en het NEO Coordination Centre van ESA."
+    "Wat is een aardscheerder (NEO)?",
+    "Een NEO is een planetoïde of komeet waarvan de baan hem tot binnen 1,3 AE (195 miljoen km) van de zon brengt, waardoor hij dicht bij de aarde kan komen. De meeste NEO's zijn planetoïden van enkele meters tot tientallen kilometers groot."
    ],
    [
-    "Waar komen de gegevens vandaan?",
-    "Van openbare diensten: NASA NeoWs en APOD, de Solar System Dynamics-API's van NASA/JPL, Wikipedia en de Spaceflight News API. Naderingsgegevens komen uit een kopie van NASA NeoWs op deze website die elk uur wordt bijgewerkt; de app neemt zelf geen contact op met NeoWs. Elke gegevensleverancier staat in het <a href=\"{privacy}\">privacybeleid</a>."
+    "Wat betekent 'potentieel gevaarlijk'?",
+    "NASA deelt een planetoïde in als potentieel gevaarlijk (PHA) als hij groter is dan ~140 meter en binnen 0,05 AE (7,5 miljoen km) van de aardbaan komt. Dat betekent niet dat hij op de aarde zal inslaan: het is een voorzorgsclassificatie om hem te blijven volgen."
    ],
    [
-    "Waarom zegt een feed dat hij niet kon laden?",
-    "De live gegevens hebben een internetverbinding nodig, en leveranciers beperken soms hoe vaak ze bevraagd mogen worden. De app toont de laatst geladen gegevens; trek later omlaag om het opnieuw te proberen."
+    "Betekent een dichte nadering dat de aarde in gevaar is?",
+    "Nee. Een dichte nadering is een scheervlucht: de planetoïde passeert en vliegt door. Het echte inslagrisico wordt berekend door het Sentry-systeem van NASA en op de pagina van een planetoïde getoond als het van toepassing is; bijna elk object staat op 0 op de schaal van Turijn. Deze app is bedoeld voor educatie, niet voor officiële waarschuwingen."
    ],
    [
-    "Kan ik hele nieuwsartikelen in de app lezen?",
-    "Artikelen van NASA openen volledig in de app. Artikelen van andere nieuwssites openen op de eigen website van de uitgever, in Safari binnen de app."
+    "Wat is de maanafstand (LD)?",
+    "De maanafstand is de gemiddelde afstand van de aarde tot de maan (384.400 km of 238.855 mijl). Het is een handige eenheid om te beschrijven hoe dicht planetoïden langs de aarde komen. Je kunt de eenheden wijzigen in Instellingen."
    ],
    [
-    "Verzamelt de app gegevens over mij?",
-    "Nee. Er zijn geen accounts, geen analyse, geen advertenties en geen tracking. Zie het <a href=\"{privacy}\">privacybeleid</a>."
+    "Waar komen de planetoïdegegevens vandaan?",
+    "Naderingsgegevens komen van NASA NeoWs, via een kopie op de website van NEO Tracker die elk uur wordt bijgewerkt; de app neemt zelf geen contact op met NeoWs. Banen, inslagrisico en andere details komen van de Solar System Dynamics-diensten van NASA/JPL, astronomiebeelden van APOD van NASA, ruimtevaartnieuws van de Spaceflight News API en korte samenvattingen van hemelobjecten van Wikipedia. De app bevat ook lokale sterrencatalogi (heldere sterren en Messier-objecten)."
+   ],
+   [
+    "Hoe werken meldingen?",
+    "Je krijgt 6 uur voor de grootste nadering van een planetoïde een melding, of 1 uur ervoor als het minder dan 6 uur duurt. In Instellingen kun je de meldingen beperken tot planetoïden die binnen 10 maanafstanden of dichterbij dan de maan passeren. Meldingen werken wereldwijd en, eenmaal ingepland, ook offline."
+   ],
+   [
+    "Hoe nauwkeurig zijn de gegevens?",
+    "De baangegevens zijn zeer nauwkeurig en komen van NASA en JPL. Baanvoorspellingen kunnen echter worden verfijnd naarmate er nieuwe waarnemingen worden gedaan. Controleer altijd officiële NASA-bronnen (cneos.jpl.nasa.gov) voor de meest actuele gezaghebbende informatie."
+   ],
+   [
+    "Kan ik de app offline gebruiken?",
+    "Ja, de meeste weergaven tonen offline je laatst geladen gegevens, inclusief de baanvisualisaties en NEO-details. Voor het ophalen van nieuwe planetoïdegegevens, ruimtevaartnieuws en live beelden is wel een internetverbinding nodig."
+   ],
+   [
+    "Wat moet ik doen als ik een planetoïde met een hoog risico zie?",
+    "Onthoud dat deze app alleen educatief is. Maak je je zorgen over een bepaald object, ga dan voor officiële informatie naar de CNEOS-website van NASA (cneos.jpl.nasa.gov). NASA volgt alle potentieel gevaarlijke objecten en zou zo nodig via officiële kanalen waarschuwen."
+   ],
+   [
+    "Hoe vaak worden de gegevens bijgewerkt?",
+    "De 7-daagse hoofdfeed wordt automatisch ververst als je de app opent. Trek de feed omlaag om hem te verversen; de uitgebreide 60-daagse feed laadt meer dagen terwijl je scrolt. NASA werkt de databases bij zodra er nieuwe waarnemingen zijn, meestal meerdere keren per dag."
    ]
   ],
   "nav_features": "Functies",
@@ -1702,27 +1842,47 @@
   "support_title": "Suporte",
   "support_lead": "Ajuda com o app NEO Tracker para iPhone.",
   "support_contact": "Encontrou um bug, tem uma dúvida ou uma ideia? <a href=\"{issues}\">Abra uma issue no GitHub</a>. Informe o modelo do seu iPhone, a versão do iOS e o que você estava fazendo quando o problema aconteceu. Não tem conta no GitHub? Envie um e-mail para <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>.",
-  "faq_title": "Perguntas frequentes",
+  "faq_title": "Perguntas frequentes sobre asteroides e este app",
   "faq": [
    [
-    "Isto é um alerta oficial?",
-    "Não. Uma aproximação é um sobrevoo: o asteroide passa pela Terra e segue em frente. O app mostra os fatos da NASA e, quando se aplica, a classificação oficial de impacto do sistema Sentry da NASA. Para avaliações reais de impacto, confie no CNEOS da NASA e no NEO Coordination Centre da ESA."
+    "O que é um objeto próximo da Terra (NEO)?",
+    "Um NEO é um asteroide ou cometa cuja órbita o leva a menos de 1,3 UA (195 milhões de km) do Sol, podendo trazê-lo para perto da Terra. A maioria dos NEOs são asteroides com tamanhos de alguns metros a dezenas de quilômetros."
    ],
    [
-    "De onde vêm os dados?",
-    "De serviços públicos: NASA NeoWs e APOD, as APIs Solar System Dynamics da NASA/JPL, a Wikipédia e a Spaceflight News API. Os dados de aproximação vêm de uma cópia da NASA NeoWs neste site, atualizada a cada hora; o app não acessa a NeoWs diretamente. Cada fornecedor de dados está listado na <a href=\"{privacy}\">política de privacidade</a>."
+    "O que significa “potencialmente perigoso”?",
+    "A NASA classifica um asteroide como potencialmente perigoso (PHA) se ele tiver mais de ~140 metros e passar a menos de 0,05 UA (7,5 milhões de km) da órbita da Terra. Isso não significa que ele vai atingir a Terra - é uma classificação de precaução para fins de monitoramento."
    ],
    [
-    "Por que um feed diz que não conseguiu carregar?",
-    "Os dados ao vivo precisam de conexão com a internet, e os fornecedores às vezes limitam a frequência das consultas. O app mostra os últimos dados carregados; puxe para baixo para tentar de novo mais tarde."
+    "Uma aproximação significa que a Terra está em perigo?",
+    "Não. Uma aproximação é um sobrevoo: o asteroide passa e segue seu caminho. O risco real de impacto é calculado pelo sistema Sentry da NASA e mostrado na página do asteroide quando se aplica; quase todos os objetos têm classificação 0 na escala de Turim. Este app é para educação, não para alertas oficiais."
    ],
    [
-    "Posso ler as notícias completas no app?",
-    "Os artigos da NASA abrem completos dentro do app. Os artigos de outros sites de notícias abrem no próprio site da publicação, no Safari dentro do app."
+    "O que é a distância lunar (LD)?",
+    "A distância lunar é a distância média da Terra à Lua (384.400 km ou 238.855 milhas). Ela é usada como uma unidade prática para descrever a que distância os asteroides passam da Terra. Você pode mudar as unidades em Ajustes."
    ],
    [
-    "O app coleta dados sobre mim?",
-    "Não. Não há contas, análises, anúncios nem rastreamento. Veja a <a href=\"{privacy}\">política de privacidade</a>."
+    "De onde vêm os dados de asteroides?",
+    "Os dados de aproximação vêm da NeoWs da NASA, por meio de uma cópia atualizada a cada hora no site do NEO Tracker; o app não acessa a NeoWs diretamente. Órbitas, risco de impacto e outros detalhes vêm dos serviços Solar System Dynamics da NASA/JPL, as imagens astronômicas do APOD da NASA, as notícias espaciais da Spaceflight News API e os resumos curtos de objetos do céu da Wikipédia. O app também inclui catálogos estelares locais (estrelas brilhantes e objetos Messier)."
+   ],
+   [
+    "Como funcionam as notificações?",
+    "Você receberá alertas 6 horas antes da maior aproximação de um asteroide, ou 1 hora antes se faltarem menos de 6 horas. Em Ajustes, você pode limitar os alertas aos asteroides que passam a menos de 10 distâncias lunares ou mais perto que a Lua. As notificações funcionam no mundo todo e offline depois de agendadas."
+   ],
+   [
+    "Qual é a precisão dos dados?",
+    "Os dados orbitais são muito precisos e vêm da NASA e do JPL. No entanto, as previsões orbitais podem ser refinadas à medida que novas observações são feitas. Consulte sempre as fontes oficiais da NASA (cneos.jpl.nasa.gov) para obter as informações oficiais mais atualizadas."
+   ],
+   [
+    "Posso usar o app offline?",
+    "Sim, a maioria das telas mostra offline os últimos dados carregados, incluindo as visualizações de órbitas e os detalhes dos NEOs. No entanto, obter novos dados de asteroides, notícias espaciais e imagens ao vivo exige conexão com a internet."
+   ],
+   [
+    "O que devo fazer se vir um asteroide de risco alto?",
+    "Lembre-se de que este app é apenas educativo. Se estiver preocupado com um objeto específico, visite o site do CNEOS da NASA (cneos.jpl.nasa.gov) para obter informações oficiais. A NASA acompanha todos os objetos potencialmente perigosos e emitiria alertas por canais oficiais se necessário."
+   ],
+   [
+    "Com que frequência os dados são atualizados?",
+    "O feed principal de 7 dias é atualizado automaticamente quando você abre o app. Puxe o feed para baixo para atualizá-lo; o feed estendido de 60 dias carrega mais dias à medida que você avança. A NASA atualiza seus bancos de dados conforme novas observações são feitas, normalmente várias vezes ao dia."
    ]
   ],
   "nav_features": "Recursos",
@@ -1933,27 +2093,47 @@
   "support_title": "サポート",
   "support_lead": "NEO Tracker iPhoneアプリのヘルプ。",
   "support_contact": "バグを見つけた、質問やアイデアがあるという場合は、<a href=\"{issues}\">GitHubでIssueを作成してください</a>。お使いのiPhoneの機種、iOSのバージョン、問題が起きたときに何をしていたかを書き添えてください。GitHubのアカウントをお持ちでない場合は、<a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>までメールでご連絡ください。",
-  "faq_title": "よくある質問",
+  "faq_title": "小惑星とこのアプリについてのよくある質問",
   "faq": [
    [
-    "これは公式の警報ですか？",
-    "いいえ。接近とはフライバイのことで、小惑星は地球のそばを通過してそのまま遠ざかります。アプリはNASAの事実情報と、該当する場合はNASAのSentryシステムによる公式の衝突評価を表示します。実際の衝突評価については、NASAのCNEOSとESAのNEO Coordination Centreの情報をご確認ください。"
+    "地球近傍天体（NEO）とは何ですか？",
+    "NEOとは、軌道が太陽から1.3 au（1億9500万 km）以内に入り、地球に接近する可能性がある小惑星または彗星です。NEOの大半は、大きさ数メートルから数十キロメートルの小惑星です。"
    ],
    [
-    "データはどこから来ていますか？",
-    "公開サービスからです：NASA NeoWsとAPOD、NASA/JPLのSolar System Dynamics API、Wikipedia、Spaceflight News API。接近データは、このウェブサイト上で1時間ごとに更新されるNASA NeoWsのコピーから取得しており、アプリがNeoWsに直接アクセスすることはありません。各データ提供元は<a href=\"{privacy}\">プライバシーポリシー</a>に記載しています。"
+    "「潜在的に危険」とはどういう意味ですか？",
+    "NASAは、大きさが約140 mより大きく、地球の軌道から0.05 au（750万 km）以内を通過する小惑星を、潜在的に危険な小惑星（PHA）に分類しています。これは地球に衝突するという意味ではありません。監視のための予防的な分類です。"
    ],
    [
-    "フィードが読み込めなかったと表示されるのはなぜですか？",
-    "ライブデータにはインターネット接続が必要です。また、データ提供元が問い合わせの頻度を制限することがあります。アプリは最後に読み込んだデータを表示します。時間をおいてから、下に引っ張って再読み込みしてください。"
+    "接近は地球が危険にさらされていることを意味しますか？",
+    "いいえ。接近とはフライバイのことで、小惑星は通過してそのまま去っていきます。実際の衝突リスクはNASAのSentryシステムが計算しており、該当する場合は小惑星のページに表示されます。ほぼすべての天体がトリノスケールで0と評価されています。このアプリは教育用であり、公式の警報ではありません。"
    ],
    [
-    "ニュース記事をアプリ内で全文読めますか？",
-    "NASAの記事はアプリ内で全文を読めます。ほかのニュースサイトの記事は、アプリ内のSafariで発行元のウェブサイトが開きます。"
+    "月までの距離（LD）とは何ですか？",
+    "月までの距離（LD）は、地球から月までの平均距離（384,400 km、238,855マイル）です。小惑星が地球のどのくらい近くを通過するかを表す便利な単位として使われます。単位は「設定」で変更できます。"
    ],
    [
-    "アプリは私のデータを収集しますか？",
-    "いいえ。アカウント、分析、広告、トラッキングは一切ありません。<a href=\"{privacy}\">プライバシーポリシー</a>をご覧ください。"
+    "小惑星のデータはどこから来ていますか？",
+    "接近データはNASAのNeoWsのもので、NEO TrackerのWebサイト上の1時間ごとのコピーから取得しています。アプリがNeoWsに直接アクセスすることはありません。軌道や衝突リスクなどの詳細はNASA/JPLのSolar System Dynamicsサービス、天文画像はNASAのAPOD、宇宙ニュースはSpaceflight News API、天体の短い説明はWikipediaから取得しています。また、ローカルの星表（輝星とメシエ天体）を内蔵しています。"
+   ],
+   [
+    "通知はどのように機能しますか？",
+    "小惑星の最接近の6時間前にアラートが届きます（残り6時間を切っている場合は1時間前）。「設定」で、月までの距離の10倍以内を通過する小惑星や、月より近くを通過する小惑星だけに通知を絞り込めます。通知は一度スケジュールされると、世界中どこでもオフラインで機能します。"
+   ],
+   [
+    "データはどのくらい正確ですか？",
+    "軌道データは非常に正確で、NASAとJPLから取得しています。ただし、軌道の予測は新たな観測によって精度が高まることがあります。最新の信頼できる情報は、必ずNASAの公式ソース（cneos.jpl.nasa.gov）で確認してください。"
+   ],
+   [
+    "アプリはオフラインで使えますか？",
+    "はい。ほとんどの画面では、軌道の可視化やNEOの詳細を含め、最後に読み込んだデータをオフラインで表示できます。ただし、新しい小惑星データ、宇宙ニュース、ライブ画像の取得にはインターネット接続が必要です。"
+   ],
+   [
+    "高リスクの小惑星を見つけたらどうすればよいですか？",
+    "このアプリは教育目的のみであることにご留意ください。特定の天体が気になる場合は、NASAのCNEOSのWebサイト（cneos.jpl.nasa.gov）で公式の情報を確認してください。NASAは潜在的に危険なすべての天体を追跡しており、必要に応じて公式の経路で警報を出します。"
+   ],
+   [
+    "データはどのくらいの頻度で更新されますか？",
+    "メインの7日間フィードは、アプリを開くと自動的に更新されます。フィードを下に引っ張ると更新できます。60日間（拡張）フィードは、スクロールするにつれてさらに先の日を読み込みます。NASAは新たな観測があるたびにデータベースを更新しており、通常は1日に複数回更新されます。"
    ]
   ],
   "nav_features": "機能",
@@ -2164,27 +2344,47 @@
   "support_title": "지원",
   "support_lead": "NEO Tracker iPhone 앱 도움말.",
   "support_contact": "버그를 발견했거나 질문이나 아이디어가 있나요? <a href=\"{issues}\">GitHub에 이슈를 등록해 주세요</a>. iPhone 모델, iOS 버전, 문제가 생겼을 때 무엇을 하고 있었는지 함께 적어 주세요. GitHub 계정이 없다면 <a href=\"mailto:contact.neotracker@gmail.com\">contact.neotracker@gmail.com</a>으로 이메일을 보내 주세요.",
-  "faq_title": "자주 묻는 질문",
+  "faq_title": "소행성과 이 앱에 대해 자주 묻는 질문",
   "faq": [
    [
-    "이게 공식 경보인가요?",
-    "아니요. 근접 통과는 플라이바이예요. 소행성은 지구 곁을 지나 계속 날아가요. 앱은 NASA의 사실 정보와, 해당되는 경우 NASA Sentry 시스템의 공식 충돌 등급을 보여 줘요. 실제 충돌 평가는 NASA의 CNEOS와 ESA의 NEO Coordination Centre를 참고하세요."
+    "근지구천체(NEO)란 무엇인가요?",
+    "근지구천체(NEO)는 궤도가 태양에서 1.3 AU(1억 9,500만 km) 이내로 들어와 지구에 가까이 올 수 있는 소행성이나 혜성이에요. 대부분의 NEO는 크기가 수 미터에서 수십 킬로미터인 소행성이에요."
    ],
    [
-    "데이터는 어디에서 오나요?",
-    "공개 서비스에서 가져와요: NASA NeoWs와 APOD, NASA/JPL Solar System Dynamics API, Wikipedia, Spaceflight News API. 근접 통과 데이터는 이 웹사이트에 매시간 복사되는 NASA NeoWs 데이터에서 가져오며, 앱이 NeoWs에 직접 접속하지는 않아요. 모든 데이터 제공자는 <a href=\"{privacy}\">개인정보 처리방침</a>에 나와 있어요."
+    "'잠재적 위험'은 무슨 뜻인가요?",
+    "NASA는 약 140미터보다 크고 지구 궤도에서 0.05 AU(750만 km) 이내를 지나는 소행성을 잠재적 위험 소행성(PHA)으로 분류해요. 지구와 충돌한다는 뜻이 아니라, 감시를 위한 예방적 분류예요."
    ],
    [
-    "피드를 불러오지 못했다고 나오는 이유는 무엇인가요?",
-    "실시간 데이터에는 인터넷 연결이 필요하고, 제공자가 요청 횟수를 제한하기도 해요. 앱은 마지막으로 불러온 데이터를 보여 줘요. 나중에 아래로 당겨서 다시 시도해 보세요."
+    "근접 통과는 지구가 위험하다는 뜻인가요?",
+    "아니요. 근접 통과는 스쳐 지나가는 것이에요. 소행성은 지나간 뒤 계속 나아가요. 실제 충돌 위험은 NASA의 Sentry 시스템이 계산하며, 해당되는 경우 소행성 페이지에 표시돼요. 거의 모든 천체가 토리노 척도 0이에요. 이 앱은 교육용이며 공식 경고가 아니에요."
    ],
    [
-    "앱에서 뉴스 기사 전문을 읽을 수 있나요?",
-    "NASA의 기사는 앱 안에서 전문이 열려요. 다른 뉴스 사이트의 기사는 앱 안의 Safari에서 해당 언론사 웹사이트로 열려요."
+    "달 거리(LD)란 무엇인가요?",
+    "달 거리는 지구에서 달까지의 평균 거리(384,400 km 또는 238,855마일)예요. 소행성이 지구에 얼마나 가까이 지나가는지 나타내는 편리한 단위로 쓰여요. 단위는 설정에서 바꿀 수 있어요."
    ],
    [
-    "앱이 내 데이터를 수집하나요?",
-    "아니요. 계정, 분석, 광고, 추적이 없어요. <a href=\"{privacy}\">개인정보 처리방침</a>을 참고하세요."
+    "소행성 데이터는 어디에서 오나요?",
+    "근접 통과 데이터는 NASA NeoWs의 데이터로, NEO Tracker 웹사이트에 매시간 갱신되는 사본에서 가져오며 앱이 NeoWs에 직접 접속하지는 않아요. 궤도, 충돌 위험 등 세부 정보는 NASA/JPL Solar System Dynamics 서비스에서, 천체 사진은 NASA APOD에서, 우주 뉴스는 Spaceflight News API에서, 천체 요약은 Wikipedia에서 가져와요. 또한 로컬 항성 목록(밝은 별과 메시에 천체)이 포함되어 있어요."
+   ],
+   [
+    "알림은 어떻게 작동하나요?",
+    "소행성이 최근접하기 6시간 전에 알림을 받게 돼요. 6시간이 채 남지 않았다면 1시간 전에 알려 드려요. 설정에서 달 거리 10배 이내나 달보다 가까이 지나가는 소행성만 알리도록 제한할 수 있어요. 알림은 예약된 뒤에는 전 세계 어디서나 오프라인으로도 작동해요."
+   ],
+   [
+    "데이터는 얼마나 정확한가요?",
+    "궤도 데이터는 매우 정확하며 NASA와 JPL에서 가져와요. 다만 새로운 관측이 이루어지면 궤도 예측이 더 정밀해질 수 있어요. 가장 최신의 공신력 있는 정보는 항상 공식 NASA 출처(cneos.jpl.nasa.gov)에서 확인하세요."
+   ],
+   [
+    "오프라인에서도 앱을 사용할 수 있나요?",
+    "네, 대부분의 화면에서 궤도 시각화와 NEO 상세 정보를 포함해 마지막으로 불러온 데이터를 오프라인으로 볼 수 있어요. 다만 새로운 소행성 데이터, 우주 뉴스, 실시간 이미지를 가져오려면 인터넷 연결이 필요해요."
+   ],
+   [
+    "위험도가 높은 소행성을 보면 어떻게 해야 하나요?",
+    "이 앱은 교육용이라는 점을 기억하세요. 특정 천체가 걱정된다면 NASA의 CNEOS 웹사이트(cneos.jpl.nasa.gov)에서 공식 정보를 확인하세요. NASA는 모든 잠재적 위험 천체를 추적하며, 필요한 경우 공식 채널을 통해 경고를 발표할 거예요."
+   ],
+   [
+    "데이터는 얼마나 자주 업데이트되나요?",
+    "메인 7일 피드는 앱을 열면 자동으로 새로 고쳐져요. 피드를 아래로 당기면 새로 고칠 수 있으며, 60일 확장 피드는 스크롤할수록 더 많은 날짜를 불러와요. NASA는 새로운 관측이 이루어질 때마다, 보통 하루에도 여러 번 데이터베이스를 업데이트해요."
    ]
   ],
   "nav_features": "기능",

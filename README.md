@@ -17,6 +17,9 @@ The privacy policy in every language is the app's in-app policy (`PrivacyPolicyV
 for word: English as written there, the other languages as translated in Localizable.xcstrings. Keep them in step
 when either changes. All languages but English say that the English version applies if they differ.
 
+The support page's questions are the app's FAQ (`FAQSection` in HomeMenuView.swift) word for word, in every
+language from Localizable.xcstrings; keep them in step too.
+
 To add a language, add its block to `src/content.json` (same keys as English) and rebuild.
 
 ## Design
